@@ -1,2 +1,5 @@
-[Welcome to the wiki!](javascript:alert('Hi'))
+Welcome to the wiki!
 
+<script type="text/javascript">
+alert("Hi!");
+</script>
