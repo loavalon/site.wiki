@@ -1,4 +1,4 @@
-Short link: goo.gl/nG4bRE
+Short link to this page: [goo.gl/h1VmUV ](https://goo.gl/h1VmUV)
 
 _For as much as many have taken in hand to set forth in order a declaration of those things which are most surely believed among us, even as they delivered them unto us, which from the beginning were eyewitnesses, and ministers of the word; it seemed good to me also, having had perfect understanding of all things from the very first, to write unto thee in order, that thou mightest know the certainty of those things, wherein thou hast been instructed. (Luke 1:1-4)_
 
