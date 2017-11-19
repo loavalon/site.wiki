@@ -30,43 +30,43 @@ Anime Night happens every Wednesday 20:00 GMT (22:00 CEST) on LoA teamspeak. The
 
 ### Backlog
 
-[url=https://myanimelist.net/anime/32828/Amaama_to_Inazuma]Amaama to Inazuma[/url]
-[url=https://myanimelist.net/anime/9919/Ao_no_Exorcist]Ao no Exorcist[/url]
-[url=https://myanimelist.net/anime/1/Cowboy_Bebop]Cowboy Bebop[/url]
-[url=https://myanimelist.net/manga/24/DGray-man]D.Gray-man[/url]
-[url=https://myanimelist.net/anime/235/Detective_Conan]Detective Conan[/url]
-[url=https://myanimelist.net/anime/31163/Dimension_W]Dimension W[/url]
-[url=https://myanimelist.net/anime/223/Dragon_Ball]Dragon Ball[/url]
-[url=https://myanimelist.net/anime/967/Hokuto_no_Ken]Fist of the North Star[/url]
-[url=https://myanimelist.net/anime/10793/Guilty_Crown]Guilty Crown[/url]
-[url=https://myanimelist.net/anime/263/Hajime_no_Ippo]Hajime No Ippo[/url]
-[url=https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011]Hunter X Hunter[/url]
-[url=https://myanimelist.net/anime/249/InuYasha]Inu Yasha[/url]
-[url=https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV]JoJo's bizarre adventure[/url]
-[url=https://myanimelist.net/anime/389/Karas]Karas[/url]
-[url=https://myanimelist.net/anime/1604/Katekyo_Hitman_Reborn]Katekyo Hitman Reborn[/url]
-[url=https://myanimelist.net/anime/1559/Shijou_Saikyou_no_Deshi_Kenichi]Kenichi: The Mightiest Disciple[/url]
-[url=https://myanimelist.net/anime/5039/Kurozuka]Kurozuka[/url]
-[url=https://myanimelist.net/anime/32182/Mob_Psycho_100]Mob Psycho 100[/url]
-[url=https://myanimelist.net/anime/21/One_Piece]One Piece[/url]
-[url=https://myanimelist.net/anime/29803/Overlord]Overlord[/url]
-[url=https://myanimelist.net/anime/22/Prince_of_Tennis]Prince of Tennis[/url]
-[url=https://myanimelist.net/anime/205/Samurai_Champloo]Samurai Champloo[/url]
-[url=https://myanimelist.net/anime/23755/Nanatsu_no_Taizai]Seven Deadly Sins[/url]
-[url=https://myanimelist.net/anime/29786/Shimoneta_to_Iu_Gainen_ga_Sonzai_Shinai_Taikutsu_na_Sekai]Shimoneta: A Boring World Where the Concept of Dirty Jokes Doesn't Exist[/url]
-[url=https://myanimelist.net/anime/6974/Seikimatsu_Occult_Gakuin/]Seikimatsu Occult Gakuin[/url]
-[url=https://myanimelist.net/anime/170/Slam_Dunk]Slam Dunk[/url]
-[url=https://myanimelist.net/anime/9253/Steins_Gate]Steins;Gate[/url]
-[url=https://myanimelist.net/anime/33478/UQ_Holder__Mahou_Sensei_Negima_2]UQ Holder!: Mahou Sensei Negima! 2[/url]
-[url=https://myanimelist.net/anime/882/Yuu☆Yuu☆Hakusho_Movie]Yu Yu Hakusho[/url]
-[url=https://myanimelist.net/anime/34176/Zero_kara_Hajimeru_Mahou_no_Sho]Zero kara Hajimeru Mahou no Sho[/url]
+- [Amaama to Inazuma](https://myanimelist.net/anime/32828/Amaama_to_Inazuma)
+- [Ao no Exorcist](https://myanimelist.net/anime/9919/Ao_no_Exorcist)
+- [Cowboy Bebop](https://myanimelist.net/anime/1/Cowboy_Bebop)
+- [D.Gray-man](https://myanimelist.net/manga/24/DGray-man)
+- [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan)
+- [Dimension W](https://myanimelist.net/anime/31163/Dimension_W)
+- [Dragon Ball](https://myanimelist.net/anime/223/Dragon_Ball)
+- [Fist of the North Star](https://myanimelist.net/anime/967/Hokuto_no_Ken)
+- [Guilty Crown](https://myanimelist.net/anime/10793/Guilty_Crown)
+- [Hajime No Ippo](https://myanimelist.net/anime/263/Hajime_no_Ippo)
+- [Hunter X Hunter](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011)
+- [Inu Yasha](https://myanimelist.net/anime/249/InuYasha)
+- [JoJo's bizarre adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV)
+- [Karas](https://myanimelist.net/anime/389/Karas)
+- [Katekyo Hitman Reborn](https://myanimelist.net/anime/1604/Katekyo_Hitman_Reborn)
+- [Kenichi: The Mightiest Disciple](https://myanimelist.net/anime/1559/Shijou_Saikyou_no_Deshi_Kenichi)
+- [Kurozuka](https://myanimelist.net/anime/5039/Kurozuka)
+- [Mob Psycho 100](https://myanimelist.net/anime/32182/Mob_Psycho_100)
+- [One Piece](https://myanimelist.net/anime/21/One_Piece)
+- [Overlord](https://myanimelist.net/anime/29803/Overlord)
+- [Prince of Tennis](https://myanimelist.net/anime/22/Prince_of_Tennis)
+- [Samurai Champloo](https://myanimelist.net/anime/205/Samurai_Champloo)
+- [Seven Deadly Sins](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai)
+- [Shimoneta: A Boring World Where the Concept of Dirty Jokes Doesn't Exist](https://myanimelist.net/anime/29786/Shimoneta_to_Iu_Gainen_ga_Sonzai_Shinai_Taikutsu_na_Sekai)
+- [Seikimatsu Occult Gakuin](https://myanimelist.net/anime/6974/Seikimatsu_Occult_Gakuin)
+- [Slam Dunk](https://myanimelist.net/anime/170/Slam_Dunk)
+- [Steins;Gate](https://myanimelist.net/anime/9253/Steins_Gate)
+- [UQ Holder!: Mahou Sensei Negima! 2](https://myanimelist.net/anime/33478/UQ_Holder__Mahou_Sensei_Negima_2)
+- [Yu Yu Hakusho](https://myanimelist.net/anime/882/Yuu☆Yuu☆Hakusho_Movie)
+- [Zero kara Hajimeru Mahou no Sho](https://myanimelist.net/anime/34176/Zero_kara_Hajimeru_Mahou_no_Sho)
 
 
-[b]Frequently used streaming sites[/b]
+### Frequently used streaming sites
 
-[url=http://www.animefreak.tv/]animefreak.tv[/url]
-[url=http://animejolt.me/]animejolt.me[/url]
-[url=http://animeshow.tv/]animeshow.tv[/url]
-[url=https://ww3.gogoanime.io/]gogoanime.io[/url]
-[url=http://kissanime.ru/]kissanime.ru[/url]
-[url=https://www.masterani.me/]masterani.me[/url]
+- [animefreak.tv](http://www.animefreak.tv/)
+- [animejolt.me](http://animejolt.me/)
+- [animeshow.tv](http://animeshow.tv/)
+- [gogoanime.io](https://ww3.gogoanime.io/)
+- [kissanime.ru](http://kissanime.ru/)
+- [masterani.me](https://www.masterani.me/)
