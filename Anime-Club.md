@@ -13,22 +13,22 @@ Anime Night happens every Wednesday 20:00 GMT (22:00 CEST) on LoA teamspeak. The
 
 ### Previous meetings
 
-- 15 Nov 2017: [url=https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu]Re:Zero[/url] episode 3, [url=https://myanimelist.net/anime/5114/Fullmetal_Alchemist__Brotherhood]Fullmetal Alchemist Brotherhood[/url]
-- 08 Nov 2017: [url=https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu]Re:Zero[/url] episode 2, [url=https://myanimelist.net/anime/32542/Sakamoto_desu_ga]Sakamoto desu ga?[/url]
-- 01 Nov 2017: [url=https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu]Re:Zero[/url] episode 1B, [url=https://myanimelist.net/anime/33206/Kobayashi-san_Chi_no_Maid_Dragon]Kobayashi-san Chi no Maid Dragon[/url]
-- 25 Oct 2017: [url=https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu]Re:Zero kara Hajimeru Isekai Seikatsu[/url] episode 1A
-- 18 Oct 2017: [url=https://myanimelist.net/anime/11111/Another]Another[/url]
-- 11 Oct 2017: [url=https://myanimelist.net/anime/31043/Boku_dake_ga_Inai_Machi]Boku dake ga Inai Machi[/url]
-- 03 Oct 2017: [url=https://myanimelist.net/anime/13601/Psycho-Pass]Psycho-pass[/url]
-- 27 Sep 2017: [url=https://myanimelist.net/anime/2251/Baccano]Baccano![/url]
-- 20 Sep 2017: [url=https://myanimelist.net/anime/6746/Durarara]Durarara!![/url]
-- 13 Sep 2017: [url=https://myanimelist.net/anime/889/Black_Lagoon]Black Lagoon[/url], [url=https://myanimelist.net/anime/28297/Ore_Monogatari]Ore Monogatari!![/url]
-- 06 Sep 2017: [url=https://myanimelist.net/anime/19815/No_Game_No_Life]No Game No Life[/url]
-- 31 Aug 2017: [url=https://myanimelist.net/anime/28121/Dungeon_ni_Deai_wo_Motomeru_no_wa_Machigatteiru_Darou_ka]Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka[/url],
- [url=https://myanimelist.net/anime/34902/Tsurezure_Children]Tsurezure Children[/url]
+- 15 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 3, [Fullmetal Alchemist Brotherhood](https://myanimelist.net/anime/5114/Fullmetal_Alchemist__Brotherhood)
+- 08 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 2, [Sakamoto desu ga?](https://myanimelist.net/anime/32542/Sakamoto_desu_ga)
+- 01 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 1B, [Kobayashi-san Chi no Maid Dragon](https://myanimelist.net/anime/33206/Kobayashi-san_Chi_no_Maid_Dragon)
+- 25 Oct 2017: [Re:Zero kara Hajimeru Isekai Seikatsu](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 1A
+- 18 Oct 2017: [Another](https://myanimelist.net/anime/11111/Another)
+- 11 Oct 2017: [Boku dake ga Inai Machi](https://myanimelist.net/anime/31043/Boku_dake_ga_Inai_Machi)
+- 03 Oct 2017: [Psycho-pass](https://myanimelist.net/anime/13601/Psycho-Pass)
+- 27 Sep 2017: [Baccano!](https://myanimelist.net/anime/2251/Baccano)
+- 20 Sep 2017: [Durarara!!](https://myanimelist.net/anime/6746/Durarara)
+- 13 Sep 2017: [Black Lagoon](https://myanimelist.net/anime/889/Black_Lagoon), [Ore Monogatari!!](https://myanimelist.net/anime/28297/Ore_Monogatari)
+- 06 Sep 2017: [No Game No Life](https://myanimelist.net/anime/19815/No_Game_No_Life)
+- 31 Aug 2017: [Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka](https://myanimelist.net/anime/28121/Dungeon_ni_Deai_wo_Motomeru_no_wa_Machigatteiru_Darou_ka),
+ [Tsurezure Children](https://myanimelist.net/anime/34902/Tsurezure_Children)
 
 
-[b]Backlog[/b]
+### Backlog
 
 [url=https://myanimelist.net/anime/32828/Amaama_to_Inazuma]Amaama to Inazuma[/url]
 [url=https://myanimelist.net/anime/9919/Ao_no_Exorcist]Ao no Exorcist[/url]
