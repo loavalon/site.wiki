@@ -61,6 +61,12 @@ Anime Night happens every Wednesday 20:00 GMT (22:00 CEST) on LoA teamspeak. The
 - [Yu Yu Hakusho](https://myanimelist.net/anime/882/Yuu☆Yuu☆Hakusho_Movie)
 - [Zero kara Hajimeru Mahou no Sho](https://myanimelist.net/anime/34176/Zero_kara_Hajimeru_Mahou_no_Sho)
 
+### Popularity
+
+Last vote on 15 Nov 2017.
+
+![result](https://cdn.discordapp.com/attachments/360065429483421696/380498895257731083/AN-15.11.2017.jpg)
+
 
 ### Frequently used streaming sites
 
