@@ -8,7 +8,7 @@ Short link to this page: [goo.gl/M1Hppc](https://goo.gl/M1Hppc)
 
 Anime Night is a weekly guild event where we talk about anime news, watch 1 or 2 episodes together, and do some light discussion.
 
-Anime Night happens every Wednesday 21:00 GMT (22:00 CEST) on LoA teamspeak. The channel is "Anime Club -  Wed @ 10pm CEST".
+Anime Night happens every Wednesday 21:00 GMT (22:00 CET) on LoA teamspeak. The channel is "Anime Club -  Wed @ 10pm CEST".
 
 
 ### Previous meetings
