@@ -32,15 +32,6 @@ We do silly stuff for guild commendations. Silly stuff being race, bounty, trek,
 *Puzzle:* We put weapons on statues, stand on pressure plates and emote at curtains to progress through a series of rooms. They are not hard. Listen to the commander, read chat and coordinate with your partner to make this a milk run---in and out in time to catch Wyrm Talk, the semi-annual trideo talk show hosted by an actual dragon!
 
 
-#### Raids
-
-- Time: Thursday 18:00 GMT
-
-Sign up by pressing the [red button](https://docs.google.com/spreadsheets/d/1veDQLkZF64JGFoF8EtUo85u7gbP7oXE2Tiov8b9EuDQ/edit#gid=0) on [this page](http://loa.tyriaguilds.com/news_entries/395162)!
-
-_Here be dragons. I never raided. Could a raider contribute a description maybe?_
-
-
 #### Anime Club
 
 - Time: Wednesday 21:00 GMT
