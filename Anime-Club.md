@@ -28,6 +28,12 @@ Anime Night happens every Wednesday 21:00 GMT (22:00 CET) on LoA teamspeak. The 
 - 31 Aug 2017: [Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka](https://myanimelist.net/anime/28121/Dungeon_ni_Deai_wo_Motomeru_no_wa_Machigatteiru_Darou_ka),
  [Tsurezure Children](https://myanimelist.net/anime/34902/Tsurezure_Children)
 
+### Weekly Suggestions
+
+- [Children of the Whales](https://myanimelist.net/anime/34712/Kujira_no_Kora_wa_Sajou_ni_Utau)
+- [Devil is a Part-Timer!](https://myanimelist.net/anime/15809/Hataraku_Maou-sama)
+- [Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann)
+- [Nura: Rise of the Yokai Clan](https://myanimelist.net/anime/7592/Nurarihyon_no_Mago)
 
 ### Backlog
 
@@ -38,12 +44,8 @@ Anime Night happens every Wednesday 21:00 GMT (22:00 CET) on LoA teamspeak. The 
 - [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan)
 - [Dimension W](https://myanimelist.net/anime/31163/Dimension_W)
 - [Guilty Crown](https://myanimelist.net/anime/10793/Guilty_Crown)
-- [Hajime No Ippo](https://myanimelist.net/anime/263/Hajime_no_Ippo)
 - [Hunter X Hunter](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011)
-- [Inu Yasha](https://myanimelist.net/anime/249/InuYasha)
-- [JoJo's bizarre adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV)
 - [Karas](https://myanimelist.net/anime/389/Karas)
-- [Katekyo Hitman Reborn](https://myanimelist.net/anime/1604/Katekyo_Hitman_Reborn)
 - [Kurozuka](https://myanimelist.net/anime/5039/Kurozuka)
 - [One Piece](https://myanimelist.net/anime/21/One_Piece)
 - [Overlord](https://myanimelist.net/anime/29803/Overlord)
