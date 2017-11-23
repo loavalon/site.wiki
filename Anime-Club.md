@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 21:00 GMT (22:00 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 24 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 4, [Shinsekai Yori](https://myanimelist.net/anime/13125/Shinsekai_yori)
 - 15 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 3, [Fullmetal Alchemist Brotherhood](https://myanimelist.net/anime/5114/Fullmetal_Alchemist__Brotherhood)
 - 08 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 2, [Sakamoto desu ga?](https://myanimelist.net/anime/32542/Sakamoto_desu_ga)
 - 01 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 1B, [Kobayashi-san Chi no Maid Dragon](https://myanimelist.net/anime/33206/Kobayashi-san_Chi_no_Maid_Dragon)
@@ -56,12 +57,19 @@ Anime Night happens every Wednesday 21:00 GMT (22:00 CET) on LoA teamspeak. The 
 
 ### Popularity
 
-Last vote on 15 Nov 2017.
+Last vote on 24 Nov 2017.
 
-![result](https://cdn.discordapp.com/attachments/360065429483421696/380498895257731083/AN-15.11.2017.jpg)
+![result](https://cdn.discordapp.com/attachments/360535248150200321/383022610319147039/AN-22.11.2017.jpg)
 
 
-### Frequently used streaming sites
+### Frequently used sites
+
+#### Screen sharing
+
+- [rabb.it](https://www.rabb.it/)
+- [togethertube](https://togethertube.com/)
+
+#### Streaming
 
 - [animefreak.tv](http://www.animefreak.tv/)
 - [animejolt.me](http://animejolt.me/)
