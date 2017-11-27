@@ -16,7 +16,7 @@ On occasions there are enough high-end players to form a second party and do tie
 
 #### Guild Missions
 
-- Time: Sunday 21:00 GMT, Tuesday 15:00 GMT
+- Time: Sunday 20:00 GMT, Tuesday 15:00 GMT
 - TS: Merlin's Tavern
 
 We do silly stuff for guild commendations. Silly stuff being race, bounty, trek, challenge, puzzle.
