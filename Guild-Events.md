@@ -34,7 +34,7 @@ We do silly stuff for guild commendations. Silly stuff being race, bounty, trek,
 
 #### Anime Club
 
-- Time: Wednesday 21:00 GMT
+- Time: Wednesday 20:30 GMT
 - TS: Anime Club
 
 The most unique aspect of the Legends of Avalon. Watch animes with guildies. Talk about animes as you won't be able to in real life.
