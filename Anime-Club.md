@@ -60,9 +60,9 @@ Anime Night happens every Wednesday 20:30 GMT (22:00 CET) on LoA teamspeak. The 
 
 ### Popularity
 
-Last vote on 24 Nov 2017.
+Last vote on 30 Nov 2017.
 
-![result](https://cdn.discordapp.com/attachments/360535248150200321/383022610319147039/AN-22.11.2017.jpg)
+<iframe src="http://www.strawpoll.me/embed_1/14510354/r" style="width:680px;height:2473px;border:0;">Loading poll...</iframe>
 
 
 ### Frequently used sites
