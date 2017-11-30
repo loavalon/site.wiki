@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (22:00 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 29 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 5, [Karin](https://myanimelist.net/anime/469/Karin)
 - 24 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 4, [Shinsekai Yori](https://myanimelist.net/anime/13125/Shinsekai_yori)
 - 15 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 3, [Fullmetal Alchemist Brotherhood](https://myanimelist.net/anime/5114/Fullmetal_Alchemist__Brotherhood)
 - 08 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 2, [Sakamoto desu ga?](https://myanimelist.net/anime/32542/Sakamoto_desu_ga)
