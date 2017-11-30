@@ -31,39 +31,31 @@ Anime Night happens every Wednesday 20:30 GMT (22:00 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Children of the Whales](https://myanimelist.net/anime/34712/Kujira_no_Kora_wa_Sajou_ni_Utau)
-- [Devil is a Part-Timer!](https://myanimelist.net/anime/15809/Hataraku_Maou-sama)
-- [Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann)
-- [Nura: Rise of the Yokai Clan](https://myanimelist.net/anime/7592/Nurarihyon_no_Mago)
+- [Devil is a part-timer](https://myanimelist.net/anime/15809/Hataraku_Maou-sama)
+- [Himouto! Umaru-chan](https://myanimelist.net/anime/28825/Himouto_Umaru-chan)
+- [Girls und Panzer](https://myanimelist.net/anime/14131/Girls_und_Panzer)
 
 ### Backlog
 
-- [Amaama to Inazuma](https://myanimelist.net/anime/32828/Amaama_to_Inazuma)
 - [Ao no Exorcist](https://myanimelist.net/anime/9919/Ao_no_Exorcist)
 - [Cowboy Bebop](https://myanimelist.net/anime/1/Cowboy_Bebop)
 - [D.Gray-man](https://myanimelist.net/manga/24/DGray-man)
 - [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan)
 - [Dimension W](https://myanimelist.net/anime/31163/Dimension_W)
-- [Guilty Crown](https://myanimelist.net/anime/10793/Guilty_Crown)
+- [Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann)
 - [Hunter X Hunter](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011)
 - [Karas](https://myanimelist.net/anime/389/Karas)
 - [Kurozuka](https://myanimelist.net/anime/5039/Kurozuka)
 - [One Piece](https://myanimelist.net/anime/21/One_Piece)
 - [Overlord](https://myanimelist.net/anime/29803/Overlord)
-- [Seven Deadly Sins](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai)
 - [Shimoneta: A Boring World Where the Concept of Dirty Jokes Doesn't Exist](https://myanimelist.net/anime/29786/Shimoneta_to_Iu_Gainen_ga_Sonzai_Shinai_Taikutsu_na_Sekai)
 - [Seikimatsu Occult Gakuin](https://myanimelist.net/anime/6974/Seikimatsu_Occult_Gakuin)
-- [Steins;Gate](https://myanimelist.net/anime/9253/Steins_Gate)
-- [UQ Holder!: Mahou Sensei Negima! 2](https://myanimelist.net/anime/33478/UQ_Holder__Mahou_Sensei_Negima_2)
 - [Yu Yu Hakusho](https://myanimelist.net/anime/882/Yuu☆Yuu☆Hakusho_Movie)
 - [Zero kara Hajimeru Mahou no Sho](https://myanimelist.net/anime/34176/Zero_kara_Hajimeru_Mahou_no_Sho)
 
 ### Popularity
 
-Last vote on 30 Nov 2017.
-
-<iframe src="http://www.strawpoll.me/embed_1/14510354/r" style="width:680px;height:2473px;border:0;">Loading poll...</iframe>
-
+Last vote on [30 Nov 2017](http://www.strawpoll.me/embed_1/14510354/r).
 
 ### Frequently used sites
 
