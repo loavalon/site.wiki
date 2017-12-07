@@ -8,11 +8,12 @@ Short link to this page: [goo.gl/M1Hppc](https://goo.gl/M1Hppc)
 
 Anime Night is a weekly guild event where we talk about anime news, watch 1 or 2 episodes together, and do some light discussion.
 
-Anime Night happens every Wednesday 20:30 GMT (22:00 CET) on LoA teamspeak. The channel is "Anime Club -  Wed @ 10pm CEST". (Ignore the 10pm CEST part, it's a title it doesn't mean anything.)
+Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The channel is "Anime Club -  Wed @ 10pm CEST". (Ignore the 10pm CEST part, it's a title it doesn't mean anything.)
 
 
 ### Previous meetings
 
+- 06 Dec 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 7 and 8, [Ao no Exorcist](https://myanimelist.net/anime/9919/Ao_no_Exorcist)
 - 29 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 5 and 6, [Karin](https://myanimelist.net/anime/469/Karin)
 - 24 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 4, [Shinsekai Yori](https://myanimelist.net/anime/13125/Shinsekai_yori)
 - 15 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 3, [Fullmetal Alchemist Brotherhood](https://myanimelist.net/anime/5114/Fullmetal_Alchemist__Brotherhood)
@@ -31,18 +32,22 @@ Anime Night happens every Wednesday 20:30 GMT (22:00 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Devil is a part-timer](https://myanimelist.net/anime/15809/Hataraku_Maou-sama)
-- [Himouto! Umaru-chan](https://myanimelist.net/anime/28825/Himouto_Umaru-chan)
-- [Girls und Panzer](https://myanimelist.net/anime/14131/Girls_und_Panzer)
+- [Kamisama Kiss](https://myanimelist.net/anime/14713/Kamisama_Hajimemashita)
+- [New Game!](https://myanimelist.net/anime/31953/New_Game)
+- [Sweetness & Lightning](https://myanimelist.net/anime/32828/Amaama_to_Inazuma)
+- [Yona of the Dawn](https://myanimelist.net/anime/25013/Akatsuki_no_Yona)
 
 ### Backlog
 
-- [Ao no Exorcist](https://myanimelist.net/anime/9919/Ao_no_Exorcist)
 - [Cowboy Bebop](https://myanimelist.net/anime/1/Cowboy_Bebop)
 - [D.Gray-man](https://myanimelist.net/manga/24/DGray-man)
 - [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan)
+- [Devil is a part-timer](https://myanimelist.net/anime/15809/Hataraku_Maou-sama)
 - [Dimension W](https://myanimelist.net/anime/31163/Dimension_W)
+- [Food Wars! Shokugeki no Soma](https://myanimelist.net/anime/28171/Shokugeki_no_Souma)
+- [Girls und Panzer](https://myanimelist.net/anime/14131/Girls_und_Panzer)
 - [Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann)
+- [Himouto! Umaru-chan](https://myanimelist.net/anime/28825/Himouto_Umaru-chan)
 - [Hunter X Hunter](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011)
 - [Karas](https://myanimelist.net/anime/389/Karas)
 - [Kurozuka](https://myanimelist.net/anime/5039/Kurozuka)
@@ -50,18 +55,16 @@ Anime Night happens every Wednesday 20:30 GMT (22:00 CET) on LoA teamspeak. The 
 - [Overlord](https://myanimelist.net/anime/29803/Overlord)
 - [Shimoneta: A Boring World Where the Concept of Dirty Jokes Doesn't Exist](https://myanimelist.net/anime/29786/Shimoneta_to_Iu_Gainen_ga_Sonzai_Shinai_Taikutsu_na_Sekai)
 - [Seikimatsu Occult Gakuin](https://myanimelist.net/anime/6974/Seikimatsu_Occult_Gakuin)
-- [Yu Yu Hakusho](https://myanimelist.net/anime/882/Yuu☆Yuu☆Hakusho_Movie)
-- [Zero kara Hajimeru Mahou no Sho](https://myanimelist.net/anime/34176/Zero_kara_Hajimeru_Mahou_no_Sho)
 
 ### Popularity
 
-Last vote on [30 Nov 2017](http://www.strawpoll.me/embed_1/14510354/r).
+Last vote on [30 Nov 2017](http://www.strawpoll.me/embed_1/14563414/r).
 
 ### Frequently used sites
 
 #### Screen sharing
 
-- [rabb.it](https://www.rabb.it/)
+- [rabb.it/Karma575](https://www.rabb.it/Karma575)
 - [togethertube](https://togethertube.com/)
 
 #### Streaming
