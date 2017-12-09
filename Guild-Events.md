@@ -4,6 +4,12 @@ _For as much as many have taken in hand to set forth in order a declaration of t
 
 ### What are the guild events?
 
+#### Raids
+
+- Time: Thursday 19:30 GMT
+
+Sign up here! -> [goo.gl/votvLy](https://goo.gl/votvLy)
+
 #### Fractals
 
 - Time: Monday 21:00 GMT
