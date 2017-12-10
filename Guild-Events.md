@@ -8,6 +8,8 @@ _For as much as many have taken in hand to set forth in order a declaration of t
 
 - Time: Thursday 19:30 GMT
 
+More info: [goo.gl/mUBnKj](https://goo.gl/mUBnKj)
+
 Sign up here! -> [goo.gl/votvLy](https://goo.gl/votvLy)
 
 #### Fractals
