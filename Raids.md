@@ -1,0 +1,28 @@
+What are the requirements to raid?
+- All gear should be minimum exotic quality
+- All stats and sigils/runes however should be from meta builds
+- Team Speak 3
+- Willingness to learn
+
+You can check meta builds at:
+- [qtfy.eu](https://qtfy.eu/guildwars/builds/)
+- [snowcrows.com](https://snowcrows.com/builds/)
+- [lucky-noobs.com](https://lucky-noobs.com/) (in German)
+
+How long does a training last?
+- Usually 2 hours long
+
+How do I sign up for the training raid?
+- You can fill up the following form [goo.gl/votvLy](https://goo.gl/votvLy)
+- You can also request changes or cancel your sign up through this chat
+
+Sign ups are weekly. 
+- Sign up ends every Wednesday
+
+How do I know if I made it into the training squad?
+- You can check the google sheet with the list [goo.gl/5G1EcX](https://goo.gl/5G1EcX)
+- First signed up are first served. Other sign ups automatically are considered reservees.
+
+What if I didnt make it to the training raid?
+- Stick around, someone can leave suddenly
+- You are put to the head of the queue for next week.
