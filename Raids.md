@@ -30,5 +30,5 @@ How do I know if I made it into the training squad?
 - First signed up are first served. Other sign ups automatically are considered reservees.
 
 What if I didnt make it to the training raid?
-- Stick around, someone can leave suddenly
+- Stick around, a squad member might not show up.
 - You are added to the head of the queue for next week.
