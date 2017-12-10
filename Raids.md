@@ -1,3 +1,7 @@
+Short link to this page: [goo.gl/mUBnKj](https://goo.gl/mUBnKj)
+
+Short link to raid sign-up form: [goo.gl/votvLy](https://goo.gl/votvLy)
+
 What are the requirements to raid?
 - All gear should be minimum exotic quality
 - All stats and sigils/runes however should be from meta builds
