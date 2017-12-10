@@ -29,4 +29,4 @@ How do I know if I made it into the training squad?
 
 What if I didnt make it to the training raid?
 - Stick around, someone can leave suddenly
-- You are put to the head of the queue for next week.
+- You are added to the head of the queue for next week.
