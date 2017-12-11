@@ -2,7 +2,7 @@ Short link to this page: [goo.gl/mUBnKj](https://goo.gl/mUBnKj)
 
 Short link to raid sign-up form: [goo.gl/votvLy](https://goo.gl/votvLy)
 
-Time: Wednesday 19:30-21:30 GMT (20:30-22:30 CET)
+Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 
 What are the requirements to raid?
 - All gear should be minimum exotic quality
