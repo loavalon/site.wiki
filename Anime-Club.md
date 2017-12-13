@@ -64,7 +64,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 #### Screen sharing
 
-- [rabb.it/Karma575](https://www.rabb.it/Karma575)
+- [rabb.it/Karma575](https://www.rabb.it/)
 - [togethertube](https://togethertube.com/)
 
 #### Streaming
