@@ -35,14 +35,14 @@ What if I didnt make it to the training raid?
 
 
 <details>
- <summary>Expand to check some quick Boss Guides</summary>
+ <summary>Expand to check some quick Boss Guides (Work in Progress)</summary>
  <details>
  <summary>Vale Guardian</summary>
  ...work in progress...
 </details>
 <details>
  <summary>Gorseval</summary>
- [Explanation](https://www.youtube.com/watch?v=J6SnUnsppPc)
+ ...work in progress...
 </details>
 <details>
  <summary>Sabetha</summary>
