@@ -33,7 +33,6 @@ What if I didnt make it to the training raid?
 - Stick around, a squad member might not show up.
 - You are added to the head of the queue for next week.
 
-[qtfy.eu](https://qtfy.eu/guildwars/builds/)
 
 <details>
  <summary>Expand to check some quick Boss Guides</summary>
@@ -42,8 +41,8 @@ What if I didnt make it to the training raid?
  ...work in progress...
 </details>
 <details>
- <summary>Gorseval</summary>
- ...work in progress...
+ <summary>[qtfy.eu](https://qtfy.eu/guildwars/builds/)</summary>
+ [qtfy.eu](https://qtfy.eu/guildwars/builds/)
 </details>
 <details>
  <summary>Sabetha</summary>
