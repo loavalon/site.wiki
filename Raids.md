@@ -40,10 +40,7 @@ What if I didnt make it to the training raid?
  <summary>Vale Guardian</summary>
  ...work in progress...
 </details>
-<details>
- <summary>Gorseval</summary>
- ...work in progress...
-</details>
+[Gorseval](https://www.youtube.com/watch?v=J6SnUnsppPc)
 <details>
  <summary>Sabetha</summary>
  ...work in progress...
