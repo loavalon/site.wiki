@@ -35,5 +35,8 @@ What if I didnt make it to the training raid?
 
 <details>
  <summary>Boss Guides</summary>
+ <details>
+ <summary>Boss Guides</summary>
  ...work in progress...
+</details>
 </details>
