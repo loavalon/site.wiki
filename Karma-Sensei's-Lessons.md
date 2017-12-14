@@ -1,5 +1,3 @@
-![](http://www.yorozuyasoul.com/images/omake/omake_ep81-1.jpg)
-
 **Karma-Sensei here. Well, seems like alot of you folks don't know much about Anime and Manga. Filthy normies. Well fear not, Karma-sama I mean Sensei is here. *claps***
 **Let's get to it!**
 
