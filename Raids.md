@@ -34,6 +34,6 @@ What if I didnt make it to the training raid?
 - You are added to the head of the queue for next week.
 
 <details>
- <summary>Summary Goes Here</summary>
- ...this is hidden, collapsable content...
+ <summary>Boss Guides</summary>
+ ...work in progress...
 </details>
