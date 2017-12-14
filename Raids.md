@@ -62,7 +62,7 @@ What if I didnt make it to the training raid?
 </details>
 <details>
  <summary>Siege the Stronghold</summary>
- ...work in progress...
+ [Video guide by GS](https://www.youtube.com/watch?v=xWMlyoyZiMg) 22 June 2016
 </details>
 <details>
  <summary>Keep Construct</summary>
