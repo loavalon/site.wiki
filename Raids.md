@@ -41,7 +41,7 @@ What if I didnt make it to the training raid?
 </details>
 <details>
  <summary>Gorseval</summary>
- ...work in progress...
+ .[Enconter fight](https://www.youtube.com/watch?v=J6SnUnsppPc).
 </details>
 <details>
  <summary>Sabetha</summary>
