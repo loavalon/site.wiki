@@ -47,4 +47,44 @@ What if I didnt make it to the training raid?
  <summary>Sabetha</summary>
  ...work in progress...
 </details>
+<details>
+ <summary>Slothasor</summary>
+ ...work in progress...
+</details>
+<details>
+ <summary>Prison Camp</summary>
+ ...work in progress...
+</details>
+<details>
+ <summary>Matthias Gabrel</summary>
+ ...work in progress...
+</details>
+<details>
+ <summary>Siege the Stronghold</summary>
+ ...work in progress...
+</details>
+<details>
+ <summary>Keep Construct</summary>
+ ...work in progress...
+</details>
+<details>
+ <summary>Xera</summary>
+ ...work in progress...
+</details>
+<details>
+ <summary>Cairn the Indomitable</summary>
+ ...work in progress...
+</details>
+<details>
+ <summary>Mursaat Overseer</summary>
+ ...work in progress...
+</details>
+<details>
+ <summary>Samarog</summary>
+ ...work in progress...
+</details>
+<details>
+ <summary>Deimos</summary>
+ ...work in progress...
+</details>
 </details>
