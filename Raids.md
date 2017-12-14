@@ -34,7 +34,7 @@ What if I didnt make it to the training raid?
 - You are added to the head of the queue for next week.
 
 <details>
- <summary>Boss Guides</summary>
+ <summary>Expand to check some quick Boss Guides</summary>
  <details>
  <summary>Vale Guardian</summary>
  ...work in progress...
