@@ -47,6 +47,7 @@ If a series is popular in Japan then the anime studio may decide to hold a 'spec
 Gintama - Probably the most popular Seiyuu special events in Japan. They hold it nearly every year.
 Note: The Seiyuu for Kagura, the red haired character is also the same Seiyuu for Happy from Fairy Tail.
 https://youtu.be/-_1fX5aAHLo
+
 https://youtu.be/QaN4iz0HO00
 
 Hetalia Seiyuu event (started at 48mins)
