@@ -36,7 +36,15 @@ What if I didnt make it to the training raid?
 <details>
  <summary>Boss Guides</summary>
  <details>
- <summary>Boss Guides</summary>
+ <summary>Vale Guardian</summary>
+ ...work in progress...
+</details>
+<details>
+ <summary>Gorseval</summary>
+ ...work in progress...
+</details>
+<details>
+ <summary>Sabetha</summary>
  ...work in progress...
 </details>
 </details>
