@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 13 Dec 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 9 and 10, [Shimoneta](https://myanimelist.net/anime/29786/Shimoneta_to_Iu_Gainen_ga_Sonzai_Shinai_Taikutsu_na_Sekai)
 - 06 Dec 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 7 and 8, [Ao no Exorcist](https://myanimelist.net/anime/9919/Ao_no_Exorcist)
 - 29 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 5 and 6, [Karin](https://myanimelist.net/anime/469/Karin)
 - 24 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 4, [Shinsekai Yori](https://myanimelist.net/anime/13125/Shinsekai_yori)
