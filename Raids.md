@@ -41,8 +41,8 @@ What if I didnt make it to the training raid?
  ...work in progress...
 </details>
 <details>
- <summary>[qtfy.eu](https://qtfy.eu/guildwars/builds/)</summary>
- [qtfy.eu](https://qtfy.eu/guildwars/builds/)
+ <summary>Gorseval</summary>
+ ...work in progress...
 </details>
 <details>
  <summary>Sabetha</summary>
