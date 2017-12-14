@@ -32,3 +32,8 @@ How do I know if I made it into the training squad?
 What if I didnt make it to the training raid?
 - Stick around, a squad member might not show up.
 - You are added to the head of the queue for next week.
+
+<details>
+ <summary>Summary Goes Here</summary>
+ ...this is hidden, collapsable content...
+</details>
