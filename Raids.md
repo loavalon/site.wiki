@@ -41,7 +41,7 @@ What if I didnt make it to the training raid?
 </details>
 <details>
  <summary>Gorseval</summary>
- ...work in progress...
+ [Fight](https://help.github.com/articles/adding-links-to-wikis/)
 </details>
 <details>
  <summary>Sabetha</summary>
