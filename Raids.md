@@ -86,6 +86,6 @@ What if I didnt make it to the training raid?
 </details>
 <details>
  <summary>Deimos</summary>
-[qtfy.eu](https://qtfy.eu/guildwars/builds/)
+...work in progress...
 </details>
 </details>
