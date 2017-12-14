@@ -1,0 +1,79 @@
+![](http://www.yorozuyasoul.com/images/omake/omake_ep81-1.jpg)
+
+**Karma-Sensei here. Well, seems like alot of you folks don't know much about Anime and Manga. Filthy normies. Well fear not, Karma-sama I mean Sensei is here. *claps***
+**Let's get to it!**
+
+
+
+## **Lesson #1 - 8/12/17**
+In the last Anime meeting it was clear that some of you do not know your Shonen from your Shojo. Here is a brief explanation on them.
+
+These terms usually refer to the targeted demographic for a series (manga, anime etc)
+
+Kodomomuke/Kodomo series intended for children. Example: Doraemon - the most popular anime series in recent Japanese history. Watched by young and old, but targeted for children usually under 13 years old.
+
+Shonen/Shounen series are intended for boys/teenagers/young men usually under the age of 18. Examples are: One Piece, Bleach, Naruto, Dragon Ball.  More action and adventure orientated.
+
+Shojo/Shoujo series are the female equivalent to Shonen, so aimed towards girls/young women under 18 years of age. Examples: Sailor Moon, Ore Monogatari. Basically series that have more relationship building like romance.
+
+Despite these age groups both Shonen and Shojo are highly mainstream and thus many readers/viewers fall outside the intended demographic.
+
+Seinen are aimed for young men 18+. These type of series then to be more violent/psychological and is not censored. So there are nude, sex scenes etc. Examples: Ghost in the Shell, Re:Zero, Black Lagoon, One Punch Man, Himouto! Umaru-chan
+
+Josei are intended for young women 18+ of age. This series are much like Shojo but with added layers to relationships, making them more realistic and of course they are nude, sex scenes included. They can also cover darker topics like rape, affairs and infidelity. Examples: Gokusen, Nana, Nodame Cantabile, Honey and Clover
+
+More info at: http://www.japanesewithanime.com/2016/07/shounen-shoujo-seinen-josei-difference.html
+
+
+## **Lesson #2 - 11/1217**
+Where does Anime come from?
+There are different sources available to production companies and anime studios when creating an anime series.
+The most common sources of them are: 1.Manga , 2 Light Novels (not exactly like the western Novels, might be discussed in another lesson :D), 3. Anime Studios 
+
+To help understand the process, lets use everyones favourite series, One Piece as an example.  One piece manga series began in 1997 by Eiichiro Oda in the magazine Weekly Shonen Jump (Shueisha <-publisher). For about a year, the series built up fans, it became very popular among the magazines readers. During that time, anime production companies (tied with tv channels in Japan) started to create bids or proposals for the series. These were then handed to the Manga publisher, and passed down the chain of command until it reached the Editor in Chief of Weekly Shonen Jump. The Chief, Eiichiro Oda and his own editor then went over the bids and proposals together. Some bids would have given Oda greater control of the anime whereas other bids could have given most control to the anime studios.
+After the bids were reviewed, Oda decided to go with Toei Animations. He probably went with them due to their reputation and also because they animated Dragon Ball, among other famous series.
+The following year One Piece anime series began in 1999.
+From interviews and fan questions we know that Oda has some creatvie control, but tends to leave the anime studio do what they want. However it is known that Toei Animations consults with Oda from time to time.
+Now usually for most series, they are given 1 season, and if it performs well then it can be renewed for a second season depending on the contract with creator(s).. However if a series is extremely popular and the pace of manga and anime series are steady, then a series may continue for as long as possible. Like One Piece, Bleach, Naruto etc
+
+Now for series like Re:Zero which are based off light novels. Things can be a little bit more complicated. Sometimes the novels are adapted into a manga first then animated, whereas other times it skips that stage and goes straight to animation.
+
+Anime studios can sometimes create stories themselves with some guidance. Like with the first Full Metal Alchemist  (ending only) or more recently Dragon Ball Super.
+
+Detailed explanation on anime production at: https://washiblog.wordpress.com/2011/01/18/anime-production-detailed-guide-to-how-anime-is-made-and-the-talent-behind-it/
+
+
+## **Lesson #3 - 14/12/17**
+There are several parts that turn pieces of artwork into Anime. One such important part is Voice acting known in Japan as Seiyuu.
+In Japan the voice acting business is very large (130 registered voice acting schools) compared to other parts of the world. With a range of talent from all age groups using their voice to create incredible living characters.
+If a series is popular in Japan then the anime studio may decide to hold a 'special event' where the Seiyuus talk about their experience, share their thoughts on the anime series, perform some scenes.
+
+Gintama - Probably the most popular Seiyuu special events in Japan. They hold it nearly every year.
+Note: The Seiyuu for Kagura, the red haired character is also the same Seiyuu for Happy from Fairy Tail.
+https://youtu.be/-_1fX5aAHLo
+https://youtu.be/QaN4iz0HO00
+
+Hetalia Seiyuu event (started at 48mins)
+https://youtu.be/H6cy2aHd374?t=48m28s
+
+Series like One Piece, Naruto and Dragon Ball despite popularity never hold such events. It really all depends on the anime studio and Seiyuu (confidence. schedule)
+Naruto/Boruto and mixed
+https://youtu.be/wEqvMnBmh5A
+
+Dragon Ball - You may find it a little hard to follow
+https://youtu.be/ZusPutJ5AFw
+
+Some events do not even have the Seiyuu performing, but just talking about their characters in said anime series.
+Nanatsu no Taizi
+https://youtu.be/TtPQb4OI4Jk
+
+Other times, these special events tend to be not have an audience and appear more as variety shows.
+Konosuba
+https://youtu.be/VfcrugyoSao
+
+Due to advances in mic technology and the fact more people use headphones and watch anime on demand. Some Anime Studios experiment with different mics.
+https://youtu.be/nQa8S3-_uz4?t=1m43s
+
+and I end this lesson with a very short video
+https://youtu.be/7zbBIu7YL9E
+Note she also does the voice for Chopper in One Piece
