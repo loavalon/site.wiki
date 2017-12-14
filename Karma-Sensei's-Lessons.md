@@ -6,17 +6,17 @@ In the last Anime meeting it was clear that some of you do not know your Shonen 
 
 These terms usually refer to the targeted demographic for a series (manga, anime etc)
 
-Kodomomuke/Kodomo series intended for children. Example: Doraemon - the most popular anime series in recent Japanese history. Watched by young and old, but targeted for children usually under 13 years old.
+**Kodomomuke/Kodomo** series intended for children. Example: Doraemon - the most popular anime series in recent Japanese history. Watched by young and old, but targeted for children usually under 13 years old.
 
-Shonen/Shounen series are intended for boys/teenagers/young men usually under the age of 18. Examples are: One Piece, Bleach, Naruto, Dragon Ball.  More action and adventure orientated.
+**Shonen/Shounen** series are intended for boys/teenagers/young men usually under the age of 18. Examples are: One Piece, Bleach, Naruto, Dragon Ball.  More action and adventure orientated.
 
-Shojo/Shoujo series are the female equivalent to Shonen, so aimed towards girls/young women under 18 years of age. Examples: Sailor Moon, Ore Monogatari. Basically series that have more relationship building like romance.
+**Shojo/Shoujo** series are the female equivalent to Shonen, so aimed towards girls/young women under 18 years of age. Examples: Sailor Moon, Ore Monogatari. Basically series that have more relationship building like romance.
 
 Despite these age groups both Shonen and Shojo are highly mainstream and thus many readers/viewers fall outside the intended demographic.
 
-Seinen are aimed for young men 18+. These type of series then to be more violent/psychological and is not censored. So there are nude, sex scenes etc. Examples: Ghost in the Shell, Re:Zero, Black Lagoon, One Punch Man, Himouto! Umaru-chan
+**Seinen** are aimed for young men 18+. These type of series then to be more violent/psychological and is not censored. So there are nude, sex scenes etc. Examples: Ghost in the Shell, Re:Zero, Black Lagoon, One Punch Man, Himouto! Umaru-chan
 
-Josei are intended for young women 18+ of age. This series are much like Shojo but with added layers to relationships, making them more realistic and of course they are nude, sex scenes included. They can also cover darker topics like rape, affairs and infidelity. Examples: Gokusen, Nana, Nodame Cantabile, Honey and Clover
+**Josei** are intended for young women 18+ of age. This series are much like Shojo but with added layers to relationships, making them more realistic and of course they are nude, sex scenes included. They can also cover darker topics like rape, affairs and infidelity. Examples: Gokusen, Nana, Nodame Cantabile, Honey and Clover
 
 More info at: http://www.japanesewithanime.com/2016/07/shounen-shoujo-seinen-josei-difference.html
 
