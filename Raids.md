@@ -42,12 +42,12 @@ What if I didnt make it to the training raid?
 </details>
 <details>
  <summary>Gorseval</summary>
- <a href="https://www.youtube.com/watch?v=J6SnUnsppPc">Video guide by Tekkit</a>
+ <a href="https://www.youtube.com/watch?v=J6SnUnsppPc">Encounter guide by Tekkit</a>
 </details>
 <details>
  <summary>Sabetha</summary>
- <a href="https://www.youtube.com/watch?v=tTLbXX8ofX8">Video guide by Minder</a>
- <a href="https://youtu.be/NBYiFa77H9E">Green Bombs</a>
+ <a href="https://www.youtube.com/watch?v=tTLbXX8ofX8">Encounter guide by Minder</a>
+ <a href="https://youtu.be/NBYiFa77H9E">Guide Green Bombs</a>
 </details>
 <details>
  <summary>Slothasor</summary>
@@ -63,12 +63,12 @@ What if I didnt make it to the training raid?
 </details>
 <details>
  <summary>Siege the Stronghold</summary>
- <a href="https://www.youtube.com/watch?v=xWMlyoyZiMg">Video guide by GS</a>
- <a href="https://youtu.be/RYzVhIDxz90">Chrono Cave</a>
+ <a href="https://www.youtube.com/watch?v=xWMlyoyZiMg">Encounter guide by GS</a>
+ <a href="https://youtu.be/RYzVhIDxz90">Guide Chrono Cave</a>
 </details>
 <details>
  <summary>Keep Construct</summary>
- <a href="https://www.youtube.com/watch?v=_hnwSDCpjYw">Video guide by Tim Keute</a>
+ <a href="https://www.youtube.com/watch?v=_hnwSDCpjYw">Encounter guide by Tim Keute</a>
 </details>
 <details>
  <summary>Xera</summary>
@@ -80,14 +80,14 @@ What if I didnt make it to the training raid?
 </details>
 <details>
  <summary>Mursaat Overseer</summary>
- <a href="https://www.youtube.com/watch?v=GvOaz4mH6dw">Video guide by Minder</a>
+ <a href="https://www.youtube.com/watch?v=GvOaz4mH6dw">Encounter guide by Minder</a>
 </details>
 <details>
  <summary>Samarog</summary>
- <a href="https://www.youtube.com/watch?v=5YDhWvS-9QY">Video guide by Minder</a>
+ <a href="https://www.youtube.com/watch?v=5YDhWvS-9QY">Encounter guide by Minder</a>
 </details>
 <details>
  <summary>Deimos</summary>
- <a href="https://youtu.be/wXddTCozEIk">Video guide by Nervin</a>
+ <a href="https://youtu.be/wXddTCozEIk">Guide Hand kiting</a>
 </details>
 </details>
