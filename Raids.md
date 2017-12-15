@@ -15,6 +15,16 @@ You can check meta builds at:
 - [snowcrows.com](https://snowcrows.com/builds/)
 - [lucky-noobs.com](https://lucky-noobs.com/) (in German)
 
+Check your food too:
+
+| Build         | Nourishment   | Food  |
+| ------------- |:-------------:| -----:|
+| DPS Power      | [Fruitcake](https://wiki.guildwars2.com/index.php?title=Tin_of_Fruitcake) | [Squash Soup](https://wiki.guildwars2.com/wiki/Bowl_of_Sweet_and_Spicy_Butternut_Squash_Soup) |
+| DPS Condi      | [Focusing Cristal](https://wiki.guildwars2.com/wiki/Toxic_Focusing_Crystal)      |   [Veggie Pizza](https://wiki.guildwars2.com/index.php?title=Rare_Veggie_Pizza) |
+| PS | [Focusing Cristal](https://wiki.guildwars2.com/wiki/Toxic_Focusing_Crystal)      |    [Veggie Pizza](https://wiki.guildwars2.com/index.php?title=Rare_Veggie_Pizza) |
+| Chrono DPS | [T Maintenance Oil](https://wiki.guildwars2.com/wiki/Toxic_Maintenance_Oil)      |    [Squash Soup](https://wiki.guildwars2.com/wiki/Bowl_of_Sweet_and_Spicy_Butternut_Squash_Soup) |
+| Heal Druid | [B Maintenance Oil](https://wiki.guildwars2.com/index.php?title=Bountiful_Maintenance_Oil)      |    [Rice Balls](https://wiki.guildwars2.com/index.php?title=Delicious_Rice_Ball) |
+
 How long does a training last?
 - Usually 2 hours long
 
