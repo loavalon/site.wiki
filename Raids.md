@@ -95,7 +95,7 @@ What if I didnt make it to the training raid?
 
 | Build         | Nourishment   | Food  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
+| [snowcrows.com](https://snowcrows.com/builds/)      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 | zebra stripes | are neat      |    $1 |
