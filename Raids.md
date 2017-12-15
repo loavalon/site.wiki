@@ -7,7 +7,7 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 What are the requirements to raid?
 - All gear should be minimum exotic quality
 - All stats and sigils/runes however should be from meta builds
-- [Discord](https://discordapp.com/download)
+- Discord
 - Willingness to learn
 
 You can check meta builds at:
