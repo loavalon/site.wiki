@@ -48,7 +48,7 @@ What if I didnt make it to the training raid?
  <summary>Expand to check some quick Boss Guides (Work in Progress)</summary>
  <details>
  <summary>Vale Guardian</summary>
- ...work in progress...
+ <a href="https://www.youtube.com/watch?v=IiSsq85T23Q">Encounter guide by Tekkit</a>
 </details>
 <details>
  <summary>Gorseval</summary>
