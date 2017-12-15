@@ -62,7 +62,6 @@ What if I didnt make it to the training raid?
 </details>
 <details>
  <summary>Siege the Stronghold</summary>
- <iframe width="560" height="315" src="https://www.youtube.com/embed/xWMlyoyZiMg" frameborder="0" gesture="media" allow="encrypted-media" allowfullscreen></iframe>
  <a href="https://www.youtube.com/watch?v=xWMlyoyZiMg">Video guide by GS 22 June 2016</a>
 </details>
 <details>
