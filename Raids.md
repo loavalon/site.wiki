@@ -7,7 +7,7 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 What are the requirements to raid?
 - All gear should be minimum exotic quality
 - All stats and sigils/runes however should be from meta builds
-- Team Speak 3
+- Discord
 - Willingness to learn
 
 You can check meta builds at:
@@ -20,10 +20,10 @@ How long does a training last?
 
 How do I sign up for the training raid?
 - You can fill up the following form [goo.gl/votvLy](https://goo.gl/votvLy)
-- You can also request changes or cancel your sign up through this chat
+- You can also request changes or cancel your sign up through Discord #raids chat
 
 Sign ups are weekly. 
-- Sign up ends every Wednesday
+- Sign up starts Sunday and ends Wednesday
 
 How do I know if I made it into the training squad?
 - You can check the google sheet with the list [goo.gl/5G1EcX](https://goo.gl/5G1EcX)
@@ -41,8 +41,8 @@ What if I didnt make it to the training raid?
  ...work in progress...
 </details>
 <details>
- <summary>Gorseval</summary>
- ...work in progress...
+ summary>Gorseval</summary>
+ <a href="https://www.youtube.com/watch?v=J6SnUnsppPc">Video guide by Tekkit</a>
 </details>
 <details>
  <summary>Sabetha</summary>
