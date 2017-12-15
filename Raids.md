@@ -91,3 +91,12 @@ What if I didnt make it to the training raid?
  <a href="https://youtu.be/wXddTCozEIk">Guide Hand kiting</a>
 </details>
 </details>
+
+
+| Build         | Nourishment   | Food  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+| zebra stripes | are neat      |    $1 |
+| zebra stripes | are neat      |    $1 |
