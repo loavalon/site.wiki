@@ -41,7 +41,7 @@ What if I didnt make it to the training raid?
  ...work in progress...
 </details>
 <details>
- summary>Gorseval</summary>
+ <summary>Gorseval</summary>
  <a href="https://www.youtube.com/watch?v=J6SnUnsppPc">Video guide by Tekkit</a>
 </details>
 <details>
