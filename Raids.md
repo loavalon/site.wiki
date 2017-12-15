@@ -9,6 +9,10 @@ What are the requirements to raid?
 - All stats and sigils/runes however should be from meta builds
 - [Discord](https://discordapp.com/download)
 - Willingness to learn
+- <details>
+ <summary>Food (Work in Progress)</summary>
+ </details>
+
 
 You can check meta builds at:
 - [qtfy.eu](https://qtfy.eu/guildwars/builds/)
@@ -91,12 +95,3 @@ What if I didnt make it to the training raid?
  <a href="https://youtu.be/wXddTCozEIk">Guide Hand kiting</a>
 </details>
 </details>
-
-
-| Build         | Nourishment   | Food  |
-| ------------- |:-------------:| -----:|
-| [snowcrows.com](https://snowcrows.com/builds/)      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-| zebra stripes | are neat      |    $1 |
-| zebra stripes | are neat      |    $1 |
