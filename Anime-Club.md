@@ -33,33 +33,26 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Kamisama Kiss](https://myanimelist.net/anime/14713/Kamisama_Hajimemashita)
-- [New Game!](https://myanimelist.net/anime/31953/New_Game)
-- [Sweetness & Lightning](https://myanimelist.net/anime/32828/Amaama_to_Inazuma)
-- [Yona of the Dawn](https://myanimelist.net/anime/25013/Akatsuki_no_Yona)
+- [Made in Abyss](https://myanimelist.net/anime/34599/Made_in_Abyss)
 
 ### Backlog
 
-- [Cowboy Bebop](https://myanimelist.net/anime/1/Cowboy_Bebop)
-- [D.Gray-man](https://myanimelist.net/manga/24/DGray-man)
 - [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan)
 - [Devil is a part-timer](https://myanimelist.net/anime/15809/Hataraku_Maou-sama)
 - [Dimension W](https://myanimelist.net/anime/31163/Dimension_W)
-- [Food Wars! Shokugeki no Soma](https://myanimelist.net/anime/28171/Shokugeki_no_Souma)
 - [Girls und Panzer](https://myanimelist.net/anime/14131/Girls_und_Panzer)
-- [Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann)
 - [Himouto! Umaru-chan](https://myanimelist.net/anime/28825/Himouto_Umaru-chan)
-- [Hunter X Hunter](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011)
+- [Kamisama Kiss](https://myanimelist.net/anime/14713/Kamisama_Hajimemashita)
 - [Karas](https://myanimelist.net/anime/389/Karas)
 - [Kurozuka](https://myanimelist.net/anime/5039/Kurozuka)
 - [One Piece](https://myanimelist.net/anime/21/One_Piece)
 - [Overlord](https://myanimelist.net/anime/29803/Overlord)
-- [Shimoneta: A Boring World Where the Concept of Dirty Jokes Doesn't Exist](https://myanimelist.net/anime/29786/Shimoneta_to_Iu_Gainen_ga_Sonzai_Shinai_Taikutsu_na_Sekai)
 - [Seikimatsu Occult Gakuin](https://myanimelist.net/anime/6974/Seikimatsu_Occult_Gakuin)
+- [Yona of the Dawn](https://myanimelist.net/anime/25013/Akatsuki_no_Yona)
 
 ### Popularity
 
-[Latest poll result](http://www.strawpoll.me/embed_1/14563414/r).
+[Latest poll result](http://www.strawpoll.me/14615005/r).
 
 ### Frequently used sites
 
