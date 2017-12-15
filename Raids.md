@@ -9,10 +9,6 @@ What are the requirements to raid?
 - All stats and sigils/runes however should be from meta builds
 - [Discord](https://discordapp.com/download)
 - Willingness to learn
-- <details>
- <summary>Food (Work in Progress)</summary>
- </details>
-
 
 You can check meta builds at:
 - [qtfy.eu](https://qtfy.eu/guildwars/builds/)
