@@ -75,6 +75,7 @@ What if I didnt make it to the training raid?
 <details>
  <summary>Siege the Stronghold</summary>
  <a href="https://www.youtube.com/watch?v=xWMlyoyZiMg">Encounter guide by GS</a>
+ <br>
  <a href="https://youtu.be/RYzVhIDxz90">Guide Chrono Cave</a>
 </details>
 <details>
