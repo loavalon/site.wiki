@@ -57,6 +57,7 @@ What if I didnt make it to the training raid?
 <details>
  <summary>Sabetha</summary>
  <a href="https://www.youtube.com/watch?v=tTLbXX8ofX8">Encounter guide by Minder</a>
+ <br>
  <a href="https://youtu.be/NBYiFa77H9E">Guide Green Bombs</a>
 </details>
 <details>
