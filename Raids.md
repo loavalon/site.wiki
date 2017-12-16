@@ -45,7 +45,7 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 
 
 <details>
- <summary><b>Expand to check some quick Boss Guides (Work in Progress)</b></summary>
+ <summary><b>Expand to check some Boss Guides</b></summary>
  <details>
  <summary>Vale Guardian</summary>
  <a href="https://www.youtube.com/watch?v=IiSsq85T23Q">Encounter guide by Tekkit</a>
@@ -62,11 +62,11 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 </details>
 <details>
  <summary>Slothasor</summary>
- ...work in progress...
+ <a href="https://www.youtube.com/watch?v=PsJCZ9evrTA">Encounter guide by W4lhalla</a>
 </details>
 <details>
  <summary>Prison Camp</summary>
- ...work in progress...
+ <a href="https://www.youtube.com/watch?v=wEMMRwoM56Q">Encounter guide by Tekkit</a>
 </details>
 <details>
  <summary>Matthias Gabrel</summary>
@@ -84,11 +84,11 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 </details>
 <details>
  <summary>Xera</summary>
- ...work in progress...
+  <a href="https://www.youtube.com/watch?v=_yW0fAMquXw">Encounter guide by Nike</a>
 </details>
 <details>
  <summary>Cairn the Indomitable</summary>
- ...work in progress...
+ <a href="https://www.youtube.com/watch?v=z3lrizelhMg">Encounter guide by WhitetopGames</a>
 </details>
 <details>
  <summary>Mursaat Overseer</summary>
@@ -100,6 +100,8 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 </details>
 <details>
  <summary>Deimos</summary>
+ <a href="https://www.youtube.com/watch?v=04KJ9Mtocmw">Encounter guide by Tekkit</a>
+ <br>
  <a href="https://youtu.be/wXddTCozEIk">Guide Hand kiting</a>
 </details>
 </details>
