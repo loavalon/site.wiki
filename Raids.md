@@ -4,18 +4,18 @@ Short link to raid sign-up form: [goo.gl/votvLy](https://goo.gl/votvLy)
 
 Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 
-What are the requirements to raid?
+#### What are the requirements to raid?
 - All gear should be minimum exotic quality
 - All stats and sigils/runes however should be from meta builds
 - Discord
 - Willingness to learn
 
-You can check meta builds at:
+#### You can check meta builds at:
 - [qtfy.eu](https://qtfy.eu/guildwars/builds/)
 - [snowcrows.com](https://snowcrows.com/builds/)
 - [lucky-noobs.com](https://lucky-noobs.com/) (in German)
 
-Check your food too:
+#### Check your food too:
 
 | Build         | Nourishment   | Food  |
 | ------------- |:-------------:| -----:|
@@ -25,27 +25,27 @@ Check your food too:
 | Chrono DPS | [T Maintenance Oil](https://wiki.guildwars2.com/wiki/Toxic_Maintenance_Oil)      |    [Squash Soup](https://wiki.guildwars2.com/wiki/Bowl_of_Sweet_and_Spicy_Butternut_Squash_Soup) |
 | Heal Druid | [B Maintenance Oil](https://wiki.guildwars2.com/index.php?title=Bountiful_Maintenance_Oil)      |    [Rice Balls](https://wiki.guildwars2.com/index.php?title=Delicious_Rice_Ball) |
 
-How long does a training last?
+#### How long does a training last?
 - Usually 2 hours long
 
-How do I sign up for the training raid?
+#### How do I sign up for the training raid?
 - You can fill up the following form [goo.gl/votvLy](https://goo.gl/votvLy)
 - You can also request changes or cancel your sign up through Discord #raids chat
 
-Sign ups are weekly. 
+#### Sign ups are weekly. 
 - Sign up starts Sunday and ends Wednesday
 
-How do I know if I made it into the training squad?
+#### How do I know if I made it into the training squad?
 - You can check the google sheet with the list [goo.gl/5G1EcX](https://goo.gl/5G1EcX)
 - First signed up are first served. Other sign ups automatically are considered reservees.
 
-What if I didnt make it to the training raid?
+#### What if I didnt make it to the training raid?
 - Stick around, a squad member might not show up.
 - You are added to the head of the queue for next week.
 
 
 <details>
- <summary>Expand to check some quick Boss Guides (Work in Progress)</summary>
+ <summary><b>Expand to check some quick Boss Guides (Work in Progress)</b></summary>
  <details>
  <summary>Vale Guardian</summary>
  <a href="https://www.youtube.com/watch?v=IiSsq85T23Q">Encounter guide by Tekkit</a>
