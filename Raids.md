@@ -19,18 +19,18 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 
 | Build         | Nourishment   | Food  |
 | ------------- |:-------------:| -----:|
-| DPS Power      | [Fruitcake](https://wiki.guildwars2.com/index.php?title=Tin_of_Fruitcake) | [Squash Soup](https://wiki.guildwars2.com/wiki/Bowl_of_Sweet_and_Spicy_Butternut_Squash_Soup) |
-| DPS Condi      | [Focusing Cristal](https://wiki.guildwars2.com/wiki/Toxic_Focusing_Crystal)      |   [Veggie Pizza](https://wiki.guildwars2.com/index.php?title=Rare_Veggie_Pizza) |
-| Berserker | [Focusing Cristal](https://wiki.guildwars2.com/wiki/Toxic_Focusing_Crystal)      |    [Veggie Pizza](https://wiki.guildwars2.com/index.php?title=Rare_Veggie_Pizza) |
-| Chrono DPS | [T Maintenance Oil](https://wiki.guildwars2.com/wiki/Toxic_Maintenance_Oil)      |    [Squash Soup](https://wiki.guildwars2.com/wiki/Bowl_of_Sweet_and_Spicy_Butternut_Squash_Soup) |
-| Heal Druid | [B Maintenance Oil](https://wiki.guildwars2.com/index.php?title=Bountiful_Maintenance_Oil)      |    [Rice Balls](https://wiki.guildwars2.com/index.php?title=Delicious_Rice_Ball) |
+| <sub><b>DPS Power</b></sub>      | [<sub>Fruitcake</sub>](https://wiki.guildwars2.com/index.php?title=Tin_of_Fruitcake) | [<sub>Squash Soup</sub>](https://wiki.guildwars2.com/wiki/Bowl_of_Sweet_and_Spicy_Butternut_Squash_Soup) |
+| <sub><b>DPS Condi</b></sub>      | [<sub>Focusing Cristal</sub>](https://wiki.guildwars2.com/wiki/Toxic_Focusing_Crystal)      |   [<sub>Veggie Pizza</sub>](https://wiki.guildwars2.com/index.php?title=Rare_Veggie_Pizza) |
+| <sub><b>Berserker</b></sub> | [<sub>Focusing Cristal</sub>](https://wiki.guildwars2.com/wiki/Toxic_Focusing_Crystal)      |    [<sub>Veggie Pizza</sub>](https://wiki.guildwars2.com/index.php?title=Rare_Veggie_Pizza) |
+| <sub><b>Chrono DPS</b></sub> | [<sub>T Maintenance Oil</sub>](https://wiki.guildwars2.com/wiki/Toxic_Maintenance_Oil)      |    [<sub>Squash Soup</sub>](https://wiki.guildwars2.com/wiki/Bowl_of_Sweet_and_Spicy_Butternut_Squash_Soup) |
+| <sub><b>Heal Druid</b></sub> | [<sub>B Maintenance Oil</sub>](https://wiki.guildwars2.com/index.php?title=Bountiful_Maintenance_Oil)      |    [<sub>Rice Balls</sub>](https://wiki.guildwars2.com/index.php?title=Delicious_Rice_Ball) |
 
 #### How long does a training last?
 - Usually 2 hours long
 
 #### How do I sign up for the training raid?
 - You can fill up the following form [goo.gl/votvLy](https://goo.gl/votvLy)
-- You can also request changes or cancel your sign up through Discord #raids chat
+- You can also request changes or cancel your sign up through *Discord #raids* chat
 
 #### Sign ups are weekly. 
 - Sign up starts Sunday and ends Wednesday
