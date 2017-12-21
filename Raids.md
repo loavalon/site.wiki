@@ -114,4 +114,8 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
  <summary>Mursaat Overseer</summary>
  <a href="https://dps.report/khtX-20171214-221555_mo">14/12/2017</a>
 </details>
+<details>
+ <summary>Samarog</summary>
+ <a href="https://dps.report/0rX5-20171221-205920_sam">21/12/2017</a>
+</details>
 </details>
