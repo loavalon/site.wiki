@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 20 Dec 2017: [Yosuga no Sora](https://myanimelist.net/anime/8861/Yosuga_no_Sora__In_Solitude_Where_We_Are_Least_Alone) [Karas](https://myanimelist.net/anime/389/Karas) [New Game!](https://myanimelist.net/anime/31953/New_Game) [Aria the Animation](https://myanimelist.net/anime/477/Aria_The_Animation)
 - 13 Dec 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 9 and 10, [Shimoneta](https://myanimelist.net/anime/29786/Shimoneta_to_Iu_Gainen_ga_Sonzai_Shinai_Taikutsu_na_Sekai)
 - 06 Dec 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 7 and 8, [Ao no Exorcist](https://myanimelist.net/anime/9919/Ao_no_Exorcist)
 - 29 Nov 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 5 and 6, [Karin](https://myanimelist.net/anime/469/Karin)
@@ -33,7 +34,9 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Made in Abyss](https://myanimelist.net/anime/34599/Made_in_Abyss)
+- [Hunter X Hunter 2011](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011)
+- [Ajin](https://myanimelist.net/anime/31580/Ajin)
+- [Overlord](https://myanimelist.net/anime/29803/Overlord)
 
 ### Backlog
 
@@ -43,10 +46,9 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Girls und Panzer](https://myanimelist.net/anime/14131/Girls_und_Panzer)
 - [Himouto! Umaru-chan](https://myanimelist.net/anime/28825/Himouto_Umaru-chan)
 - [Kamisama Kiss](https://myanimelist.net/anime/14713/Kamisama_Hajimemashita)
-- [Karas](https://myanimelist.net/anime/389/Karas)
 - [Kurozuka](https://myanimelist.net/anime/5039/Kurozuka)
+- [Made in Abyss](https://myanimelist.net/anime/34599/Made_in_Abyss)
 - [One Piece](https://myanimelist.net/anime/21/One_Piece)
-- [Overlord](https://myanimelist.net/anime/29803/Overlord)
 - [Seikimatsu Occult Gakuin](https://myanimelist.net/anime/6974/Seikimatsu_Occult_Gakuin)
 - [Yona of the Dawn](https://myanimelist.net/anime/25013/Akatsuki_no_Yona)
 
