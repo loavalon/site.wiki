@@ -64,6 +64,7 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 <details>
  <summary>Slothasor</summary>
  <a href="https://www.youtube.com/watch?v=PsJCZ9evrTA">Encounter guide by W4lhalla</a>
+ <a href="https://www.youtube.com/watch?v=NVxxkhEEI1Y">Garrulous encounter guide by Woodenpotatoes</a>
 </details>
 <details>
  <summary>Prison Camp</summary>
