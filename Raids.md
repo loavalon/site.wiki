@@ -8,6 +8,7 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 #### What are the requirements to raid?
 - All gear should be minimum exotic quality
 - All stats and sigils/runes however should be from meta builds
+- Some masteries such as Updraft and Bouncing Mushrooms
 - Discord
 - Willingness to learn
 
