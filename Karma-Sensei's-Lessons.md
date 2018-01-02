@@ -74,3 +74,29 @@ https://youtu.be/nQa8S3-_uz4?t=1m43s
 and I end this lesson with a very short video
 https://youtu.be/7zbBIu7YL9E
 Note she also does the voice for Chopper in One Piece
+
+
+## **Lesson #4 - 15/12/17**
+
+As mentioned in the previous lesson, there are two main components to Anime production. Voice acting which is showcased the most and Animation itself.
+Storyboarding, directing scenes and animation are done before voice acting part of the production.
+Below are two videos from Danny Choo visiting some anime studios
+https://youtu.be/bvYxaNVsTWQ
+https://youtu.be/R3_6GHMO6PE
+After the voicing part there is a quality check and any anime is redone quickly if need be. Then the distribution part (via the TV channels/online streaming) is carried out to bring us Anime.
+
+On a side note: Animation in Japan has received a lot of backlash and criticism in the last couple of years as some studios were found to hire immigrants to work for them while paying them a fraction compared to their Japanese colleagues.
+
+
+## **Lesson #5 - 18/12/17**
+
+In Japan there are 4 times in 1 year where anime series come out: 
+Winter - January
+Spring - March/April
+Summer - July
+Fall -  September/October
+
+Thus, the popularity of anime series isn't only affected by the story, artwork etc. But also what time of the year it airs. It is well recorded that Fall and Spring seasons tend to get the most viewership and dips somewhat in Summer and Winter. Some say this is because it lines up with the school year. School in Japan start in April then break for the Summer holidays in July before returning in September and breaking up for the winter holidays around Christmas.
+Whatever the reason, anime distributors try to bring in viewers by placing popular shows in Winter or Summer, but mostly Winter as Summer is a lost cause >.>
+
+There are many sites that details shows coming out in the next seasons. One such site I use is [AniChart](http://anichart.net/winter-2018)... Of course [MyAnimeList](https://myanimelist.net/anime/season/2018/winter) also has their version . Do check out the descriptions and see what series peak your interest for you to watch next season :smile:
