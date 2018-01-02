@@ -1,7 +1,7 @@
 **Karma-Sensei here. Well, seems like alot of you folks don't know much about Anime and Manga. Filthy normies. Well fear not, Karma-sama I mean Sensei is here. *claps***
 **Let's get to it!**
 
-## **Lesson 1 - 8/12/17**
+## **Lesson #1 - 8/12/17**
 In the last Anime meeting it was clear that some of you do not know your Shonen from your Shojo. Here is a brief explanation on them.
 
 These terms usually refer to the targeted demographic for a series (manga, anime etc)
