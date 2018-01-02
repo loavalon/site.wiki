@@ -36,7 +36,7 @@ Now for series like Re:Zero which are based off light novels. Things can be a li
 
 Anime studios can sometimes create stories themselves with some guidance. Like with the first Full Metal Alchemist  (ending only) or more recently Dragon Ball Super.
 
-Detailed explanation on anime production at: https://washiblog.wordpress.com/2011/01/18/anime-production-detailed-guide-to-how-anime-is-made-and-the-talent-behind-it/
+[Detailed explanation on anime production](https://washiblog.wordpress.com/2011/01/18/anime-production-detailed-guide-to-how-anime-is-made-and-the-talent-behind-it/)
 
 
 ## **Lesson #3 - 14/12/17**
