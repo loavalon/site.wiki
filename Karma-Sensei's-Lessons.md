@@ -50,8 +50,7 @@ Note: The Seiyuu for Kagura, the red haired character is also the same Seiyuu fo
 [Hetalia Seiyuu event](https://youtu.be/H6cy2aHd374?t=48m28s) (starts at 48mins)
 
 Series like One Piece, Naruto and Dragon Ball despite popularity never hold such events. It really all depends on the anime studio and Seiyuu (confidence. schedule)
-Naruto/Boruto and mixed
-https://youtu.be/wEqvMnBmh5A
+[Naruto/Boruto and mixed](https://youtu.be/wEqvMnBmh5A)
 
 [Dragon Ball](https://youtu.be/ZusPutJ5AFw) - You may find it a little hard to follow
 
