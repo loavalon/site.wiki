@@ -61,8 +61,7 @@ Some events do not even have the Seiyuu performing, but just talking about their
 Other times, these special events tend to be not have an audience and appear more as variety shows.
 [Konosuba](https://youtu.be/VfcrugyoSao)
 
-Due to advances in mic technology and the fact more people use headphones and watch anime on demand. Some Anime Studios experiment with different mics.
-https://youtu.be/nQa8S3-_uz4?t=1m43s
+Due to advances in mic technology and the fact more people use headphones and watch anime on demand. [Some Anime Studios experiment with different mics.](https://youtu.be/nQa8S3-_uz4?t=1m43s)
 
 [And I end this lesson with a very short video](https://youtu.be/7zbBIu7YL9E)
 Note she also does the voice for Chopper in One Piece
