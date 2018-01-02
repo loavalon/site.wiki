@@ -72,9 +72,7 @@ Note she also does the voice for Chopper in One Piece
 
 As mentioned in the previous lesson, there are two main components to Anime production. Voice acting which is showcased the most and Animation itself.
 Storyboarding, directing scenes and animation are done before voice acting part of the production.
-Below are two videos from Danny Choo visiting some anime studios
-https://youtu.be/bvYxaNVsTWQ
-https://youtu.be/R3_6GHMO6PE
+Here ares some videos from [Danny Choo visiting anime studios](https://youtu.be/bvYxaNVsTWQ) and [one more](https://youtu.be/R3_6GHMO6PE)
 After the voicing part there is a quality check and any anime is redone quickly if need be. Then the distribution part (via the TV channels/online streaming) is carried out to bring us Anime.
 
 On a side note: Animation in Japan has received a lot of backlash and criticism in the last couple of years as some studios were found to hire immigrants to work for them while paying them a fraction compared to their Japanese colleagues.
