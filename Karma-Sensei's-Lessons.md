@@ -44,14 +44,10 @@ There are several parts that turn pieces of artwork into Anime. One such importa
 In Japan the voice acting business is very large (130 registered voice acting schools) compared to other parts of the world. With a range of talent from all age groups using their voice to create incredible living characters.
 If a series is popular in Japan then the anime studio may decide to hold a 'special event' where the Seiyuus talk about their experience, share their thoughts on the anime series, perform some scenes.
 
-Gintama - Probably the most popular Seiyuu special events in Japan. They hold it nearly every year.
+[Gintama](https://youtu.be/-_1fX5aAHLo)- Probably the most popular Seiyuu special events in Japan. They hold it nearly every year. [More](https://youtu.be/QaN4iz0HO00)
 Note: The Seiyuu for Kagura, the red haired character is also the same Seiyuu for Happy from Fairy Tail.
-https://youtu.be/-_1fX5aAHLo
 
-https://youtu.be/QaN4iz0HO00
-
-Hetalia Seiyuu event (started at 48mins)
-https://youtu.be/H6cy2aHd374?t=48m28s
+[Hetalia Seiyuu event](https://youtu.be/H6cy2aHd374?t=48m28s) (starts at 48mins)
 
 Series like One Piece, Naruto and Dragon Ball despite popularity never hold such events. It really all depends on the anime studio and Seiyuu (confidence. schedule)
 Naruto/Boruto and mixed
