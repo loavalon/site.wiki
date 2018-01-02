@@ -53,22 +53,18 @@ Series like One Piece, Naruto and Dragon Ball despite popularity never hold such
 Naruto/Boruto and mixed
 https://youtu.be/wEqvMnBmh5A
 
-Dragon Ball - You may find it a little hard to follow
-https://youtu.be/ZusPutJ5AFw
+[Dragon Ball](https://youtu.be/ZusPutJ5AFw) - You may find it a little hard to follow
 
 Some events do not even have the Seiyuu performing, but just talking about their characters in said anime series.
-Nanatsu no Taizi
-https://youtu.be/TtPQb4OI4Jk
+[Nanatsu no Taizi](https://youtu.be/TtPQb4OI4Jk)
 
 Other times, these special events tend to be not have an audience and appear more as variety shows.
-Konosuba
-https://youtu.be/VfcrugyoSao
+[Konosuba](https://youtu.be/VfcrugyoSao)
 
 Due to advances in mic technology and the fact more people use headphones and watch anime on demand. Some Anime Studios experiment with different mics.
 https://youtu.be/nQa8S3-_uz4?t=1m43s
 
-and I end this lesson with a very short video
-https://youtu.be/7zbBIu7YL9E
+[And I end this lesson with a very short video](https://youtu.be/7zbBIu7YL9E)
 Note she also does the voice for Chopper in One Piece
 
 
