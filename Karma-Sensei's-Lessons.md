@@ -18,7 +18,7 @@ Despite these age groups both Shonen and Shojo are highly mainstream and thus ma
 
 **Josei** are intended for young women 18+ of age. This series are much like Shojo but with added layers to relationships, making them more realistic and of course they are nude, sex scenes included. They can also cover darker topics like rape, affairs and infidelity. Examples: Gokusen, Nana, Nodame Cantabile, Honey and Clover
 
-More info at: http://www.japanesewithanime.com/2016/07/shounen-shoujo-seinen-josei-difference.html
+[More info](http://www.japanesewithanime.com/2016/07/shounen-shoujo-seinen-josei-difference.html)
 
 
 ## **Lesson #2 - 11/1217**
