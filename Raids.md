@@ -83,6 +83,8 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
  <a href="https://www.youtube.com/watch?v=xWMlyoyZiMg">Encounter guide by GS</a>
  <br>
  <a href="https://youtu.be/RYzVhIDxz90">Guide Chrono Cave</a>
+ <br>
+ <a href="https://youtu.be/qeJcpXIJ5-U?t=3m15s">Back Warg AyinMaiden</a>
 </details>
 <details>
  <summary>Keep Construct</summary>
