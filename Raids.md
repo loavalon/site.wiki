@@ -118,6 +118,14 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 <details>
  <summary><b>Expand to check logs from previous kills</b></summary>
 <details>
+ <summary>Vale Guardian</summary>
+ <a href="https://dps.report/8RdR-20180104-211002_vg">04/01/2018</a>
+</details>
+<details>
+ <summary>Gorseval</summary>
+ <a href="https://dps.report/uRkj-20180104-222236_gorse">04/01/2018</a>
+</details>
+<details>
  <summary>Slothasor</summary>
  <a href="https://dps.report/B5HK-20171228-213706_sloth">28/12/2017</a>
 </details> 
