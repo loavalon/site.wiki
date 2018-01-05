@@ -54,63 +54,63 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 </details>
 <details>
  <summary>Gorseval</summary>
- <a href="https://www.youtube.com/watch?v=J6SnUnsppPc">Encounter guide by Tekkit</a>
+ <a href="https://www.youtube.com/watch?v=J6SnUnsppPc"target="_blank">Encounter guide by Tekkit</a>
 </details>
 <details>
  <summary>Sabetha</summary>
- <a href="https://www.youtube.com/watch?v=tTLbXX8ofX8">Encounter guide by Minder</a>
+ <a href="https://www.youtube.com/watch?v=tTLbXX8ofX8"target="_blank">Encounter guide by Minder</a>
  <br>
  <a href="https://youtu.be/NBYiFa77H9E">Guide Green Bombs</a>
 </details>
 <details>
  <summary>Slothasor</summary>
- <a href="https://www.youtube.com/watch?v=PsJCZ9evrTA">Encounter guide by W4lhalla</a>
+ <a href="https://www.youtube.com/watch?v=PsJCZ9evrTA"target="_blank">Encounter guide by W4lhalla</a>
 <br>
- <a href="https://www.youtube.com/watch?v=NVxxkhEEI1Y">Garrulous encounter guide by Woodenpotatoes</a>
+ <a href="https://www.youtube.com/watch?v=NVxxkhEEI1Y"target="_blank">Garrulous encounter guide by Woodenpotatoes</a>
 <br>
- <a href="http://dulfy.net/2016/03/15/gw2-slothasor-salvation-pass-raid-guide/#Imbued_Mushrooms">Mushroom timers</a>
+ <a href="http://dulfy.net/2016/03/15/gw2-slothasor-salvation-pass-raid-guide/#Imbued_Mushrooms"target="_blank">Mushroom timers</a>
 </details>
 <details>
  <summary>Prison Camp</summary>
- <a href="https://www.youtube.com/watch?v=wEMMRwoM56Q">Encounter guide by Tekkit</a>
+ <a href="https://www.youtube.com/watch?v=wEMMRwoM56Q"target="_blank">Encounter guide by Tekkit</a>
 </details>
 <details>
  <summary>Matthias Gabrel</summary>
- <a href="http://dulfy.net/2016/03/16/gw2-matthias-gabrel-salvation-pass-raid-guide/">Written encounter guide by Dulfy</a>
+ <a href="http://dulfy.net/2016/03/16/gw2-matthias-gabrel-salvation-pass-raid-guide/"target="_blank">Written encounter guide by Dulfy</a>
 </details>
 <details>
  <summary>Siege the Stronghold</summary>
- <a href="https://www.youtube.com/watch?v=xWMlyoyZiMg">Encounter guide by GS</a>
+ <a href="https://www.youtube.com/watch?v=xWMlyoyZiMg"target="_blank">Encounter guide by GS</a>
  <br>
- <a href="https://youtu.be/RYzVhIDxz90">Guide Chrono Cave</a>
+ <a href="https://youtu.be/RYzVhIDxz90"target="_blank">Guide Chrono Cave</a>
  <br>
- <a href="https://youtu.be/qeJcpXIJ5-U?t=3m15s">Back Warg AyinMaiden</a>
+ <a href="https://youtu.be/qeJcpXIJ5-U?t=3m15s"target="_blank">Back Warg AyinMaiden</a>
 </details>
 <details>
  <summary>Keep Construct</summary>
- <a href="https://www.youtube.com/watch?v=_hnwSDCpjYw">Encounter guide by Tim Keute</a>
+ <a href="https://www.youtube.com/watch?v=_hnwSDCpjYw"target="_blank">Encounter guide by Tim Keute</a>
 </details>
 <details>
  <summary>Xera</summary>
-  <a href="https://www.youtube.com/watch?v=_yW0fAMquXw">Encounter guide by Nike</a>
+  <a href="https://www.youtube.com/watch?v=_yW0fAMquXw"target="_blank">Encounter guide by Nike</a>
 </details>
 <details>
  <summary>Cairn the Indomitable</summary>
- <a href="https://www.youtube.com/watch?v=z3lrizelhMg">Encounter guide by WhitetopGames</a>
+ <a href="https://www.youtube.com/watch?v=z3lrizelhMg"target="_blank">Encounter guide by WhitetopGames</a>
 </details>
 <details>
  <summary>Mursaat Overseer</summary>
- <a href="https://www.youtube.com/watch?v=GvOaz4mH6dw">Encounter guide by Minder</a>
+ <a href="https://www.youtube.com/watch?v=GvOaz4mH6dw"target="_blank">Encounter guide by Minder</a>
 </details>
 <details>
  <summary>Samarog</summary>
- <a href="https://www.youtube.com/watch?v=5YDhWvS-9QY">Encounter guide by Minder</a>
+ <a href="https://www.youtube.com/watch?v=5YDhWvS-9QY"target="_blank">Encounter guide by Minder</a>
 </details>
 <details>
  <summary>Deimos</summary>
- <a href="https://www.youtube.com/watch?v=04KJ9Mtocmw">Encounter guide by Tekkit</a>
+ <a href="https://www.youtube.com/watch?v=04KJ9Mtocmw"target="_blank">Encounter guide by Tekkit</a>
  <br>
- <a href="https://youtu.be/wXddTCozEIk">Guide Hand kiting</a>
+ <a href="https://youtu.be/wXddTCozEIk"target="_blank">Guide Hand kiting</a>
 </details>
 </details>
 <br>
@@ -119,22 +119,22 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
  <summary><b>Expand to check logs from previous kills</b></summary>
 <details>
  <summary>Vale Guardian</summary>
- <a href="https://dps.report/8RdR-20180104-211002_vg">04/01/2018</a>
+ <a href="https://dps.report/8RdR-20180104-211002_vg"target="_blank">04/01/2018</a>
 </details>
 <details>
  <summary>Gorseval</summary>
- <a href="https://dps.report/uRkj-20180104-222236_gorse">04/01/2018</a>
+ <a href="https://dps.report/uRkj-20180104-222236_gorse"target="_blank">04/01/2018</a>
 </details>
 <details>
  <summary>Slothasor</summary>
- <a href="https://dps.report/B5HK-20171228-213706_sloth">28/12/2017</a>
+ <a href="https://dps.report/B5HK-20171228-213706_sloth"target="_blank">28/12/2017</a>
 </details> 
 <details>
  <summary>Mursaat Overseer</summary>
- <a href="https://dps.report/khtX-20171214-221555_mo">14/12/2017</a>
+ <a href="https://dps.report/khtX-20171214-221555_mo"target="_blank">14/12/2017</a>
 </details>
 <details>
  <summary>Samarog</summary>
- <a href="https://dps.report/0rX5-20171221-205920_sam">21/12/2017</a>
+ <a href="https://dps.report/0rX5-20171221-205920_sam"target="_blank">21/12/2017</a>
 </details>
 </details>
