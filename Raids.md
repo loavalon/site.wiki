@@ -76,7 +76,7 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 </details>
 <details>
  <summary>Matthias Gabrel</summary>
- <a href="http://dulfy.net/2016/03/16/gw2-matthias-gabrel-salvation-pass-raid-guide/"target="_blank">Written encounter guide by Dulfy</a>
+ <a href="http://dulfy.net/2016/03/16/gw2-matthias-gabrel-salvation-pass-raid-guide/" target="_blank">Written encounter guide by Dulfy</a>
 </details>
 <details>
  <summary>Siege the Stronghold</summary>
