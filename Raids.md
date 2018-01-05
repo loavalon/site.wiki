@@ -50,7 +50,7 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
  <summary><b>Expand to check some Boss Guides</b></summary>
  <details>
  <summary>Vale Guardian</summary>
- <a href="https://www.youtube.com/watch?v=IiSsq85T23Q">Encounter guide by Tekkit</a>
+ <a href="https://www.youtube.com/watch?v=IiSsq85T23Q"target="_blank">Encounter guide by Tekkit</a>
 </details>
 <details>
  <summary>Gorseval</summary>
