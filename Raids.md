@@ -119,22 +119,22 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
  <summary><b>Expand to check logs from previous kills</b></summary>
 <details>
  <summary>Vale Guardian</summary>
- <a href="https://dps.report/8RdR-20180104-211002_vg" target="_blank" >04/01/2018</a>
+ <a href="https://dps.report/8RdR-20180104-211002_vg" target="_blank">04/01/2018</a>
 </details>
 <details>
  <summary>Gorseval</summary>
- <a href="https://dps.report/uRkj-20180104-222236_gorse" target="_blank" >04/01/2018</a>
+ <a href="https://dps.report/uRkj-20180104-222236_gorse" target="_blank">04/01/2018</a>
 </details>
 <details>
  <summary>Slothasor</summary>
- <a href="https://dps.report/B5HK-20171228-213706_sloth" target="_blank" >28/12/2017</a>
+ <a href="https://dps.report/B5HK-20171228-213706_sloth" target="_blank">28/12/2017</a>
 </details> 
 <details>
  <summary>Mursaat Overseer</summary>
- <a href="https://dps.report/khtX-20171214-221555_mo" target="_blank" >14/12/2017</a>
+ <a href="https://dps.report/khtX-20171214-221555_mo" target="_blank">14/12/2017</a>
 </details>
 <details>
  <summary>Samarog</summary>
- <a href="https://dps.report/0rX5-20171221-205920_sam" target="_blank" >21/12/2017</a>
+ <a href="https://dps.report/0rX5-20171221-205920_sam" target="_blank">21/12/2017</a>
 </details>
 </details>
