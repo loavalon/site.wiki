@@ -36,16 +36,16 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Hunter X Hunter 2011](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011)
-- [Ajin](https://myanimelist.net/anime/31580/Ajin)
 
 ### Backlog
 
+- [Ajin](https://myanimelist.net/anime/31580/Ajin)
 - [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan)
 - [Devil is a part-timer](https://myanimelist.net/anime/15809/Hataraku_Maou-sama)
 - [Dimension W](https://myanimelist.net/anime/31163/Dimension_W)
 - [Girls und Panzer](https://myanimelist.net/anime/14131/Girls_und_Panzer)
 - [Himouto! Umaru-chan](https://myanimelist.net/anime/28825/Himouto_Umaru-chan)
+- [Hunter X Hunter 2011](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011)
 - [Kamisama Kiss](https://myanimelist.net/anime/14713/Kamisama_Hajimemashita)
 - [Kurozuka](https://myanimelist.net/anime/5039/Kurozuka)
 - [Made in Abyss](https://myanimelist.net/anime/34599/Made_in_Abyss)
