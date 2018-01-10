@@ -78,7 +78,7 @@ On a side note: Animation in Japan has received a lot of backlash and criticism 
 
 ## **Lesson #5 - 18/12/17** - Anime Seasons
 
-In Japan there are 4 times in 1 year where anime series come out: 
+In Japan there are 4 times in 1 year where anime series come out:  
 Winter - January
 Spring - March/April
 Summer - July
