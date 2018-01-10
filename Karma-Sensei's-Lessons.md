@@ -1,7 +1,7 @@
 **Karma-Sensei here. Well, seems like alot of you folks don't know much about Anime and Manga. Filthy normies. Well fear not, Karma-sama I mean Sensei is here. *claps***
 **Let's get to it!**
 
-## **Lesson #1 - 8/12/17**
+## **Lesson #1 - 8/12/17** - Manga Major Genre
 In the last Anime meeting it was clear that some of you do not know your Shonen from your Shojo. Here is a brief explanation on them.
 
 These terms usually refer to the targeted demographic for a series (manga, anime etc)
@@ -21,7 +21,7 @@ Despite these age groups both Shonen and Shojo are highly mainstream and thus ma
 [More info](http://www.japanesewithanime.com/2016/07/shounen-shoujo-seinen-josei-difference.html)
 
 
-## **Lesson #2 - 11/1217**
+## **Lesson #2 - 11/1217** - Anime Source Material and the Basics of how Anime comes about
 Where does Anime come from?
 There are different sources available to production companies and anime studios when creating an anime series.
 The most common sources of them are: 1.Manga , 2 Light Novels (not exactly like the western Novels, might be discussed in another lesson :D), 3. Anime Studios 
@@ -39,7 +39,7 @@ Anime studios can sometimes create stories themselves with some guidance. Like w
 [Detailed explanation on anime production](https://washiblog.wordpress.com/2011/01/18/anime-production-detailed-guide-to-how-anime-is-made-and-the-talent-behind-it/)
 
 
-## **Lesson #3 - 14/12/17**
+## **Lesson #3 - 14/12/17** - Voice Acting in Anime
 There are several parts that turn pieces of artwork into Anime. One such important part is Voice acting known in Japan as Seiyuu.
 In Japan the voice acting business is very large (130 registered voice acting schools) compared to other parts of the world. With a range of talent from all age groups using their voice to create incredible living characters.
 If a series is popular in Japan then the anime studio may decide to hold a 'special event' where the Seiyuus talk about their experience, share their thoughts on the anime series, perform some scenes.
@@ -66,7 +66,7 @@ Due to advances in mic technology and the fact more people use headphones and wa
 Note she also does the voice for Chopper in One Piece
 
 
-## **Lesson #4 - 15/12/17**
+## **Lesson #4 - 15/12/17** - Animation and Studios
 
 As mentioned in the previous lesson, there are two main components to Anime production. Voice acting which is showcased the most and Animation itself.
 Storyboarding, directing scenes and animation are done before voice acting part of the production.
@@ -76,7 +76,7 @@ After the voicing part there is a quality check and any anime is redone quickly 
 On a side note: Animation in Japan has received a lot of backlash and criticism in the last couple of years as some studios were found to hire immigrants to work for them while paying them a fraction compared to their Japanese colleagues.
 
 
-## **Lesson #5 - 18/12/17**
+## **Lesson #5 - 18/12/17** - Anime Seasons
 
 In Japan there are 4 times in 1 year where anime series come out: 
 Winter - January
@@ -89,7 +89,7 @@ Whatever the reason, anime distributors try to bring in viewers by placing popul
 
 There are many sites that details shows coming out in the next seasons. One such site I use is [AniChart](http://anichart.net/winter-2018)... Of course [MyAnimeList](https://myanimelist.net/anime/season/2018/winter) also has their version . Do check out the descriptions and see what series peak your interest for you to watch next season :smile:
 
-## **Lesson #6 - 10/1/18**
+## **Lesson #6 - 10/1/18** - Vocaloid and Dancloid
 Well as some of us watched a concert last week. I will make this lessons about Vocaloids and Danceloids.
 Vocaloids
 In 2004 a piece of software aimed for music writers and professional muscians in general was commercially released. Vocaloid is a singing voice synthesizer, meaning that it will sing the lyrics to your own song using its library of voices. The software was promoted by various companies including Yamaha.
