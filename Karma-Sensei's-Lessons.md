@@ -89,7 +89,7 @@ Whatever the reason, anime distributors try to bring in viewers by placing popul
 
 There are many sites that details shows coming out in the next seasons. One such site I use is [AniChart](http://anichart.net/winter-2018)... Of course [MyAnimeList](https://myanimelist.net/anime/season/2018/winter) also has their version . Do check out the descriptions and see what series peak your interest for you to watch next season :smile:
 
-## **Lesson #6 - 10/1/18** - Vocaloid and Dancloid
+## **Lesson #6 - 10/1/18** - Vocaloid and Danceloid
 Well as some of us watched a concert last week. I will make this lessons about Vocaloids and Danceloids.
 Vocaloids
 In 2004 a piece of software aimed for music writers and professional muscians in general was commercially released. Vocaloid is a singing voice synthesizer, meaning that it will sing the lyrics to your own song using its library of voices. The software was promoted by various companies including Yamaha.
