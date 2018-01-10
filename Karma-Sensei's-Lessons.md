@@ -90,15 +90,20 @@ Whatever the reason, anime distributors try to bring in viewers by placing popul
 There are many sites that details shows coming out in the next seasons. One such site I use is [AniChart](http://anichart.net/winter-2018)... Of course [MyAnimeList](https://myanimelist.net/anime/season/2018/winter) also has their version . Do check out the descriptions and see what series peak your interest for you to watch next season :smile:
 
 ## **Lesson #6 - 10/1/18** - Vocaloid and Danceloid
+
 Well as some of us watched a concert last week. I will make this lessons about Vocaloids and Danceloids.
-Vocaloids
+
+**Vocaloids**
+
 In 2004 a piece of software aimed for music writers and professional muscians in general was commercially released. Vocaloid is a singing voice synthesizer, meaning that it will sing the lyrics to your own song using its library of voices. The software was promoted by various companies including Yamaha.
 Eventually around 2007 things started to take a different turn with it. Personas were given with some of the softwares.  One of the first was the well known Hatsune Miku. Over the following years, more personas to vocaloids were created. They too are referred to vocaloids. (image)
-Danceloid
+
+**Danceloid**
+
 Theses Vocaloids became so popular online via nico and youtube that some people (mostly female fans- professional dancers) would choreograph dances for the songs. Over time these dancers became known as Danceloids.
 In time those behind Vocaloids saw an opportunity to make more money and so the Vocaloid Concerts or mostly known as the Hatsune Miku concerts was born.
-So here is the process using one of my favourite Vocaloids song.
-[This is Luka Luka Night Fever by Megurine Luka](https://youtu.be/MgJpQmiNE1U)
-[This is a Danceloid for the song](https://youtu.be/TdEmMAAyBdA)
-[When both are put together](https://youtu.be/ScSW9C3DF18)
+So here is the process using one of my favourite Vocaloids song:  
+[This is Luka Luka Night Fever by Megurine Luka](https://youtu.be/MgJpQmiNE1U)  
+[This is a Danceloid for the song](https://youtu.be/TdEmMAAyBdA)  
+[When both are put together](https://youtu.be/ScSW9C3DF18)  
 [At a concert](https://youtu.be/_R_Vk5s_N70)
