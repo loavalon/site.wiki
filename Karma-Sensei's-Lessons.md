@@ -79,9 +79,9 @@ On a side note: Animation in Japan has received a lot of backlash and criticism 
 ## **Lesson #5 - 18/12/17** - Anime Seasons
 
 In Japan there are 4 times in 1 year where anime series come out:  
-Winter - January
-Spring - March/April
-Summer - July
+Winter - January  
+Spring - March/April  
+Summer - July  
 Fall -  September/October
 
 Thus, the popularity of anime series isn't only affected by the story, artwork etc. But also what time of the year it airs. It is well recorded that Fall and Spring seasons tend to get the most viewership and dips somewhat in Summer and Winter. Some say this is because it lines up with the school year. School in Japan start in April then break for the Summer holidays in July before returning in September and breaking up for the winter holidays around Christmas.
