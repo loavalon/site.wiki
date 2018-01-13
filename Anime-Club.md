@@ -37,20 +37,26 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Kemonozune](https://myanimelist.net/anime/1454/Kemonozume)
-- [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV)
-- [Seikimatsu Occult Gakuin](https://myanimelist.net/anime/6974/Seikimatsu_Occult_Gakuin)
+- [Kakegurui](https://myanimelist.net/anime/34933/Kakegurui)
+- [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome)
+- [Seitokai Yakuindomo](https://myanimelist.net/anime/8675/Seitokai_Yakuindomo)
 
 ### Backlog
 
-- [Ajin](https://myanimelist.net/anime/31580/Ajin)
+- [Cowboy Bebop](https://myanimelist.net/anime/1/Cowboy_Bebop)
 - [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan)
 - [Dimension W](https://myanimelist.net/anime/31163/Dimension_W)
 - [Girls und Panzer](https://myanimelist.net/anime/14131/Girls_und_Panzer)
 - [Himouto! Umaru-chan](https://myanimelist.net/anime/28825/Himouto_Umaru-chan)
+- [Hunter x Hunter](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011)
+- [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV)
 - [Kamisama Kiss](https://myanimelist.net/anime/14713/Kamisama_Hajimemashita)
+- [Kenichi: the Mightiest Disciple](https://myanimelist.net/anime/1559/Shijou_Saikyou_no_Deshi_Kenichi)
 - [Kurozuka](https://myanimelist.net/anime/5039/Kurozuka)
 - [Made in Abyss](https://myanimelist.net/anime/34599/Made_in_Abyss)
+- [Seikimatsu Occult Gakuin](https://myanimelist.net/anime/6974/Seikimatsu_Occult_Gakuin)
+- [Shokugeki no Souma](https://myanimelist.net/anime/28171/Shokugeki_no_Souma)
+- [Tengen Toppa Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann)
 - [Yona of the Dawn](https://myanimelist.net/anime/25013/Akatsuki_no_Yona)
 
 ### Popularity
