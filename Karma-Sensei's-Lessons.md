@@ -95,7 +95,7 @@ Well as some of us watched a concert last week. I will make this lessons about V
 
 **Vocaloids**  
 In 2004 a piece of software aimed for music writers and professional muscians in general was commercially released. Vocaloid is a singing voice synthesizer, meaning that it will sing the lyrics to your own song using its library of voices. The software was promoted by various companies including Yamaha.
-Eventually around 2007 things started to take a different turn with it. Personas were given with some of the softwares.  One of the first was the well known Hatsune Miku. Over the following years, more personas to vocaloids were created. They too are referred to vocaloids. (image)
+Eventually around 2007 things started to take a different turn with it. Personas were given with some of the softwares.  One of the first was the well known Hatsune Miku. Over the following years, more personas to vocaloids were created. They too are referred to vocaloids. ![](https://static.zerochan.net/VOCALOID.full.1515667.jpg)
 
 **Danceloid**  
 Theses Vocaloids became so popular online via nico and youtube that some people (mostly female fans- professional dancers) would choreograph dances for the songs. Over time these dancers became known as Danceloids.
