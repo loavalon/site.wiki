@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 24 Jan 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 15 and 16, [Dimension W](https://myanimelist.net/anime/31163/Dimension_W)
 - 17 Jan 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 13 and 14, [Made in Abyss](https://myanimelist.net/anime/34599/Made_in_Abyss)
 - 10 Jan 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 11 and 12, [Ga-Rei: Zero](https://myanimelist.net/anime/4725/Ga-Rei__Zero)
 - 03 Jan 2018: [Fairy Tail](https://myanimelist.net/anime/6702/Fairy_Tail), [D.Gray-man](https://myanimelist.net/anime/1482/DGray-man)
@@ -62,7 +63,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Popularity
 
-[Latest poll result](http://www.strawpoll.me/14867621/r).
+[Latest poll result](http://www.strawpoll.me/14920015/r).
 
 ### Frequently used sites
 
