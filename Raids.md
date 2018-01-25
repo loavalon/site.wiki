@@ -69,6 +69,8 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
  <a href="https://www.youtube.com/watch?v=NVxxkhEEI1Y"target="_blank">Garrulous encounter guide by Woodenpotatoes</a>
 <br>
  <a href="http://dulfy.net/2016/03/15/gw2-slothasor-salvation-pass-raid-guide/#Imbued_Mushrooms"target="_blank">Mushroom timers</a>
+<a href="https://media.discordapp.net/attachments/358782719087345676/396057012288618506/gw457_-_Kopie.jpg?width=580&height=410"target="_blank">Mushroom path 1</a>
+<a href="https://media.discordapp.net/attachments/358782719087345676/396057033897672705/gw456_-_Kopie.jpg?width=683&height=411"target="_blank">Mushroom path 2</a>
 </details>
 <details>
  <summary>Prison Camp</summary>
