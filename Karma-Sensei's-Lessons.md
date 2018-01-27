@@ -112,7 +112,9 @@ AMV - Anime Music Video are fan made music videos made of clips from either a si
 
 More recently, AMVN have started surfacing online. Usually with a darker tone. I believe the N represents Nightmare.
 AMV's are an issue of legal debate as many would argue it breaches copyright laws. Despite that, many are produced each year. These can be entered into AMV competition at Anime Expos and be awarded.  
-Here are a few of my favourite AMVs (All received awards):  
+
+Here are a few of my favourite AMVs (All received awards): 
+ 
 https://youtu.be/oT_TMjG0ULs  
 https://youtu.be/_NXrTujMP50  
 https://youtu.be/vhh-0od8VRQ  
