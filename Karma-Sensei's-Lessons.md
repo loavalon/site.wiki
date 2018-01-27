@@ -109,6 +109,7 @@ So here is the process using one of my favourite Vocaloids song:
 ## **Lesson #7 - 27/1/18** - AMV  
 
 AMV - Anime Music Video are fan made music videos made of clips from either a single or multiple anime. The best AMV are where the audio matches the edited animation either from the rhythm or theme. These types of AMV are the majority of whats on the internet, however they are another type of AMV where instead of a music audio track it is audio from a comedy sketch.  
+
 More recently, AMVN have started surfacing online. Usually with a darker tone. I believe the N represents Nightmare.
 AMV's are an issue of legal debate as many would argue it breaches copyright laws. Despite that, many are produced each year. These can be entered into AMV competition at Anime Expos and be awarded.  
 Here are a few of my favourite AMVs (All received awards):  
