@@ -70,16 +70,6 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 <br>
  <a href="http://dulfy.net/2016/03/15/gw2-slothasor-salvation-pass-raid-guide/#Imbued_Mushrooms"target="_blank">Mushroom timers</a>
 <br>
-<details>
- <summary>Mushroom Timers</summary>
- | Mushroom         | Time (rotation 1)   | Time (rotation 2)  |
-| ------------- |:-------------:| -----:|
-| <sub><b>Mushroom 1</b></sub>      | 7:00 | 3:40 |
-| <sub><b>Mushroom 2</b></sub>      | 6:10      |   2:50 |
-| <sub><b>Mushroom 3</b></sub> | 5:20      |    2:00 |
-| <sub><b>Mushroom 4</b></sub> | 4:30      |    1:10 |
-</details>
-<br>
 <a href="https://media.discordapp.net/attachments/358782719087345676/396057012288618506/gw457_-_Kopie.jpg?width=580&height=410"target="_blank">Mushroom path POV 1</a>
 <br>
 <a href="https://media.discordapp.net/attachments/358782719087345676/396057033897672705/gw456_-_Kopie.jpg?width=683&height=411"target="_blank">Mushroom path POV 2</a>
