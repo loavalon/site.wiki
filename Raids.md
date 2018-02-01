@@ -135,12 +135,24 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 </details>
 <details>
  <summary>Slothasor</summary>
- <a href="https://dps.report/B5HK-20171228-213706_sloth" target="_blank">28/12/2017</a>
+ <a href="https://dps.report/Ms9P-20180201-212010_sloth" target="_blank">01/02/2018</a>
+<br/>
+<a href="https://dps.report/B5HK-20171228-213706_sloth" target="_blank">28/12/2017</a>
+</details>
+<details>
+ <summary>Matthias Gabrel</summary>
+ <a href="https://dps.report/4u1F-20180201-222734_matt" target="_blank">01/02/2018</a>
+</details>
+<details>
+ <summary>Cairn</summary>
+ <a href="https://dps.report/0NXk-20180201-224403_cairn" target="_blank">01/02/2018</a>
 </details> 
 <details>
  <summary>Mursaat Overseer</summary>
- <a href="https://dps.report/XWVq-20180111-211413_mo" target="_blank">11/01/2018</a><br/>
-
+<a href="https://dps.report/4B3v-20180201-225336_mo" target="_blank">01/02/2018</a>
+<br/>
+ <a href="https://dps.report/XWVq-20180111-211413_mo" target="_blank">11/01/2018</a>
+<br/>
  <a href="https://dps.report/khtX-20171214-221555_mo" target="_blank">14/12/2017</a>
 </details>
 <details>
