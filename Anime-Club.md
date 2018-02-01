@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 31 Jan 2018: [Kurozuka](https://myanimelist.net/anime/5039/Kurozuka), [Shinmai Maou no Testament](https://myanimelist.net/anime/23233/Shinmai_Maou_no_Testament), [Girls und Panzer](https://myanimelist.net/anime/14131/Girls_und_Panzer), [Zero no Tsukaima](https://myanimelist.net/anime/1195/Zero_no_Tsukaima) 
 - 24 Jan 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 15 and 16, [Dimension W](https://myanimelist.net/anime/31163/Dimension_W)
 - 17 Jan 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 13 and 14, [Made in Abyss](https://myanimelist.net/anime/34599/Made_in_Abyss)
 - 10 Jan 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 11 and 12, [Ga-Rei: Zero](https://myanimelist.net/anime/4725/Ga-Rei__Zero)
