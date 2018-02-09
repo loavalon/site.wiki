@@ -134,6 +134,6 @@ So anyway, for you guys to better understand what I mean by MMD. Here are a few 
 [Frozen Gangnam Style](https://youtu.be/85gLPeigWSo)  
 
 Righty, so I hope you gotten your heads around that as this next bit might blow your otaku minds >.>  
-For the last 2 years certain "talents" have been popping up on Niconico / Nico Nico Douga / Nico Video (Japanese version of YouTube) and on YouTube. These talents are out of the norm. They are virtual YouTubers... (Yes you read that right!) If you are interested in them, then you can reach out to me and I will try to answer any questions regarding this topic. But here is my favorite ones (yes, I'm subscribed to her, don't judge me >.>) Kazuna Ai.  
+For the last 2 years certain "talents" have been popping up on Niconico / Nico Nico Douga / Nico Video (Japanese version of YouTube) and on YouTube. These talents are out of the norm. They are virtual YouTubers... (Yes you read that right!) If you are interested in them, then you can reach out to me and I will try to answer any questions regarding this topic. But here is my favorite ones (yes, I'm subscribed to her, don't judge me >.>) Kizuna Ai.  
 [I study English!](https://youtu.be/TkPIZtHb_fE)  
 [Here she is playing Biohazard 7](https://youtu.be/FyFYH-7Ody0?t=14m3s) - S-she does the cutest swearing you will ever hear >.>  
