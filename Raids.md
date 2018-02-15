@@ -125,6 +125,8 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
  <summary><b>Expand to check logs from previous kills</b></summary>
 <details>
  <summary>Vale Guardian</summary>
+ <a href="https://dps.report/87QT-20180215-213746_vg" target="_blank">15/02/2018</a>
+<br/>
  <a href="https://dps.report/P8mI-20180208-210001_vg" target="_blank">08/02/2018</a>
 <br/>
  <a href="https://dps.report/6IOU-20180111-222334_vg" target="_blank">11/01/2018</a>
@@ -134,6 +136,8 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 </details>
 <details>
  <summary>Gorseval</summary>
+<a href="https://dps.report/1mwG-20180215-221225_gorse" target="_blank">15/02/2018</a>
+<br/>
  <a href="https://dps.report/uRkj-20180104-222236_gorse" target="_blank">04/01/2018</a>
 </details>
 <details>
@@ -148,10 +152,14 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 </details>
 <details>
  <summary>Cairn</summary>
+<a href="https://dps.report/zVS6-20180215-204051_cairn" target="_blank">15/02/2018</a>
+<br/>
  <a href="https://dps.report/0NXk-20180201-224403_cairn" target="_blank">01/02/2018</a>
 </details> 
 <details>
  <summary>Mursaat Overseer</summary>
+<a href="https://dps.report/6Lf1-20180215-205105_mo" target="_blank">15/02/2018</a>
+<br/>
 <a href="https://dps.report/4B3v-20180201-225336_mo" target="_blank">01/02/2018</a>
 <br/>
  <a href="https://dps.report/XWVq-20180111-211413_mo" target="_blank">11/01/2018</a>
@@ -160,7 +168,10 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 </details>
 <details>
  <summary>Samarog</summary>
- <a href="https://dps.report/Byff-20180111-214100_sam" target="_blank">11/01/2018</a><br/>
+<a href="https://dps.report/34JP-20180215-210809_sam" target="_blank">15/02/2018</a>
+<br/>
+ <a href="https://dps.report/Byff-20180111-214100_sam" target="_blank">11/01/2018</a>
+<br/>
  <a href="https://dps.report/0rX5-20171221-205920_sam" target="_blank">21/12/2017</a>
 </details>
 </details>
