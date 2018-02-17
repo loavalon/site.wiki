@@ -31,14 +31,14 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 - Usually 2 hours long
 
 #### How do I sign up for the training raid?
-- You can fill up the following form [goo.gl/votvLy](https://goo.gl/votvLy)
+- You can fill up the following form [goo.gl/1qvN9C](https://goo.gl/1qvN9C) 
 - You can also request changes or cancel your sign up through *Discord #raids* chat
 
 #### Sign ups are weekly. 
 - Sign up starts Sunday and ends Wednesday
 
 #### How do I know if I made it into the training squad?
-- You can check the google sheet with the list [goo.gl/5G1EcX](https://goo.gl/5G1EcX)
+- You can check the google sheet with the list [goo.gl/MhzoHo](https://goo.gl/MhzoHo)
 - First signed up are first served. Other sign ups automatically are considered reservees.
 
 #### What if I didnt make it to the training raid?
