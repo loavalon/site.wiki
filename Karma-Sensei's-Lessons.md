@@ -142,9 +142,12 @@ For the last 2 years certain "talents" have been popping up on Niconico / Nico N
 
 As some of you know that there are many large groups or bands in Asian music industry and Japan is no acception. In fact some accredit Japan for generating the first Idol groups! One of the most popular is AKB48. The all girl group is form of girls and women from the early teens to mid-20's. Usually when a member reaches certain age or wishes to leave group they 'Graduate' it.  
 AKB48 have been so popular that they have formed smaller groups within it like Teams A, K and others. They have also produced side groups suchs as SKE48, NMB48, Nogizaka46, Keyakizaka46 and many more. AKB48 has also promoted and created groups in other countries like Thailand with JKT48. 
+
 Here are some of my favourite songs:  
+
 [AKB48 - Heavy rotation](https://youtu.be/hXkuQnCFXmU)  
-[AKB48 - 渚のcherry](https://youtu.be/C9a1abOUfMw)  
+[AKB48 - 渚のcherry](https://youtu.be/C9a1abOUfMw) 
+ 
 The most popular member in AKB48 history would be Maeda Atsuko (aka Acchan). She had most fans and her graduation was nearly 3 hours long with thousands of viewers watching on air. After her graduation she whent and became a solo singer and actress. She is 26 years old now. [Here you can watch Maeda Atsuko's graduation ceremony.](https://www.youtube.com/watch?v=8AeffkRUlo8) 
 
 The fans of the whole 'Stage48' have created small fan groups that perform and chant alongside idols. (Here is example of such performance.)[https://youtu.be/E9Xi-oCyaKI]   
