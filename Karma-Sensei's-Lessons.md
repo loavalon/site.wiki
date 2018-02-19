@@ -137,3 +137,18 @@ Righty, so I hope you gotten your heads around that as this next bit might blow 
 For the last 2 years certain "talents" have been popping up on Niconico / Nico Nico Douga / Nico Video (Japanese version of YouTube) and on YouTube. These talents are out of the norm. They are virtual YouTubers... (Yes you read that right!) If you are interested in them, then you can reach out to me and I will try to answer any questions regarding this topic. But here is my favorite ones (yes, I'm subscribed to her, don't judge me >.>) Kizuna Ai.  
 [I study English!](https://youtu.be/TkPIZtHb_fE)  
 [Here she is playing Biohazard 7](https://youtu.be/FyFYH-7Ody0?t=14m3s) - S-she does the cutest swearing you will ever hear >.>  
+
+## **Lesson #9 - 16/02/18** - Music bands
+
+As some of you know that there are many large groups or bands in Asian music industry and Japan is no acception. In fact some accredit Japan for generating the first Idol groups! One of the most popular is AKB48. The all girl group is form of girls and women from the early teens to mid-20's. Usually when a member reaches certain age or wishes to leave group they 'Graduate' it.  
+AKB48 have been so popular that they have formed smaller groups within it like Teams A, K and others. They have also produced side groups suchs as SKE48, NMB48, Nogizaka46, Keyakizaka46 and many more. AKB48 has also promoted and created groups in other countries like Thailand with JKT48. 
+Here are some of my favourite songs:  
+(AKB48 - Heavy rotation)[https://youtu.be/hXkuQnCFXmU]  
+(AKB48 - 渚のcherry)[https://youtu.be/C9a1abOUfMw]  
+The most popular member in AKB48 history would be Maeda Atsuko (aka Acchan). She had most fans and her graduation was nearly 3 hours long with thousands of viewers watching on air. After her graduation she whent and became a solo singer and actress. She is 26 years old now. (Here you can watch Maeda Atsuko's graduation ceremony.)[https://www.youtube.com/watch?v=8AeffkRUlo8] 
+
+The fans of the whole 'Stage48' have created small fan groups that perform and chant alongside idols. (Here is example of such performance.)[https://youtu.be/E9Xi-oCyaKI]   
+Some fans turned out to be manga authors or light novel writers and have created series based on the group. (One such is AKB0048.)[https://youtu.be/oCPNrbZdlKs]  
+
+The group and industry were loved by many in Japan but over the last decade they have started to see some criticism, as some of their songs may be perceived as sexual suggestive which is bad considering alot of the AKB48 members are minors.
+In fact there is a rumour stating that Tokyo 2020 are banning the group from appearing despite the international popularity.
