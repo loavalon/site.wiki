@@ -144,7 +144,6 @@ As some of you know that there are many large groups or bands in Asian music ind
 AKB48 have been so popular that they have formed smaller groups within it like Teams A, K and others. They have also produced side groups suchs as SKE48, NMB48, Nogizaka46, Keyakizaka46 and many more. AKB48 has also promoted and created groups in other countries like Thailand with JKT48. 
 
 Here are some of my favourite songs:  
-
 [AKB48 - Heavy rotation](https://youtu.be/hXkuQnCFXmU)  
 [AKB48 - 渚のcherry](https://youtu.be/C9a1abOUfMw) 
  
