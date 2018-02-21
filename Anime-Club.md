@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 21 Feb 2018: [Himouto! Umaru-chan](https://myanimelist.net/anime/28825/Himouto_Umaru-chan),  [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 17
+- 21 Feb 2018: [Himouto! Umaru-chan](https://myanimelist.net/anime/28825/Himouto_Umaru-chan),  [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 17 and 18
 - 14 Feb 2018: [Hanazakari no Kimitachi e](https://en.wikipedia.org/wiki/Hana-Kimi)
 - 07 Feb 2018: [Gate: Jieitai Kanochi nite, Kaku Tatakaeri](https://myanimelist.net/anime/28907/Gate__Jieitai_Kanochi_nite_Kaku_Tatakaeri), [Akatsuki no Yona](https://myanimelist.net/anime/25013/Akatsuki_no_Yona), [Cowboy Bebop](https://myanimelist.net/anime/1/Cowboy_Bebop)  
 - 31 Jan 2018: [Kurozuka](https://myanimelist.net/anime/5039/Kurozuka), [Shinmai Maou no Testament](https://myanimelist.net/anime/23233/Shinmai_Maou_no_Testament), [Girls und Panzer](https://myanimelist.net/anime/14131/Girls_und_Panzer), [Zero no Tsukaima](https://myanimelist.net/anime/1195/Zero_no_Tsukaima) 
