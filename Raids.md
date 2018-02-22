@@ -125,6 +125,8 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
  <summary><b>Expand to check logs from previous kills</b></summary>
 <details>
  <summary>Vale Guardian</summary>
+<a href="https://dps.report/b53y-20180222-200806_vg" target="_blank">22/02/2018</a>
+<br/>
  <a href="https://dps.report/87QT-20180215-213746_vg" target="_blank">15/02/2018</a>
 <br/>
  <a href="https://dps.report/P8mI-20180208-210001_vg" target="_blank">08/02/2018</a>
@@ -136,6 +138,8 @@ Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 </details>
 <details>
  <summary>Gorseval</summary>
+<a href="https://dps.report/lJ9r-20180222-203834_gorse" target="_blank">22/02/2018</a>
+<br/>
 <a href="https://dps.report/1mwG-20180215-221225_gorse" target="_blank">15/02/2018</a>
 <br/>
  <a href="https://dps.report/uRkj-20180104-222236_gorse" target="_blank">04/01/2018</a>
