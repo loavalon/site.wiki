@@ -73,7 +73,16 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 <details>
  <summary>Droped</summary>
 
-- [Dragon Ball](https://myanimelist.net/anime/223/Dragon_Ball)
+- [Dragon Ball](https://myanimelist.net/anime/223/Dragon_Ball)  
+- [Hokuto no Ken](https://myanimelist.net/anime/967/Hokuto_no_Ken)  
+- [Mob Psycho 100](https://myanimelist.net/anime/32182/Mob_Psycho_100)  
+- [Prince of Tennis](https://myanimelist.net/anime/22/Prince_of_Tennis)  
+- [Slam Dunk](https://myanimelist.net/anime/170/Slam_Dunk)  
+- [Hajime No Ippo](https://myanimelist.net/anime/263/Hajime_no_Ippo)  
+- [InuYasha](https://myanimelist.net/anime/249/InuYasha)  
+- [Katekyo Hitman Reborn!](https://myanimelist.net/anime/1604/Katekyo_Hitman_Reborn)  
+- []()  
+- []()  
 </details>
 <br>
 
