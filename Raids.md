@@ -1,7 +1,7 @@
 Short link to this page: [goo.gl/mUBnKj](https://goo.gl/mUBnKj)
 
 Short link to raid sign-up form: [goo.gl/1qvN9C](https://goo.gl/1qvN9C)  
-Short link to raid squad sheet:  [goo.gl/MhzoHo](https://goo.gl/MhzoHo)
+Short link to raid squad sheet:  [goo.gl/ZEmvjD](https://goo.gl/ZEmvjD)
 
 Time: Thursday 19:30-21:30 GMT (20:30-22:30 CET)
 
