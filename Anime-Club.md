@@ -72,6 +72,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 </details>
 <details>
  <summary>Droped</summary>
+
 </details>
 <br>
 
