@@ -49,7 +49,10 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Konohana Kitan](https://myanimelist.net/anime/35241/Konohana_Kitan)
 - [Net-juu no Susume](https://myanimelist.net/anime/36038/Net-juu_no_Susume)
 
+
 ### Backlog
+ <details>
+ <summary>In a run</summary>
 
 - [Cowboy Bebop](https://myanimelist.net/anime/1/Cowboy_Bebop)
 - [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan)
@@ -66,6 +69,11 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Shokugeki no Souma](https://myanimelist.net/anime/28171/Shokugeki_no_Souma)
 - [Tengen Toppa Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann)
 - [Yona of the Dawn](https://myanimelist.net/anime/25013/Akatsuki_no_Yona)
+</details>
+<details>
+ <summary>Droped</summary>
+</details>
+<br>
 
 ### Popularity
 
