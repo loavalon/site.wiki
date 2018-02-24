@@ -73,6 +73,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 <details>
  <summary>Droped</summary>
 
+- [Dragon Ball](https://myanimelist.net/anime/223/Dragon_Ball)
 </details>
 <br>
 
