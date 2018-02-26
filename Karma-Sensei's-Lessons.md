@@ -149,7 +149,7 @@ Here are some of my favourite songs:
  
 The most popular member in AKB48 history would be Maeda Atsuko (aka Acchan). She had most fans and her graduation was nearly 3 hours long with thousands of viewers watching on air. After her graduation she whent and became a solo singer and actress. She is 26 years old now. [Here you can watch Maeda Atsuko's graduation ceremony.](https://www.youtube.com/watch?v=8AeffkRUlo8) 
 
-The fans of the whole 'Stage48' have created small fan groups that perform and chant alongside idols. (Here is example of such performance.)[https://youtu.be/E9Xi-oCyaKI]   
+The fans of the whole 'Stage48' have created small fan groups that perform and chant alongside idols. [Here is example of such performance.](https://youtu.be/E9Xi-oCyaKI)   
 Some fans turned out to be manga authors or light novel writers and have created series based on the group. [One such is AKB0048.](https://youtu.be/oCPNrbZdlKs)  
 
 The group and industry were loved by many in Japan but over the last decade they have started to see some criticism, as some of their songs may be perceived as sexual suggestive which is bad considering alot of the AKB48 members are minors.
