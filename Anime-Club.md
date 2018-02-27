@@ -78,7 +78,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Tatakau Shisho: The Book of Bantorra](https://myanimelist.net/anime/6758/Tatakau_Shisho__The_Book_of_Bantorra) 
 - [Yahari Ore no Seishun Love Comedy wa Machigatteiru.](https://myanimelist.net/anime/14813/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru) 
 - []() 
-- []() 
+
 </details>
 <details>
  <summary>Droped</summary>
@@ -104,10 +104,6 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Hataraku Maou-sama!](https://myanimelist.net/anime/15809/Hataraku_Maou-sama) 
 - [Kemonozume](https://myanimelist.net/anime/1454/Kemonozume) 
 - [Shokugeki no Souma](https://myanimelist.net/anime/28171/Shokugeki_no_Souma) 
-- []() 
-- []() 
-- []() 
-- []() 
 - []() 
 
 </details>
