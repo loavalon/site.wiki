@@ -99,7 +99,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Kujira no Kora wa Sajou ni Utau](https://myanimelist.net/anime/34712/Kujira_no_Kora_wa_Sajou_ni_Utau) 
 - [Yuu☆Yuu☆Hakusho](https://myanimelist.net/anime/392/Yuu%E2%98%86Yuu%E2%98%86Hakusho) 
 - [Zero kara Hajimeru Mahou no Sho](https://myanimelist.net/anime/34176/Zero_kara_Hajimeru_Mahou_no_Sho) 
-- [D.Gray-man]() https://myanimelist.net/anime/1482/DGray-man
+- [D.Gray-man](https://myanimelist.net/anime/1482/DGray-man) 
 - [Tengen Toppa Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann) 
 - [Hataraku Maou-sama!](https://myanimelist.net/anime/15809/Hataraku_Maou-sama) 
 - [Kemonozume](https://myanimelist.net/anime/1454/Kemonozume) 
