@@ -81,7 +81,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 </details>
 <details>
- <summary>Droped</summary>
+ <summary>Dropped</summary>
 
 - [Amaama to Inazuma](https://myanimelist.net/anime/32828/Amaama_to_Inazuma)  
 - [Dragon Ball](https://myanimelist.net/anime/223/Dragon_Ball)  
