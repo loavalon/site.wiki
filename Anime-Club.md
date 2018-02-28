@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 28 Feb 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 19, [Musaigen no Phantom World](https://myanimelist.net/anime/31442/Musaigen_no_Phantom_World)
 - 21 Feb 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 17 and 18,
  [Himouto! Umaru-chan](https://myanimelist.net/anime/28825/Himouto_Umaru-chan)
 - 14 Feb 2018: [Hanazakari no Kimitachi e](https://en.wikipedia.org/wiki/Hana-Kimi)
