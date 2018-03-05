@@ -154,3 +154,12 @@ Some fans turned out to be manga authors or light novel writers and have created
 
 The group and industry were loved by many in Japan but over the last decade they have started to see some criticism, as some of their songs may be perceived as sexual suggestive which is bad considering alot of the AKB48 members are minors.
 In fact there is a rumour stating that Tokyo 2020 are banning the group from appearing despite the international popularity.
+
+## **Lesson #10 -05/03/18** - Capsule hotels  
+
+(A BBC video)[https://www.youtube.com/watch?v=odyF1Ea2Ro8&feature=youtu.be] caught my eye this morning so I thought I would talk about the subject of Capsule hotels.  
+Capsule hotels aka Pod Hotels is a Japanese creation that consists of small rooms stacked like capsules or small storage containers. Although it may look strange they provide travelers/guest with all the normal amenities at a cheap price. 
+Its better for you guys to see it than for me to explain.  
+Here are 2 videos that showcase this topic:  
+(Tokyo Capsule Hotel Experience)[https://www.youtube.com/watch?v=S0-oNv51j9o&feature=youtu.be];  
+(TOKYO CAPSULE HOTEL TOUR)[https://www.youtube.com/watch?v=gNhBiw9pgUo&feature=youtu.be].
