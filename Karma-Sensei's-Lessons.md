@@ -115,7 +115,7 @@ AMV's are an issue of legal debate as many would argue it breaches copyright law
 
 Here are a few of my favourite AMVs (All received awards): 
  
-[AMV Mmm Mmm yeah yeah!](https://youtu.be/oT_TMjG0ULs); 
+[AMV Mmm Mmm yeah yeah!](https://youtu.be/oT_TMjG0ULs);  
 [Anime 404](https://youtu.be/_NXrTujMP50);  
 [Just Funkin' Dandy - Space Dandy AMV](https://youtu.be/vhh-0od8VRQ);  
 [AMV - Shoot Me](https://youtu.be/5_aZ7dDn3rE).  
