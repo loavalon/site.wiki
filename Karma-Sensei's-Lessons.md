@@ -115,10 +115,10 @@ AMV's are an issue of legal debate as many would argue it breaches copyright law
 
 Here are a few of my favourite AMVs (All received awards): 
  
-https://youtu.be/oT_TMjG0ULs  
-https://youtu.be/_NXrTujMP50  
-https://youtu.be/vhh-0od8VRQ  
-https://youtu.be/5_aZ7dDn3rE  
+[AMV Mmm Mmm yeah yeah!](https://youtu.be/oT_TMjG0ULs); 
+[Anime 404](https://youtu.be/_NXrTujMP50);  
+[Just Funkin' Dandy - Space Dandy AMV](https://youtu.be/vhh-0od8VRQ);  
+[AMV - Shoot Me](https://youtu.be/5_aZ7dDn3rE).  
 
 ## **Lesson #8 - 29/01/18** - MMD
 
@@ -157,9 +157,9 @@ In fact there is a rumour stating that Tokyo 2020 are banning the group from app
 
 ## **Lesson #10 -05/03/18** - Capsule hotels  
 
-(A BBC video)[https://www.youtube.com/watch?v=odyF1Ea2Ro8&feature=youtu.be] caught my eye this morning so I thought I would talk about the subject of Capsule hotels.  
+[A BBC video](https://www.youtube.com/watch?v=odyF1Ea2Ro8&feature=youtu.be) caught my eye this morning so I thought I would talk about the subject of Capsule hotels.  
 Capsule hotels aka Pod Hotels is a Japanese creation that consists of small rooms stacked like capsules or small storage containers. Although it may look strange they provide travelers/guest with all the normal amenities at a cheap price. 
 Its better for you guys to see it than for me to explain.  
 Here are 2 videos that showcase this topic:  
-(Tokyo Capsule Hotel Experience)[https://www.youtube.com/watch?v=S0-oNv51j9o&feature=youtu.be];  
-(TOKYO CAPSULE HOTEL TOUR)[https://www.youtube.com/watch?v=gNhBiw9pgUo&feature=youtu.be].
+[Tokyo Capsule Hotel Experience](https://www.youtube.com/watch?v=S0-oNv51j9o&feature=youtu.be);  
+[TOKYO CAPSULE HOTEL TOUR](https://www.youtube.com/watch?v=gNhBiw9pgUo&feature=youtu.be).
