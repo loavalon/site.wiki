@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 07 Mar 2018: [Hataraku Maou-sama!](Hataraku Maou-sama!), [Akame ga Kill!](https://myanimelist.net/anime/22199/Akame_ga_Kill)
 - 28 Feb 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 19 and 20, [Musaigen no Phantom World](https://myanimelist.net/anime/31442/Musaigen_no_Phantom_World)
 - 21 Feb 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 17 and 18,
  [Himouto! Umaru-chan](https://myanimelist.net/anime/28825/Himouto_Umaru-chan)
@@ -114,7 +115,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Popularity
 
-[Latest poll result](https://www.strawpoll.me/15172032/r).
+[Latest poll result](https://www.strawpoll.me/15221679/r).
 
 ### Frequently used sites
 
