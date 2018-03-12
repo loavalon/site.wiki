@@ -47,18 +47,16 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 ### Weekly Suggestions
 
 - [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai)
-- [Danshi Koukousei no Nichijou](https://myanimelist.net/anime/11843/Danshi_Koukousei_no_Nichijou)
-- [Strike Witches](https://myanimelist.net/anime/3667/Strike_Witches)
-- [Konohana Kitan](https://myanimelist.net/anime/35241/Konohana_Kitan)
-- [Net-juu no Susume](https://myanimelist.net/anime/36038/Net-juu_no_Susume)
-- [Sekirei](https://myanimelist.net/anime/4063/Sekirei)
 - [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero) 
+- [Deadman Wonderland](https://myanimelist.net/anime/6880/Deadman_Wonderland)  
+- [Hellsing](https://myanimelist.net/anime/270/Hellsing)
 
 
 ### Backlog
  <details>
  <summary>In a run</summary>
 
+- [Danshi Koukousei no Nichijou](https://myanimelist.net/anime/11843/Danshi_Koukousei_no_Nichijou)
 - [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan)
 - [Girls und Panzer](https://myanimelist.net/anime/14131/Girls_und_Panzer)
 - [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
@@ -69,13 +67,17 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Kamisama Kiss](https://myanimelist.net/anime/14713/Kamisama_Hajimemashita)
 - [Kenichi: the Mightiest Disciple](https://myanimelist.net/anime/1559/Shijou_Saikyou_no_Deshi_Kenichi)
 - [Kurozuka](https://myanimelist.net/anime/5039/Kurozuka)
+- [Konohana Kitan](https://myanimelist.net/anime/35241/Konohana_Kitan)  
 - [Made in Abyss](https://myanimelist.net/anime/34599/Made_in_Abyss)
 - [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome) 
+- [Net-juu no Susume](https://myanimelist.net/anime/36038/Net-juu_no_Susume)  
 - [Samurai Champloo](https://myanimelist.net/anime/205/Samurai_Champloo) 
 - [Seikimatsu Occult Gakuin](https://myanimelist.net/anime/6974/Seikimatsu_Occult_Gakuin)
 - [Seitokai Yakuindomo](https://myanimelist.net/anime/20847/Seitokai_Yakuindomo) 
-- [Shijou Saikyou no Deshi Kenichi](https://myanimelist.net/anime/1559/Shijou_Saikyou_no_Deshi_Kenichi)
+- [Shijou Saikyou no Deshi Kenichi](https://myanimelist.net/anime/1559/Shijou_Saikyou_no_Deshi_Kenichi) 
+- [Sekirei](https://myanimelist.net/anime/4063/Sekirei)  
 - [Shokugeki no Souma](https://myanimelist.net/anime/28171/Shokugeki_no_Souma)
+- [Strike Witches](https://myanimelist.net/anime/3667/Strike_Witches)
 - [Tatakau Shisho: The Book of Bantorra](https://myanimelist.net/anime/6758/Tatakau_Shisho__The_Book_of_Bantorra) 
 - [Tengen Toppa Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann)
 - [Yahari Ore no Seishun Love Comedy wa Machigatteiru.](https://myanimelist.net/anime/14813/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru) 
