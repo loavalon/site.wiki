@@ -47,14 +47,14 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai)
-- [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero) 
+- []
 
 
 ### Backlog
  <details>
  <summary>In a run</summary>
 
+- [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
 - [Danshi Koukousei no Nichijou](https://myanimelist.net/anime/11843/Danshi_Koukousei_no_Nichijou)
 - [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan)
 - [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
@@ -64,6 +64,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Kenichi: the Mightiest Disciple](https://myanimelist.net/anime/1559/Shijou_Saikyou_no_Deshi_Kenichi)
 - [Konohana Kitan](https://myanimelist.net/anime/35241/Konohana_Kitan)  
 - [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome) 
+- [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai)
 - [Net-juu no Susume](https://myanimelist.net/anime/36038/Net-juu_no_Susume)  
 - [Samurai Champloo](https://myanimelist.net/anime/205/Samurai_Champloo) 
 - [Seikimatsu Occult Gakuin](https://myanimelist.net/anime/6974/Seikimatsu_Occult_Gakuin)
