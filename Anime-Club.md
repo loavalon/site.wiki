@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 21 Mar 2018: [Asa made Jugyou Chu!](https://myanimelist.net/anime/12581/Asa_made_Jugyou_Chu)
 - 14 Mar 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 21, [Deadman Wonderland](https://myanimelist.net/anime/6880/Deadman_Wonderland), [Hellsing](https://myanimelist.net/anime/270/Hellsing) 
 - 07 Mar 2018: [Hataraku Maou-sama!](https://myanimelist.net/anime/15809/Hataraku_Maou-sama), [Akame ga Kill!](https://myanimelist.net/anime/22199/Akame_ga_Kill)
 - 28 Feb 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 19 and 20, [Musaigen no Phantom World](https://myanimelist.net/anime/31442/Musaigen_no_Phantom_World)
@@ -47,7 +48,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- 
+- [Love Lab](https://myanimelist.net/anime/16353/Love_Lab)
 
 
 ### Backlog
