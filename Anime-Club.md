@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 28 Mar 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 24 and 25, [Seikimatsu Occult Gakuin](https://myanimelist.net/anime/6974/Seikimatsu_Occult_Gakuin)
 - 21 Mar 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 22 and 23, [Asa made Jugyou Chu!](https://myanimelist.net/anime/12581/Asa_made_Jugyou_Chu)
 - 14 Mar 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 21, [Deadman Wonderland](https://myanimelist.net/anime/6880/Deadman_Wonderland), [Hellsing](https://myanimelist.net/anime/270/Hellsing) 
 - 07 Mar 2018: [Hataraku Maou-sama!](https://myanimelist.net/anime/15809/Hataraku_Maou-sama), [Akame ga Kill!](https://myanimelist.net/anime/22199/Akame_ga_Kill)
@@ -68,7 +69,6 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai)
 - [Net-juu no Susume](https://myanimelist.net/anime/36038/Net-juu_no_Susume)  
 - [Samurai Champloo](https://myanimelist.net/anime/205/Samurai_Champloo) 
-- [Seikimatsu Occult Gakuin](https://myanimelist.net/anime/6974/Seikimatsu_Occult_Gakuin)
 - [Seitokai Yakuindomo](https://myanimelist.net/anime/20847/Seitokai_Yakuindomo) 
 - [Sekirei](https://myanimelist.net/anime/4063/Sekirei)  
 - [Strike Witches](https://myanimelist.net/anime/3667/Strike_Witches)
