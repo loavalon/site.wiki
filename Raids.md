@@ -163,6 +163,10 @@ Time: Thursday 18:30-20:30 GMT (20:30-22:30 CEST)
  <a href="https://https://dps.report/t9w6-20180315-224705_kc" target="_blank">05/03/2018</a>
 </details>
 <details>
+ <summary>Xera</summary>
+ <a href="https://dps.report/DfNP-20180329-215955_xera" target="_blank">29/03/2018</a>
+</details>
+<details>
  <summary>Cairn</summary>
 <a href="https://dps.report/U3KN-20180301-223216_cairn" target="_blank">01/03/2018</a>
 <br/>
