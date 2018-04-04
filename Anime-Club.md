@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 04 Apr 2018: [Valkyrie Drive: Mermaid](https://myanimelist.net/anime/30385/Valkyrie_Drive__Mermaid), [Yuru Camp](https://myanimelist.net/anime/34798/Yuru_Camp%E2%96%B3), [Danshi Koukousei no Nichijou](https://myanimelist.net/anime/11843/Danshi_Koukousei_no_Nichijou), [Isekai Shokudou](https://myanimelist.net/anime/34012/Isekai_Shokudou)
+- 04 Apr 2018: [Valkyrie Drive: Mermaid](https://myanimelist.net/anime/30385/Valkyrie_Drive__Mermaid), [Yuru Camp](https://myanimelist.net/anime/34798/Yuru_Camp%E2%96%B3), [Danshi Koukousei no Nichijou](https://myanimelist.net/anime/11843/Danshi_Koukousei_no_Nichijou), [Isekai Shokudou](https://myanimelist.net/anime/34012/Isekai_Shokudou), [Kino no Tabi: The Beautiful World](https://myanimelist.net/anime/486/Kino_no_Tabi__The_Beautiful_World)
 - 28 Mar 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 24 and 25, [Seikimatsu Occult Gakuin](https://myanimelist.net/anime/6974/Seikimatsu_Occult_Gakuin)
 - 21 Mar 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 22 and 23, [Asa made Jugyou Chu!](https://myanimelist.net/anime/12581/Asa_made_Jugyou_Chu)
 - 14 Mar 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 21, [Deadman Wonderland](https://myanimelist.net/anime/6880/Deadman_Wonderland), [Hellsing](https://myanimelist.net/anime/270/Hellsing) 
