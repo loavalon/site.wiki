@@ -163,3 +163,8 @@ Its better for you guys to see it than for me to explain.
 Here are 2 videos that showcase this topic:  
 [Tokyo Capsule Hotel Experience](https://www.youtube.com/watch?v=S0-oNv51j9o&feature=youtu.be);  
 [TOKYO CAPSULE HOTEL TOUR](https://www.youtube.com/watch?v=gNhBiw9pgUo&feature=youtu.be).
+
+## **Lesson #11 -04/04/18** - Zettai Ryouiki (Absolute Territory)
+
+The zettai ryouiki refers to the portion of a female's thigh between her socks/stockings and shorts/skirt/dress. Although this concept has recently come to be used in real life amongst regular people, its origin lies in our favorite medium, anime!
+[More info](http://tvtropes.org/pmwiki/pmwiki.php/Main/ZettaiRyouiki)
