@@ -58,7 +58,6 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
  <summary>In a run</summary>
 
 - [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
-- [Danshi Koukousei no Nichijou](https://myanimelist.net/anime/11843/Danshi_Koukousei_no_Nichijou)
 - [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan)
 - [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
 - [Hunter x Hunter](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011)
