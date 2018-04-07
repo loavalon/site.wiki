@@ -13,9 +13,8 @@ Time: Thursday 18:30-20:30 GMT (20:30-22:30 CEST)
 - Willingness to learn
 
 #### You can check meta builds at:
-- [qtfy.eu](https://qtfy.eu/guildwars/builds/)
 - [snowcrows.com](https://snowcrows.com/builds/)
-- [lucky-noobs.com](https://lucky-noobs.com/) (in German)
+- [Metabattle](https://metabattle.com/wiki/MetaBattle_Wiki)
 
 #### Check your food too:
 
