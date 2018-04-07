@@ -174,8 +174,6 @@ Time: Thursday 18:30-20:30 GMT (20:30-22:30 CEST)
 <a href="https://dps.report/zVS6-20180215-204051_cairn" target="_blank">15/02/2018</a>
 <br/>
  <a href="https://dps.report/0NXk-20180201-224403_cairn" target="_blank">01/02/2018</a>
-<br/>
- <a href="https://dps.report/xY4T-20180405-212232_cairn" target="_blank">05/04/2018</a>
 </details> 
 <details>
  <summary>Mursaat Overseer</summary>
@@ -190,8 +188,6 @@ Time: Thursday 18:30-20:30 GMT (20:30-22:30 CEST)
  <a href="https://dps.report/XWVq-20180111-211413_mo" target="_blank">11/01/2018</a>
 <br/>
  <a href="https://dps.report/khtX-20171214-221555_mo" target="_blank">14/12/2017</a>
-<br/>
- <a href="https://dps.report/nFRn-20180405-213435_mo" target="_blank">05/04/2018</a>
 </details>
 <details>
  <summary>Samarog</summary>
@@ -204,7 +200,5 @@ Time: Thursday 18:30-20:30 GMT (20:30-22:30 CEST)
  <a href="https://dps.report/Byff-20180111-214100_sam" target="_blank">11/01/2018</a>
 <br/>
  <a href="https://dps.report/0rX5-20171221-205920_sam" target="_blank">21/12/2017</a>
-<br/>
- <a href="https://dps.report/2REG-20180405-215336_sam" target="_blank">05/14/2018</a>
 </details>
 </details>
