@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 11 Apr 2018: [Samurai Champloo](https://myanimelist.net/anime/205/Samurai_Champloo)
+- 11 Apr 2018: [Samurai Champloo](https://myanimelist.net/anime/205/Samurai_Champloo), [Kenichi: the Mightiest Disciple](https://myanimelist.net/anime/1559/Shijou_Saikyou_no_Deshi_Kenichi), [Tengen Toppa Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann), [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV)
 - 04 Apr 2018: [Valkyrie Drive: Mermaid](https://myanimelist.net/anime/30385/Valkyrie_Drive__Mermaid), [Yuru Camp](https://myanimelist.net/anime/34798/Yuru_Camp%E2%96%B3), [Danshi Koukousei no Nichijou](https://myanimelist.net/anime/11843/Danshi_Koukousei_no_Nichijou), [Isekai Shokudou](https://myanimelist.net/anime/34012/Isekai_Shokudou), [Kino no Tabi: The Beautiful World](https://myanimelist.net/anime/486/Kino_no_Tabi__The_Beautiful_World)
 - 28 Mar 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 24 and 25, [Seikimatsu Occult Gakuin](https://myanimelist.net/anime/6974/Seikimatsu_Occult_Gakuin)
 - 21 Mar 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 22 and 23, [Asa made Jugyou Chu!](https://myanimelist.net/anime/12581/Asa_made_Jugyou_Chu)
@@ -62,9 +62,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan)
 - [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
 - [Hunter x Hunter](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011)
-- [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV)
 - [Kamisama Hajimemashita](https://myanimelist.net/anime/14713/Kamisama_Hajimemashita)
-- [Kenichi: the Mightiest Disciple](https://myanimelist.net/anime/1559/Shijou_Saikyou_no_Deshi_Kenichi)
 - [Konohana Kitan](https://myanimelist.net/anime/35241/Konohana_Kitan)  
 - [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome) 
 - [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai)
@@ -72,7 +70,6 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Seitokai Yakuindomo](https://myanimelist.net/anime/20847/Seitokai_Yakuindomo) 
 - [Sekirei](https://myanimelist.net/anime/4063/Sekirei)  
 - [Strike Witches](https://myanimelist.net/anime/3667/Strike_Witches)
-- [Tengen Toppa Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann)
 - [Yahari Ore no Seishun Love Comedy wa Machigatteiru.](https://myanimelist.net/anime/14813/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru) 
 - []() 
 
