@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 11 Apr 2018: [Samurai Champloo](https://myanimelist.net/anime/205/Samurai_Champloo)
 - 04 Apr 2018: [Valkyrie Drive: Mermaid](https://myanimelist.net/anime/30385/Valkyrie_Drive__Mermaid), [Yuru Camp](https://myanimelist.net/anime/34798/Yuru_Camp%E2%96%B3), [Danshi Koukousei no Nichijou](https://myanimelist.net/anime/11843/Danshi_Koukousei_no_Nichijou), [Isekai Shokudou](https://myanimelist.net/anime/34012/Isekai_Shokudou), [Kino no Tabi: The Beautiful World](https://myanimelist.net/anime/486/Kino_no_Tabi__The_Beautiful_World)
 - 28 Mar 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 24 and 25, [Seikimatsu Occult Gakuin](https://myanimelist.net/anime/6974/Seikimatsu_Occult_Gakuin)
 - 21 Mar 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 22 and 23, [Asa made Jugyou Chu!](https://myanimelist.net/anime/12581/Asa_made_Jugyou_Chu)
@@ -67,8 +68,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Konohana Kitan](https://myanimelist.net/anime/35241/Konohana_Kitan)  
 - [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome) 
 - [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai)
-- [Net-juu no Susume](https://myanimelist.net/anime/36038/Net-juu_no_Susume)  
-- [Samurai Champloo](https://myanimelist.net/anime/205/Samurai_Champloo) 
+- [Net-juu no Susume](https://myanimelist.net/anime/36038/Net-juu_no_Susume)   
 - [Seitokai Yakuindomo](https://myanimelist.net/anime/20847/Seitokai_Yakuindomo) 
 - [Sekirei](https://myanimelist.net/anime/4063/Sekirei)  
 - [Strike Witches](https://myanimelist.net/anime/3667/Strike_Witches)
