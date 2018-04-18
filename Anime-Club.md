@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 18 Apr 2018: [Love Lab](https://myanimelist.net/anime/16353/Love_Lab), [Sky Girls](https://myanimelist.net/anime/2604/Sky_Girls), [Konohana Kitan](https://myanimelist.net/anime/35241/Konohana_Kitan) 
 - 11 Apr 2018: [Samurai Champloo](https://myanimelist.net/anime/205/Samurai_Champloo), [Kenichi: the Mightiest Disciple](https://myanimelist.net/anime/1559/Shijou_Saikyou_no_Deshi_Kenichi), [Chrno Crusade](https://myanimelist.net/anime/60/Chrno_Crusade) 
 - 04 Apr 2018: [Valkyrie Drive: Mermaid](https://myanimelist.net/anime/30385/Valkyrie_Drive__Mermaid), [Yuru Camp](https://myanimelist.net/anime/34798/Yuru_Camp%E2%96%B3), [Danshi Koukousei no Nichijou](https://myanimelist.net/anime/11843/Danshi_Koukousei_no_Nichijou), [Isekai Shokudou](https://myanimelist.net/anime/34012/Isekai_Shokudou), [Kino no Tabi: The Beautiful World](https://myanimelist.net/anime/486/Kino_no_Tabi__The_Beautiful_World)
 - 28 Mar 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 24 and 25, [Seikimatsu Occult Gakuin](https://myanimelist.net/anime/6974/Seikimatsu_Occult_Gakuin)
@@ -63,8 +64,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
 - [Hunter x Hunter](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011)
 - [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV)
-- [Kamisama Hajimemashita](https://myanimelist.net/anime/14713/Kamisama_Hajimemashita)
-- [Konohana Kitan](https://myanimelist.net/anime/35241/Konohana_Kitan)  
+- [Kamisama Hajimemashita](https://myanimelist.net/anime/14713/Kamisama_Hajimemashita) 
 - [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome) 
 - [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai)
 - [Net-juu no Susume](https://myanimelist.net/anime/36038/Net-juu_no_Susume)   
