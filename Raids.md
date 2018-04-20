@@ -149,12 +149,16 @@ Time: Thursday 18:30-20:30 GMT (20:30-22:30 CEST)
 </details>
 <details>
  <summary>Slothasor</summary>
+<a href="https://dps.report/xFlD-20180412-214302_sloth" target="_blank">12/04/2018</a>
+<br/>
  <a href="https://dps.report/Ms9P-20180201-212010_sloth" target="_blank">01/02/2018</a>
 <br/>
 <a href="https://dps.report/B5HK-20171228-213706_sloth" target="_blank">28/12/2017</a>
 </details>
 <details>
  <summary>Matthias Gabrel</summary>
+<a href="https://dps.report/BRqd-20180412-223520_matt" target="_blank">12/04/2018</a>
+<br/>
  <a href="https://dps.report/4u1F-20180201-222734_matt" target="_blank">01/02/2018</a>
 </details>
 <details>
