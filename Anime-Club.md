@@ -61,7 +61,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Shuumatsu Nani Shitemasu ka? Isogashii desu ka? Sukutte Moratte Ii desu ka?](https://myanimelist.net/anime/33502/Shuumatsu_Nani_Shitemasu_ka_Isogashii_desu_ka_Sukutte_Moratte_Ii_desu_ka) 
 - [Akagami no Shirayuki-hime](https://myanimelist.net/anime/30123/Akagami_no_Shirayuki-hime) 
 - [Nejimaki Seirei Senki: Tenkyou no Alderamin](https://myanimelist.net/anime/31764/Nejimaki_Seirei_Senki__Tenkyou_no_Alderamin) 
-- [ReLIFE](https://myanimelist.net/anime/30015/ReLIFE) 
 
 ### Weekly Suggestions
 
@@ -127,6 +126,8 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Net-juu no Susume](https://myanimelist.net/anime/36038/Net-juu_no_Susume) 
 - [Sayonara Zetsubou Sensei](https://myanimelist.net/anime/2605/Sayonara_Zetsubou_Sensei) 
 - [Claymore](https://myanimelist.net/anime/1818/Claymore) 
+- [Mahouka Koukou no Rettousei](https://myanimelist.net/anime/20785/Mahouka_Koukou_no_Rettousei) 
+- [ReLIFE](https://myanimelist.net/anime/30015/ReLIFE) 
 
 </details>
 <br>
