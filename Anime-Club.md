@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 25 Apr 2018: [Kamisama Hajimemashita](https://myanimelist.net/anime/14713/Kamisama_Hajimemashita) 
+- 25 Apr 2018: [Kamisama Hajimemashita](https://myanimelist.net/anime/14713/Kamisama_Hajimemashita), [Tengen Toppa Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann)
 - 18 Apr 2018: [Love Lab](https://myanimelist.net/anime/16353/Love_Lab), [Sky Girls](https://myanimelist.net/anime/2604/Sky_Girls), [Konohana Kitan](https://myanimelist.net/anime/35241/Konohana_Kitan) 
 - 11 Apr 2018: [Samurai Champloo](https://myanimelist.net/anime/205/Samurai_Champloo), [Kenichi: the Mightiest Disciple](https://myanimelist.net/anime/1559/Shijou_Saikyou_no_Deshi_Kenichi), [Chrno Crusade](https://myanimelist.net/anime/60/Chrno_Crusade) 
 - 04 Apr 2018: [Valkyrie Drive: Mermaid](https://myanimelist.net/anime/30385/Valkyrie_Drive__Mermaid), [Yuru Camp](https://myanimelist.net/anime/34798/Yuru_Camp%E2%96%B3), [Danshi Koukousei no Nichijou](https://myanimelist.net/anime/11843/Danshi_Koukousei_no_Nichijou), [Isekai Shokudou](https://myanimelist.net/anime/34012/Isekai_Shokudou), [Kino no Tabi: The Beautiful World](https://myanimelist.net/anime/486/Kino_no_Tabi__The_Beautiful_World)
@@ -81,7 +81,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Seitokai Yakuindomo](https://myanimelist.net/anime/20847/Seitokai_Yakuindomo) 
 - [Sekirei](https://myanimelist.net/anime/4063/Sekirei)  
 - [Strike Witches](https://myanimelist.net/anime/3667/Strike_Witches)
-- [Tengen Toppa Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann)
 - [Yahari Ore no Seishun Love Comedy wa Machigatteiru.](https://myanimelist.net/anime/14813/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru) 
 - []() 
 
