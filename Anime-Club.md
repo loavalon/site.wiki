@@ -50,6 +50,18 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - 31 Aug 2017: [Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka](https://myanimelist.net/anime/28121/Dungeon_ni_Deai_wo_Motomeru_no_wa_Machigatteiru_Darou_ka),
  [Tsurezure Children](https://myanimelist.net/anime/34902/Tsurezure_Children)
 
+### For set series 
+
+- [Kokkoku](https://myanimelist.net/anime/36548/Kokkoku)
+- [Shikabane Hime: Aka](https://myanimelist.net/anime/4581/Shikabane_Hime__Aka) 
+- [Zankyou no Terror](https://myanimelist.net/anime/23283/Zankyou_no_Terror) 
+- [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) 
+- [Sakurako-san no Ashimoto ni wa Shitai ga Umatteiru](https://myanimelist.net/anime/30187/Sakurako-san_no_Ashimoto_ni_wa_Shitai_ga_Umatteiru) 
+- [Shuumatsu Nani Shitemasu ka? Isogashii desu ka? Sukutte Moratte Ii desu ka?](https://myanimelist.net/anime/33502/Shuumatsu_Nani_Shitemasu_ka_Isogashii_desu_ka_Sukutte_Moratte_Ii_desu_ka) 
+- [Akagami no Shirayuki-hime](https://myanimelist.net/anime/30123/Akagami_no_Shirayuki-hime) 
+- [Nejimaki Seirei Senki: Tenkyou no Alderamin](https://myanimelist.net/anime/31764/Nejimaki_Seirei_Senki__Tenkyou_no_Alderamin) 
+- [ReLIFE](https://myanimelist.net/anime/30015/ReLIFE) 
+
 ### Weekly Suggestions
 
 - [Love Lab](https://myanimelist.net/anime/16353/Love_Lab)
