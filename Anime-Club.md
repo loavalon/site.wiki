@@ -119,6 +119,21 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 </details>
 <br>
 
+</details>
+<details>
+ <summary>Set series suggestions</summary>
+
+- [Maid in Abyss](https://myanimelist.net/anime/34599/Made_in_Abyss) 
+- [Zetsuen no Tempest](https://myanimelist.net/anime/14075/Zetsuen_no_Tempest) 
+- [Fullmetal Alchemist: Brotherhood](https://myanimelist.net/anime/5114/Fullmetal_Alchemist__Brotherhood) 
+- [Boku no Hero Academia](https://myanimelist.net/anime/31964/Boku_no_Hero_Academia) 
+- [Net-juu no Susume](https://myanimelist.net/anime/36038/Net-juu_no_Susume) 
+- [Sayonara Zetsubou Sensei](https://myanimelist.net/anime/2605/Sayonara_Zetsubou_Sensei) 
+- [Claymore](https://myanimelist.net/anime/1818/Claymore) 
+
+</details>
+<br>
+
 ### Popularity
 
 [Latest poll result](https://www.strawpoll.me/15382816/r).
