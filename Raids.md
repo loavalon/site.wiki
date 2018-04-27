@@ -124,6 +124,8 @@ Time: Thursday 18:30-20:30 GMT (20:30-22:30 CEST)
  <summary><b>Expand to check logs from previous kills</b></summary>
 <details>
  <summary>Vale Guardian</summary>
+<a href="https://dps.report/jOEa-20180426-212713_vg" target="_blank">26/04/2018</a>
+<br/>
 <a href="https://dps.report/b53y-20180222-200806_vg" target="_blank">22/02/2018</a>
 <br/>
  <a href="https://dps.report/87QT-20180215-213746_vg" target="_blank">15/02/2018</a>
