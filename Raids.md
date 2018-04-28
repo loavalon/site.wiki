@@ -12,6 +12,13 @@ Time: Thursday 18:30-20:30 GMT (20:30-22:30 CEST)
 - Discord
 - Willingness to learn
 
+#### I'm new to raiding now what?
+If you are completely new to raiding, you can do some things. Choose a meta class you are confortable with and research a little about the bosses and their mechanics. 
+You are free to play with the classes you feel confident (as long as they are meta) but to ease the learning process we recommend the following :
+- Dragonhunter : currently a good and easy  to play build. It has great burst options and deals high consistent damage while providing good defiance bar damage and vulnerability. Also offers strong on-demand party support with Shield of Courage, Wall of Reflection and Stand Your Ground.
+- Holosmith : offers a mix of high damage and a good amount of CC and vulnerability. It has two weapon sets (rifle or sword/pistol) that perform equally well when only looking at raw DPS. Can also provide a unique buff that benefits all condition classes : Pinpoint Distribution.
+- Berserker : you can choose to play either as a dps role or providing the group with strong unique damage buffs, Banner of Strength, Banner of Discipline and Empower Allies. Either one of them have excellent defiance bar damage.
+
 #### You can check meta builds at:
 - [snowcrows.com](https://snowcrows.com/builds/)
 - [Metabattle](https://metabattle.com/wiki/MetaBattle_Wiki)
