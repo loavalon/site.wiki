@@ -9,7 +9,7 @@ Time: Thursday 18:30-20:30 GMT (20:30-22:30 CEST)
 - All gear should be minimum exotic quality
 - All stats and sigils/runes however should be from meta builds
 - Some Heart of Thorn masteries such as Updraft and Bouncing Mushrooms
-- Discord
+- Team Speak 3
 - Willingness to learn
 
 #### I'm new to raiding now what?
