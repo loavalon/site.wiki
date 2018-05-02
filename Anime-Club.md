@@ -121,7 +121,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Akagami no Shirayuki-hime](https://myanimelist.net/anime/30123/Akagami_no_Shirayuki-hime) 
 - [Kokkoku](https://myanimelist.net/anime/36548/Kokkoku)
 - [Nejimaki Seirei Senki: Tenkyou no Alderamin](https://myanimelist.net/anime/31764/Nejimaki_Seirei_Senki__Tenkyou_no_Alderamin) 
-- [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) **WINNER** 
+- [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) **WINNER** [result](https://www.strawpoll.me/15622728/r) 
 - [Sakurako-san no Ashimoto ni wa Shitai ga Umatteiru](https://myanimelist.net/anime/30187/Sakurako-san_no_Ashimoto_ni_wa_Shitai_ga_Umatteiru) 
 - [Shikabane Hime: Aka](https://myanimelist.net/anime/4581/Shikabane_Hime__Aka) 
 - [Shuumatsu Nani Shitemasu ka? Isogashii desu ka? Sukutte Moratte Ii desu ka?](https://myanimelist.net/anime/33502/Shuumatsu_Nani_Shitemasu_ka_Isogashii_desu_ka_Sukutte_Moratte_Ii_desu_ka) 
