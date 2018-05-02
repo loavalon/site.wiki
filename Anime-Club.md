@@ -66,7 +66,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 - [Boku no Hero Academia](https://myanimelist.net/anime/31964/Boku_no_Hero_Academia)
 - [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog)
-
+- [Chobits](https://myanimelist.net/anime/59/Chobits)
 
 ### Backlog
  <details>
