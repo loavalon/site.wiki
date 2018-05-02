@@ -52,17 +52,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - 31 Aug 2017: [Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka](https://myanimelist.net/anime/28121/Dungeon_ni_Deai_wo_Motomeru_no_wa_Machigatteiru_Darou_ka),
  [Tsurezure Children](https://myanimelist.net/anime/34902/Tsurezure_Children)
 
-### For set series 
-
-- [Akagami no Shirayuki-hime](https://myanimelist.net/anime/30123/Akagami_no_Shirayuki-hime) 
-- [Kokkoku](https://myanimelist.net/anime/36548/Kokkoku)
-- [Nejimaki Seirei Senki: Tenkyou no Alderamin](https://myanimelist.net/anime/31764/Nejimaki_Seirei_Senki__Tenkyou_no_Alderamin) 
-- [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) 
-- [Sakurako-san no Ashimoto ni wa Shitai ga Umatteiru](https://myanimelist.net/anime/30187/Sakurako-san_no_Ashimoto_ni_wa_Shitai_ga_Umatteiru) 
-- [Shikabane Hime: Aka](https://myanimelist.net/anime/4581/Shikabane_Hime__Aka) 
-- [Shuumatsu Nani Shitemasu ka? Isogashii desu ka? Sukutte Moratte Ii desu ka?](https://myanimelist.net/anime/33502/Shuumatsu_Nani_Shitemasu_ka_Isogashii_desu_ka_Sukutte_Moratte_Ii_desu_ka) 
-- [Zankyou no Terror](https://myanimelist.net/anime/23283/Zankyou_no_Terror) 
-
 ### Weekly Suggestions
 
 - [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog)
@@ -129,6 +118,14 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [ReLIFE](https://myanimelist.net/anime/30015/ReLIFE) 
 - [Sayonara Zetsubou Sensei](https://myanimelist.net/anime/2605/Sayonara_Zetsubou_Sensei)
 - [Zetsuen no Tempest](https://myanimelist.net/anime/14075/Zetsuen_no_Tempest) 
+- [Akagami no Shirayuki-hime](https://myanimelist.net/anime/30123/Akagami_no_Shirayuki-hime) 
+- [Kokkoku](https://myanimelist.net/anime/36548/Kokkoku)
+- [Nejimaki Seirei Senki: Tenkyou no Alderamin](https://myanimelist.net/anime/31764/Nejimaki_Seirei_Senki__Tenkyou_no_Alderamin) 
+- [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) 
+- [Sakurako-san no Ashimoto ni wa Shitai ga Umatteiru](https://myanimelist.net/anime/30187/Sakurako-san_no_Ashimoto_ni_wa_Shitai_ga_Umatteiru) 
+- [Shikabane Hime: Aka](https://myanimelist.net/anime/4581/Shikabane_Hime__Aka) 
+- [Shuumatsu Nani Shitemasu ka? Isogashii desu ka? Sukutte Moratte Ii desu ka?](https://myanimelist.net/anime/33502/Shuumatsu_Nani_Shitemasu_ka_Isogashii_desu_ka_Sukutte_Moratte_Ii_desu_ka) 
+- [Zankyou no Terror](https://myanimelist.net/anime/23283/Zankyou_no_Terror) 
 
 </details>
 <br>
