@@ -61,10 +61,11 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Shikabane Hime: Aka](https://myanimelist.net/anime/4581/Shikabane_Hime__Aka) 
 - [Shuumatsu Nani Shitemasu ka? Isogashii desu ka? Sukutte Moratte Ii desu ka?](https://myanimelist.net/anime/33502/Shuumatsu_Nani_Shitemasu_ka_Isogashii_desu_ka_Sukutte_Moratte_Ii_desu_ka) 
 - [Zankyou no Terror](https://myanimelist.net/anime/23283/Zankyou_no_Terror) 
+
 ### Weekly Suggestions
 
 - [Boku no Hero Academia](https://myanimelist.net/anime/31964/Boku_no_Hero_Academia)
-- []()
+- [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog)
 
 
 ### Backlog
