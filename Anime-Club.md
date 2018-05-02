@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 02 May 2018: [Boku no Hero Academia](https://myanimelist.net/anime/31964/Boku_no_Hero_Academia)
 - 25 Apr 2018: [Kamisama Hajimemashita](https://myanimelist.net/anime/14713/Kamisama_Hajimemashita), [Tengen Toppa Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann)
 - 18 Apr 2018: [Love Lab](https://myanimelist.net/anime/16353/Love_Lab), [Sky Girls](https://myanimelist.net/anime/2604/Sky_Girls), [Konohana Kitan](https://myanimelist.net/anime/35241/Konohana_Kitan) 
 - 11 Apr 2018: [Samurai Champloo](https://myanimelist.net/anime/205/Samurai_Champloo), [Kenichi: the Mightiest Disciple](https://myanimelist.net/anime/1559/Shijou_Saikyou_no_Deshi_Kenichi), [Chrno Crusade](https://myanimelist.net/anime/60/Chrno_Crusade) 
@@ -64,7 +65,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Boku no Hero Academia](https://myanimelist.net/anime/31964/Boku_no_Hero_Academia)
 - [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog)
 - [Chobits](https://myanimelist.net/anime/59/Chobits)
 - [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome) 
