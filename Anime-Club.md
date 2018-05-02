@@ -63,6 +63,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Zankyou no Terror](https://myanimelist.net/anime/23283/Zankyou_no_Terror) 
 ### Weekly Suggestions
 
+- [Boku no Hero Academia](https://myanimelist.net/anime/31964/Boku_no_Hero_Academia)
 - []()
 
 
