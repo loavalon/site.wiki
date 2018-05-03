@@ -158,6 +158,8 @@ You are free to play with the classes you feel confident (as long as they are me
 </details>
 <details>
  <summary>Slothasor</summary>
+<a href="https://dps.report/RMK0-20180503-212351_sloth" target="_blank">03/05/2018</a>
+<br/>
 <a href="https://dps.report/xFlD-20180412-214302_sloth" target="_blank">12/04/2018</a>
 <br/>
  <a href="https://dps.report/Ms9P-20180201-212010_sloth" target="_blank">01/02/2018</a>
