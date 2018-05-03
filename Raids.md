@@ -44,7 +44,7 @@ You are free to play with the classes you feel confident (as long as they are me
 - Sign up starts Sunday and ends Wednesday
 
 #### How do I know if I made it into the training squad?
-- You can check the google sheet with the list [goo.gl/MhzoHo](https://goo.gl/MhzoHo)
+- You can check the google sheet with the list [goo.gl/ZEmvjD](https://goo.gl/ZEmvjD)
 - First signed up are first served. Other sign ups automatically are considered reservees.
 
 #### What if I didnt make it to the training raid?
