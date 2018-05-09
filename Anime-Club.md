@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 09 May 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 2, [Yahari Ore no Seishun Love Comedy wa Machigatteiru.](https://myanimelist.net/anime/14813/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru) 
 - 02 May 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 1, [Boku no Hero Academia](https://myanimelist.net/anime/31964/Boku_no_Hero_Academia)
 - 25 Apr 2018: [Kamisama Hajimemashita](https://myanimelist.net/anime/14713/Kamisama_Hajimemashita), [Tengen Toppa Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann)
 - 18 Apr 2018: [Love Lab](https://myanimelist.net/anime/16353/Love_Lab), [Sky Girls](https://myanimelist.net/anime/2604/Sky_Girls), [Konohana Kitan](https://myanimelist.net/anime/35241/Konohana_Kitan) 
@@ -73,7 +74,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Seitokai Yakuindomo](https://myanimelist.net/anime/20847/Seitokai_Yakuindomo) 
 - [Sekirei](https://myanimelist.net/anime/4063/Sekirei)  
 - [Strike Witches](https://myanimelist.net/anime/3667/Strike_Witches)
-- [Yahari Ore no Seishun Love Comedy wa Machigatteiru.](https://myanimelist.net/anime/14813/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru) 
 - []() 
 
 </details>
@@ -132,7 +132,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Popularity
 
-[Latest poll result](https://www.strawpoll.me/15622407/r).
+[Latest poll result](https://www.strawpoll.me/15666957/r).
 
 ### Frequently used sites
 
