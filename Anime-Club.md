@@ -56,6 +56,8 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 ### Weekly Suggestions
 
 - [Fist of the North Star](https://myanimelist.net/anime/967/Hokuto_no_Ken) 
+- [Black Clover](https://myanimelist.net/anime/34572/Black_Clover) 
+- [Owari no Seraph](https://myanimelist.net/anime/26243/Owari_no_Seraph) 
 
 ### Backlog
  <details>
