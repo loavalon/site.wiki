@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 16 May 2018: [Owari no Seraph](https://myanimelist.net/anime/26243/Owari_no_Seraph), [Black Clover](https://myanimelist.net/anime/34572/Black_Clover) 
 - 09 May 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 2 and 3, [Yahari Ore no Seishun Love Comedy wa Machigatteiru.](https://myanimelist.net/anime/14813/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru) 
 - 02 May 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 1, [Boku no Hero Academia](https://myanimelist.net/anime/31964/Boku_no_Hero_Academia)
 - 25 Apr 2018: [Kamisama Hajimemashita](https://myanimelist.net/anime/14713/Kamisama_Hajimemashita), [Tengen Toppa Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann)
@@ -56,8 +57,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 ### Weekly Suggestions
 
 - [Fist of the North Star](https://myanimelist.net/anime/967/Hokuto_no_Ken) 
-- [Black Clover](https://myanimelist.net/anime/34572/Black_Clover) 
-- [Owari no Seraph](https://myanimelist.net/anime/26243/Owari_no_Seraph) 
 
 ### Backlog
  <details>
@@ -135,7 +134,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Popularity
 
-[Latest poll result](https://www.strawpoll.me/15666957/r).
+[Latest poll result](https://www.strawpoll.me/15711599/r).
 
 ### Frequently used sites
 
