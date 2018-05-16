@@ -55,16 +55,14 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya)
-- [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog)
-- [Chobits](https://myanimelist.net/anime/59/Chobits)
-- [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome) 
+- [Fist of the North Star](https://myanimelist.net/anime/967/Hokuto_no_Ken) 
 
 ### Backlog
  <details>
  <summary>In a run</summary>
 
 - [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
+- [Chobits](https://myanimelist.net/anime/59/Chobits)
 - [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan)
 - [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
 - [Hunter x Hunter](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011)
@@ -72,9 +70,11 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome) 
 - [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai)
 - [Net-juu no Susume](https://myanimelist.net/anime/36038/Net-juu_no_Susume)   
-- [Seitokai Yakuindomo](https://myanimelist.net/anime/20847/Seitokai_Yakuindomo) 
+- [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya)  
+- [Seitokai Yakuindomo](https://myanimelist.net/anime/20847/Seitokai_Yakuindomo)  
 - [Sekirei](https://myanimelist.net/anime/4063/Sekirei)  
-- [Strike Witches](https://myanimelist.net/anime/3667/Strike_Witches)
+- [Strike Witches](https://myanimelist.net/anime/3667/Strike_Witches)  
+- [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog)  
 - []() 
 
 </details>
