@@ -57,6 +57,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 ### Weekly Suggestions
 
 - [Fist of the North Star](https://myanimelist.net/anime/967/Hokuto_no_Ken) 
+- [ReLIFE](https://myanimelist.net/anime/30015/ReLIFE)
 
 ### Backlog
  <details>
