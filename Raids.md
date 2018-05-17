@@ -174,7 +174,9 @@ You are free to play with the classes you feel confident (as long as they are me
 </details>
 <details>
  <summary>Keep Construct</summary>
- <a href="https://https://dps.report/t9w6-20180315-224705_kc" target="_blank">05/03/2018</a>
+ <a href="https://dps.report/1mtH-20180517-221720_kc" target="_blank">17/05/2018</a>
+<br/>
+ <a href="https:/dps.report/t9w6-20180315-224705_kc" target="_blank">05/03/2018</a>
 </details>
 <details>
  <summary>Xera</summary>
