@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 23 May 2018: [Net-juu no Susume](https://myanimelist.net/anime/36038/Net-juu_no_Susume) 
 - 16 May 2018: [Owari no Seraph](https://myanimelist.net/anime/26243/Owari_no_Seraph), [Black Clover](https://myanimelist.net/anime/34572/Black_Clover), [Seitokai Yakuindomo](https://myanimelist.net/anime/20847/Seitokai_Yakuindomo)  
 - 09 May 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 2 and 3, [Yahari Ore no Seishun Love Comedy wa Machigatteiru.](https://myanimelist.net/anime/14813/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru) 
 - 02 May 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 1, [Boku no Hero Academia](https://myanimelist.net/anime/31964/Boku_no_Hero_Academia)
@@ -71,8 +72,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Hunter x Hunter](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011)
 - [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV)
 - [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome) 
-- [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai)
-- [Net-juu no Susume](https://myanimelist.net/anime/36038/Net-juu_no_Susume)   
+- [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai)  
 - [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya)  
 - [Sekirei](https://myanimelist.net/anime/4063/Sekirei)  
 - [Strike Witches](https://myanimelist.net/anime/3667/Strike_Witches)  
