@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 30 May 2018: [Mekakucity Actors](https://anilist.co/anime/20541/Mekakucity-Actors/), [Hunter x Hunter](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011), [Mirai Nikki](https://anilist.co/anime/8460/Mirai-Nikki/)
 - 23 May 2018: [Net-juu no Susume](https://myanimelist.net/anime/36038/Net-juu_no_Susume), [Mitsuboshi Colors](https://myanimelist.net/anime/35078/Mitsuboshi_Colors)
 - 16 May 2018: [Owari no Seraph](https://myanimelist.net/anime/26243/Owari_no_Seraph), [Black Clover](https://myanimelist.net/anime/34572/Black_Clover), [Seitokai Yakuindomo](https://myanimelist.net/anime/20847/Seitokai_Yakuindomo)  
 - 09 May 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 2 and 3, [Yahari Ore no Seishun Love Comedy wa Machigatteiru.](https://myanimelist.net/anime/14813/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru) 
@@ -69,7 +70,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Chobits](https://myanimelist.net/anime/59/Chobits)
 - [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan)
 - [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
-- [Hunter x Hunter](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011)
 - [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV)
 - [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome) 
 - [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai)  
