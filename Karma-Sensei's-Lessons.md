@@ -176,4 +176,4 @@ Although it was of Japanese origin, cosplay has been embraced by people around t
 [Here is the MINERALBLU KATSUCON 2018 cosplay music video](https://youtu.be/W3E2My_y0Lc)  
 
 To give you an idea on how some professional/serious cosplayers make money, lets look at the case of  Uramaru , considered the No1 young cosplayer in Japan. She earns $100 per minute at photo sessions. Roughly making about $2,500 in photo ops and merchandise per day.  
-[](https://cdn.discordapp.com/attachments/356453517021413377/454593560927272972/dd9buxsv4aaeevv.png)
+![](https://cdn.discordapp.com/attachments/356453517021413377/454593560927272972/dd9buxsv4aaeevv.png)
