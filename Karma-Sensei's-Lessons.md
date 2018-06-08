@@ -171,7 +171,9 @@ The zettai ryouiki refers to the portion of a female's thigh between her socks/s
 
 ## **Lesson #12 -08/06/18** - Cosplay = Costume play
 
-Where cosplayers wear costumes to represent specific characters from a range of sources. Some are: Manga, Anime, Comics, Games, Movies, TV shows and more.
-Although it was of Japanese origin, cosplay has been embraced by people around the world. With many cosplay competitions and some individuals making cosplaying their main profession or source of income.
-https://youtu.be/W3E2My_y0Lc
-To give you an idea on how some professional/serious cosplayers make money, lets look at the case of  Uramaru , considered the No1 young cosplayer in Japan. She earns $100 per minute at photo sessions. Roughly making about $2,500 in photo ops and merchandise per day.
+Cosplayers wear costumes to represent specific characters from a range of sources. Some are: Manga, Anime, Comics, Games, Movies, TV shows and more.
+Although it was of Japanese origin, cosplay has been embraced by people around the globe. With many cosplay competitions and some individuals making cosplaying their main profession or source of income.  
+[Here is the MINERALBLU KATSUCON 2018 cosplay music video](https://youtu.be/W3E2My_y0Lc)  
+
+To give you an idea on how some professional/serious cosplayers make money, lets look at the case of  Uramaru , considered the No1 young cosplayer in Japan. She earns $100 per minute at photo sessions. Roughly making about $2,500 in photo ops and merchandise per day.  
+[](https://cdn.discordapp.com/attachments/356453517021413377/454593560927272972/dd9buxsv4aaeevv.png)
