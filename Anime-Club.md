@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 20 Jun 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 9 and 10, [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai) 
 - 13 Jun 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 7 and 8, [Oretachi ni Tsubasa wa Nai: Under the Innocent Sky.](https://myanimelist.net/anime/9922/Oretachi_ni_Tsubasa_wa_Nai__Under_the_Innocent_Sky)
 - 06 Jun 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 4, 5 and 6
 - 30 May 2018: [Mekakucity Actors](https://anilist.co/anime/20541/Mekakucity-Actors/), [Hunter x Hunter](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011), [Mirai Nikki](https://anilist.co/anime/8460/Mirai-Nikki/)
@@ -73,8 +74,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan)
 - [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
 - [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV)
-- [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome) 
-- [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai)  
+- [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome)  
 - [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya)  
 - [Sekirei](https://myanimelist.net/anime/4063/Sekirei)  
 - [Strike Witches](https://myanimelist.net/anime/3667/Strike_Witches)  
@@ -137,7 +137,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Popularity
 
-[Latest poll result](https://www.strawpoll.me/15711599/r).
+[Latest poll result](https://www.strawpoll.me/15934857/r).
 
 ### Frequently used sites
 
