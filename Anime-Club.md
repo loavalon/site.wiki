@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 20 Jun 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 9 and 10, [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai) 
+- 20 Jun 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 9 and 10, [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai) episode 1 and 2
 - 13 Jun 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 7 and 8, [Oretachi ni Tsubasa wa Nai: Under the Innocent Sky.](https://myanimelist.net/anime/9922/Oretachi_ni_Tsubasa_wa_Nai__Under_the_Innocent_Sky)
 - 06 Jun 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 4, 5 and 6
 - 30 May 2018: [Mekakucity Actors](https://anilist.co/anime/20541/Mekakucity-Actors/), [Hunter x Hunter](https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011), [Mirai Nikki](https://anilist.co/anime/8460/Mirai-Nikki/)
