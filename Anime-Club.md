@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 27 Jun 2018: [ReLIFE](https://myanimelist.net/anime/30015/ReLIFE), [Mahouka Koukou no Rettousei](https://myanimelist.net/anime/20785/Mahouka_Koukou_no_Rettousei), [Katekyo Hitman Reborn!](https://myanimelist.net/anime/1604/Katekyo_Hitman_Reborn)  
+- 27 Jun 2018: [ReLIFE](https://myanimelist.net/anime/30015/ReLIFE), [Katekyo Hitman Reborn!](https://myanimelist.net/anime/1604/Katekyo_Hitman_Reborn)  
 - 20 Jun 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 9, [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai) episode 1 and 2
 - 13 Jun 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 7 and 8, [Oretachi ni Tsubasa wa Nai: Under the Innocent Sky.](https://myanimelist.net/anime/9922/Oretachi_ni_Tsubasa_wa_Nai__Under_the_Innocent_Sky)
 - 06 Jun 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 4, 5 and 6
@@ -63,6 +63,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 ### Weekly Suggestions
 
 - [Nijuu Mensou no Musume - The Daughter of Twenty Faces](https://myanimelist.net/anime/3673/Nijuu_Mensou_no_Musume)
+- [Mahouka Koukou no Rettousei](https://myanimelist.net/anime/20785/Mahouka_Koukou_no_Rettousei
 
 ### Backlog
  <details>
