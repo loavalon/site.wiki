@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 12 Jul 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 10, 11 and 12 
 - 04 Jul 2018: nobody showed up -.- SHAME ON YOU!!!
 - 27 Jun 2018: [ReLIFE](https://myanimelist.net/anime/30015/ReLIFE), [Katekyo Hitman Reborn!](https://myanimelist.net/anime/1604/Katekyo_Hitman_Reborn)  
 - 20 Jun 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 9, [Nanatsu no Taizai](https://myanimelist.net/anime/23755/Nanatsu_no_Taizai) episode 1 and 2
