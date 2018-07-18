@@ -65,7 +65,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 ### Weekly Suggestions
 
 - [Nijuu Mensou no Musume - The Daughter of Twenty Faces](https://myanimelist.net/anime/3673/Nijuu_Mensou_no_Musume)
-- [Mahouka Koukou no Rettousei](https://myanimelist.net/anime/20785/Mahouka_Koukou_no_Rettousei
+- [Mahouka Koukou no Rettousei](https://myanimelist.net/anime/20785/Mahouka_Koukou_no_Rettousei)
 
 ### Backlog
  <details>
