@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 18 Jul 2018: [Nijuu Mensou no Musume - The Daughter of Twenty Faces](https://myanimelist.net/anime/3673/Nijuu_Mensou_no_Musume), [Mnemosyne: Mnemosyne no Musume-tachi](https://myanimelist.net/anime/3342/Mnemosyne__Mnemosyne_no_Musume-tachi)
 - 12 Jul 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 10, 11 and 12 
 - 04 Jul 2018: nobody showed up -.- SHAME ON YOU!!!
 - 27 Jun 2018: [ReLIFE](https://myanimelist.net/anime/30015/ReLIFE), [Katekyo Hitman Reborn!](https://myanimelist.net/anime/1604/Katekyo_Hitman_Reborn)  
@@ -64,9 +65,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Nijuu Mensou no Musume - The Daughter of Twenty Faces](https://myanimelist.net/anime/3673/Nijuu_Mensou_no_Musume)
-- [Mahouka Koukou no Rettousei](https://myanimelist.net/anime/20785/Mahouka_Koukou_no_Rettousei)
-
 ### Backlog
  <details>
  <summary>In a run</summary>
@@ -77,6 +75,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Fist of the North Star](https://myanimelist.net/anime/967/Hokuto_no_Ken) 
 - [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
 - [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV)
+- [Mahouka Koukou no Rettousei](https://myanimelist.net/anime/20785/Mahouka_Koukou_no_Rettousei)
 - [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome)  
 - [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya)  
 - [Sekirei](https://myanimelist.net/anime/4063/Sekirei)  
