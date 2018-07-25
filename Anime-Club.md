@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 25 Jul 2018: [Steins;Gate](https://myanimelist.net/anime/9253/Steins_Gate),
 - 18 Jul 2018: [Nijuu Mensou no Musume - The Daughter of Twenty Faces](https://myanimelist.net/anime/3673/Nijuu_Mensou_no_Musume), [Mnemosyne: Mnemosyne no Musume-tachi](https://myanimelist.net/anime/3342/Mnemosyne__Mnemosyne_no_Musume-tachi), [Blend S](https://myanimelist.net/anime/34618/Blend_S)
 - 12 Jul 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 10, 11 and 12 
 - 04 Jul 2018: nobody showed up -.- SHAME ON YOU!!!
@@ -104,7 +105,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Prince of Tennis](https://myanimelist.net/anime/22/Prince_of_Tennis)  
 - [Shokugeki no Souma](https://myanimelist.net/anime/28171/Shokugeki_no_Souma) 
 - [Slam Dunk](https://myanimelist.net/anime/170/Slam_Dunk)  
-- [Steins;Gate](https://myanimelist.net/anime/9253/Steins_Gate)
 - [Tatakau Shisho: The Book of Bantorra](https://myanimelist.net/anime/6758/Tatakau_Shisho__The_Book_of_Bantorra)  
 - [Tengen Toppa Gurren Lagann](https://myanimelist.net/anime/2001/Tengen_Toppa_Gurren_Lagann) 
 - [UQ Holder](https://myanimelist.net/anime/33478/UQ_Holder__Mahou_Sensei_Negima_2) 
