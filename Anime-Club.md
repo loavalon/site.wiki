@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 01 Aug 2018: Whats going on ppl -.- [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan), [Gosick](https://myanimelist.net/anime/8425/Gosick)
+- 01 Aug 2018: Whats going on ppl -.- [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan), [Gosick](https://myanimelist.net/anime/8425/Gosick), [Hataraku Saibou](https://myanimelist.net/anime/37141/Hataraku_Saibou_TV)
 - 25 Jul 2018: [Steins;Gate](https://myanimelist.net/anime/9253/Steins_Gate), [Mirai Nikki](https://myanimelist.net/anime/10620/Mirai_Nikki_TV), [Black Lagoon](https://myanimelist.net/anime/889/Black_Lagoon)
 - 18 Jul 2018: [Nijuu Mensou no Musume - The Daughter of Twenty Faces](https://myanimelist.net/anime/3673/Nijuu_Mensou_no_Musume), [Mnemosyne: Mnemosyne no Musume-tachi](https://myanimelist.net/anime/3342/Mnemosyne__Mnemosyne_no_Musume-tachi), [Blend S](https://myanimelist.net/anime/34618/Blend_S)
 - 12 Jul 2018: [Quanzhi Gaoshou](https://myanimelist.net/anime/33926/Quanzhi_Gaoshou) episode 10, 11 and 12 
