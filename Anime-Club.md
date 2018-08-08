@@ -68,6 +68,8 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
+- [Magi: The Labyrinth of Magic](https://myanimelist.net/anime/14513/Magi__The_Labyrinth_of_Magic)  
+
 ### Backlog
  <details>
  <summary>In a run</summary>
@@ -79,8 +81,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV)
 - [Mahouka Koukou no Rettousei](https://myanimelist.net/anime/20785/Mahouka_Koukou_no_Rettousei)
 - [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya)  
-- [Sekirei](https://myanimelist.net/anime/4063/Sekirei)  
-- [Strike Witches](https://myanimelist.net/anime/3667/Strike_Witches)  
+- [Sekirei](https://myanimelist.net/anime/4063/Sekirei)   
 - [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog)  
 - []() 
 
