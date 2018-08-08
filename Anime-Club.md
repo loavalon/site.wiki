@@ -68,6 +68,8 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
+- [Akira](https://myanimelist.net/anime/47/Akira) 
+- [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi) 
 - [Magi: The Labyrinth of Magic](https://myanimelist.net/anime/14513/Magi__The_Labyrinth_of_Magic)  
 
 ### Backlog
