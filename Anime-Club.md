@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 15 Aug 2018: [Mahouka Koukou no Rettousei](https://myanimelist.net/anime/20785/Mahouka_Koukou_no_Rettousei)
 - 08 Aug 2018: [Strike Witches](https://myanimelist.net/anime/3667/Strike_Witches), [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome)   
 - 01 Aug 2018: Whats going on ppl -.- [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan), [Gosick](https://myanimelist.net/anime/8425/Gosick), [Hataraku Saibou](https://myanimelist.net/anime/37141/Hataraku_Saibou_TV)
 - 25 Jul 2018: [Steins;Gate](https://myanimelist.net/anime/9253/Steins_Gate), [Mirai Nikki](https://myanimelist.net/anime/10620/Mirai_Nikki_TV), [Black Lagoon](https://myanimelist.net/anime/889/Black_Lagoon)
@@ -86,7 +87,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Fist of the North Star](https://myanimelist.net/anime/967/Hokuto_no_Ken) 
 - [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
 - [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV)
-- [Mahouka Koukou no Rettousei](https://myanimelist.net/anime/20785/Mahouka_Koukou_no_Rettousei)
 - [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya)  
 - [Sekirei](https://myanimelist.net/anime/4063/Sekirei)   
 - [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog)  
@@ -147,7 +147,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Popularity
 
-[Latest poll result](https://www.strawpoll.me/16234768/r).
+[Latest poll result](https://www.strawpoll.me/16277009/r).
 
 ### Frequently used sites
 
