@@ -75,6 +75,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Kuragehime](https://myanimelist.net/anime/8129)
 - [Ousama Game The Animation](https://myanimelist.net/anime/36027/Ousama_Game_The_Animation) 
 - [Jormungand](https://myanimelist.net/anime/12413/Jormungand)  
+- [YuYu Hakusho](https://myanimelist.net/anime/392/Yuu%E2%98%86Yuu%E2%98%86Hakusho)  
 
 ### Backlog
  <details>
