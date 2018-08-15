@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 15 Aug 2018: [Mahouka Koukou no Rettousei](https://myanimelist.net/anime/20785/Mahouka_Koukou_no_Rettousei)
+- 15 Aug 2018: [Mahouka Koukou no Rettousei](https://myanimelist.net/anime/20785/Mahouka_Koukou_no_Rettousei), [Magi: The Labyrinth of Magic](https://myanimelist.net/anime/14513/Magi__The_Labyrinth_of_Magic)
 - 08 Aug 2018: [Strike Witches](https://myanimelist.net/anime/3667/Strike_Witches), [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome)   
 - 01 Aug 2018: Whats going on ppl -.- [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan), [Gosick](https://myanimelist.net/anime/8425/Gosick), [Hataraku Saibou](https://myanimelist.net/anime/37141/Hataraku_Saibou_TV)
 - 25 Jul 2018: [Steins;Gate](https://myanimelist.net/anime/9253/Steins_Gate), [Mirai Nikki](https://myanimelist.net/anime/10620/Mirai_Nikki_TV), [Black Lagoon](https://myanimelist.net/anime/889/Black_Lagoon)
@@ -71,7 +71,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 - [Akira](https://myanimelist.net/anime/47/Akira) 
 - [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi) 
-- [Magi: The Labyrinth of Magic](https://myanimelist.net/anime/14513/Magi__The_Labyrinth_of_Magic)
 - [Tokyo Ghoul](https://myanimelist.net/anime/22319/Tokyo_Ghoul)
 - [Kuragehime](https://myanimelist.net/anime/8129)
 - [Ousama Game The Animation](https://myanimelist.net/anime/36027/Ousama_Game_The_Animation) 
