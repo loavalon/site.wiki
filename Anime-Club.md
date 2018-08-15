@@ -73,7 +73,8 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Magi: The Labyrinth of Magic](https://myanimelist.net/anime/14513/Magi__The_Labyrinth_of_Magic)
 - [Tokyo Ghoul](https://myanimelist.net/anime/22319/Tokyo_Ghoul)
 - [Kuragehime](https://myanimelist.net/anime/8129)
-- [Ousama Game The Animation](https://myanimelist.net/anime/36027/Ousama_Game_The_Animation)  
+- [Ousama Game The Animation](https://myanimelist.net/anime/36027/Ousama_Game_The_Animation) 
+- [Jormungand](https://myanimelist.net/anime/12413/Jormungand)  
 
 ### Backlog
  <details>
