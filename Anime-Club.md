@@ -80,6 +80,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen)
 - [Killing Bites](https://myanimelist.net/anime/34964/Killing_Bites)
 - [Hajime no Ippo](https://myanimelist.net/anime/263/Hajime_no_Ippo)
+- [Urusei Yatsura](https://myanimelist.net/anime/1293/Urusei_Yatsura)
 
 ### Backlog
  <details>
