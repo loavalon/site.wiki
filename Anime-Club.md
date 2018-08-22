@@ -77,7 +77,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [YuYu Hakusho](https://myanimelist.net/anime/392/Yuu%E2%98%86Yuu%E2%98%86Hakusho)  
 - [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)
 - [Darling in the FranXX](https://myanimelist.net/anime/35849/Darling_in_the_FranXX)
-- [Kekkai Sensen](https://myanimelist.net/anime/24439/Kekkai_Sensen)
+- [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen)
 
 ### Backlog
  <details>
