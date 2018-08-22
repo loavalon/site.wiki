@@ -70,8 +70,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Akira](https://myanimelist.net/anime/47/Akira) 
-- [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi) 
 - [Tokyo Ghoul](https://myanimelist.net/anime/22319/Tokyo_Ghoul)
 - [Ousama Game The Animation](https://myanimelist.net/anime/36027/Ousama_Game_The_Animation) 
 - [YuYu Hakusho](https://myanimelist.net/anime/392/Yuu%E2%98%86Yuu%E2%98%86Hakusho)  
@@ -86,12 +84,14 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
  <details>
  <summary>In a run</summary>
 
+- [Akira](https://myanimelist.net/anime/47/Akira) 
 - [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
 - [Chobits](https://myanimelist.net/anime/59/Chobits)
 - [Fist of the North Star](https://myanimelist.net/anime/967/Hokuto_no_Ken) 
 - [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
 - [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV)
-- [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya)  
+- [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya) 
+- [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)  
 - [Sekirei](https://myanimelist.net/anime/4063/Sekirei)   
 - [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog)  
 - []() 
