@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 22 Aug 2018: [Jormungand](https://myanimelist.net/anime/12413/Jormungand), [Bubblegum Crisis](https://myanimelist.net/anime/1347/Bubblegum_Crisis) 
 - 15 Aug 2018: [Mahouka Koukou no Rettousei](https://myanimelist.net/anime/20785/Mahouka_Koukou_no_Rettousei), [Magi: The Labyrinth of Magic](https://myanimelist.net/anime/14513/Magi__The_Labyrinth_of_Magic), [Kuragehime](https://myanimelist.net/anime/8129)
 - 08 Aug 2018: [Strike Witches](https://myanimelist.net/anime/3667/Strike_Witches), [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome)   
 - 01 Aug 2018: Whats going on ppl -.- [Detective Conan](https://myanimelist.net/anime/235/Detective_Conan), [Gosick](https://myanimelist.net/anime/8425/Gosick), [Hataraku Saibou](https://myanimelist.net/anime/37141/Hataraku_Saibou_TV)
@@ -73,13 +74,11 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi) 
 - [Tokyo Ghoul](https://myanimelist.net/anime/22319/Tokyo_Ghoul)
 - [Ousama Game The Animation](https://myanimelist.net/anime/36027/Ousama_Game_The_Animation) 
-- [Jormungand](https://myanimelist.net/anime/12413/Jormungand)  
 - [YuYu Hakusho](https://myanimelist.net/anime/392/Yuu%E2%98%86Yuu%E2%98%86Hakusho)  
 - [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)
 - [Darling in the FranXX](https://myanimelist.net/anime/35849/Darling_in_the_FranXX)
 - [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen)
 - [Killing Bites](https://myanimelist.net/anime/34964/Killing_Bites)
-- [Bubblegum Crisis](https://myanimelist.net/anime/1347/Bubblegum_Crisis)
 - [Hajime no Ippo](https://myanimelist.net/anime/263/Hajime_no_Ippo)
 
 ### Backlog
