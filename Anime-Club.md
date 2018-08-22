@@ -78,6 +78,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)
 - [Darling in the FranXX](https://myanimelist.net/anime/35849/Darling_in_the_FranXX)
 - [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen)
+- [Killing Bites](https://myanimelist.net/anime/34964/Killing_Bites)
 
 ### Backlog
  <details>
