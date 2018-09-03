@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 29 Aug 2018: [Koi wa Ameagari no You](https://myanimelist.net/anime/34984/Koi_wa_Ameagari_no_You_ni). [Black Cat](https://myanimelist.net/anime/68/Black_Cat), [The Sacred Blacksmith](https://myanimelist.net/anime/5940/Seiken_no_Blacksmith)
 - 22 Aug 2018: [Jormungand](https://myanimelist.net/anime/12413/Jormungand), [Bubblegum Crisis](https://myanimelist.net/anime/1347/Bubblegum_Crisis) 
 - 15 Aug 2018: [Mahouka Koukou no Rettousei](https://myanimelist.net/anime/20785/Mahouka_Koukou_no_Rettousei), [Magi: The Labyrinth of Magic](https://myanimelist.net/anime/14513/Magi__The_Labyrinth_of_Magic), [Kuragehime](https://myanimelist.net/anime/8129)
 - 08 Aug 2018: [Strike Witches](https://myanimelist.net/anime/3667/Strike_Witches), [Mahoutsukai no Yome](https://myanimelist.net/anime/35062/Mahoutsukai_no_Yome)   
