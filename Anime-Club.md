@@ -72,9 +72,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Tokyo Ghoul](https://myanimelist.net/anime/22319/Tokyo_Ghoul)
-- [Ousama Game The Animation](https://myanimelist.net/anime/36027/Ousama_Game_The_Animation) 
-- [YuYu Hakusho](https://myanimelist.net/anime/392/Yuu%E2%98%86Yuu%E2%98%86Hakusho)  
 - [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)
 - [Darling in the FranXX](https://myanimelist.net/anime/35849/Darling_in_the_FranXX)
 - [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen)
@@ -91,10 +88,13 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
 - [Chobits](https://myanimelist.net/anime/59/Chobits)
 - [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
+- [Ousama Game The Animation](https://myanimelist.net/anime/36027/Ousama_Game_The_Animation)   
 - [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya) 
 - [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)  
 - [Sekirei](https://myanimelist.net/anime/4063/Sekirei)   
+- [Tokyo Ghoul](https://myanimelist.net/anime/22319/Tokyo_Ghoul)  
 - [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog)  
+- [YuYu Hakusho](https://myanimelist.net/anime/392/Yuu%E2%98%86Yuu%E2%98%86Hakusho)    
 - []() 
 
 </details>
