@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 05 Sep 2018: [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV), [Fist of the North Star](https://myanimelist.net/anime/967/Hokuto_no_Ken), [Space☆Dandy](https://myanimelist.net/anime/20057/Space%E2%98%86Dandy)
 - 29 Aug 2018: [Koi wa Ameagari no You](https://myanimelist.net/anime/34984/Koi_wa_Ameagari_no_You_ni), [Black Cat](https://myanimelist.net/anime/68/Black_Cat), [The Sacred Blacksmith](https://myanimelist.net/anime/5940/Seiken_no_Blacksmith)
 - 22 Aug 2018: [Jormungand](https://myanimelist.net/anime/12413/Jormungand), [Bubblegum Crisis](https://myanimelist.net/anime/1347/Bubblegum_Crisis) 
 - 15 Aug 2018: [Mahouka Koukou no Rettousei](https://myanimelist.net/anime/20785/Mahouka_Koukou_no_Rettousei), [Magi: The Labyrinth of Magic](https://myanimelist.net/anime/14513/Magi__The_Labyrinth_of_Magic), [Kuragehime](https://myanimelist.net/anime/8129)
@@ -80,6 +81,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Killing Bites](https://myanimelist.net/anime/34964/Killing_Bites)
 - [Hajime no Ippo](https://myanimelist.net/anime/263/Hajime_no_Ippo)
 - [Urusei Yatsura](https://myanimelist.net/anime/1293/Urusei_Yatsura)
+- [Seto no Hanayome](https://myanimelist.net/anime/2104/Seto_no_Hanayome)
 
 ### Backlog
  <details>
@@ -88,9 +90,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Akira](https://myanimelist.net/anime/47/Akira) 
 - [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
 - [Chobits](https://myanimelist.net/anime/59/Chobits)
-- [Fist of the North Star](https://myanimelist.net/anime/967/Hokuto_no_Ken) 
 - [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
-- [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV)
 - [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya) 
 - [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)  
 - [Sekirei](https://myanimelist.net/anime/4063/Sekirei)   
