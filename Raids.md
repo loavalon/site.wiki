@@ -16,8 +16,10 @@ Time: Thursday 18:30-20:30 GMT (20:30-22:30 CEST)
 If you are completely new to raiding, you can do some things. Choose a meta class you are confortable with and research a little about the bosses and their mechanics. 
 You are free to play with the classes you feel confident (as long as they are meta) but to ease the learning process we recommend the following :
 - Dragonhunter : currently a good and easy  to play build. It has great burst options and deals high consistent damage while providing good defiance bar damage and vulnerability. Also offers strong on-demand party support with Shield of Courage, Wall of Reflection and Stand Your Ground.
-- Holosmith : offers a mix of high damage and a good amount of CC and vulnerability. It has two weapon sets (rifle or sword/pistol) that perform equally well when only looking at raw DPS. Can also provide a unique buff that benefits all condition classes : Pinpoint Distribution.
+- Holosmith : offers a mix of high damage and a good amount of CC and vulnerability. Overall very good DPS and utility.
 - Berserker : you can choose to play either as a dps role or providing the group with strong unique damage buffs, Banner of Strength, Banner of Discipline and Empower Allies. Either one of them have excellent defiance bar damage.
+- Sword Weaver : While not providing meaningful CC it compensates in the simplicity and the DPS it provides having a low learning curve, being one of the builds that revolves around the auto attack chains. Because of that, proper counting is needed to be properly executed.
+- Power Daredevil : is a good single target and melee cleave power DPS build providing support via Stolen Skills and great CC with Impact Strike and Basilisk Venom having a very simple rotation. NOTE: playable everywhere except Cairn and Matthias due to the nature of its auto attack reflcts.
 
 #### You can check meta builds at:
 - [snowcrows.com](https://snowcrows.com/builds/)
