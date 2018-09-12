@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 12 Sep 2018: [Ousama Game The Animation](https://myanimelist.net/anime/36027/Ousama_Game_The_Animation), [YuYu Hakusho](https://myanimelist.net/anime/392/Yuu%E2%98%86Yuu%E2%98%86Hakusho)   
+- 12 Sep 2018: [Ousama Game The Animation](https://myanimelist.net/anime/36027/Ousama_Game_The_Animation), [YuYu Hakusho](https://myanimelist.net/anime/392/Yuu%E2%98%86Yuu%E2%98%86Hakusho), [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
 - 05 Sep 2018: [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV), [Fist of the North Star](https://myanimelist.net/anime/967/Hokuto_no_Ken), [Space☆Dandy](https://myanimelist.net/anime/20057/Space%E2%98%86Dandy)
 - 29 Aug 2018: [Koi wa Ameagari no You](https://myanimelist.net/anime/34984/Koi_wa_Ameagari_no_You_ni), [Black Cat](https://myanimelist.net/anime/68/Black_Cat), [The Sacred Blacksmith](https://myanimelist.net/anime/5940/Seiken_no_Blacksmith)
 - 22 Aug 2018: [Jormungand](https://myanimelist.net/anime/12413/Jormungand), [Bubblegum Crisis](https://myanimelist.net/anime/1347/Bubblegum_Crisis) 
@@ -85,7 +85,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Chobits](https://myanimelist.net/anime/59/Chobits)
 - [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)
 - [Darling in the FranXX](https://myanimelist.net/anime/35849/Darling_in_the_FranXX)
-- [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
 - [Hajime no Ippo](https://myanimelist.net/anime/263/Hajime_no_Ippo)
 - [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen)
 - [Killing Bites](https://myanimelist.net/anime/34964/Killing_Bites)
