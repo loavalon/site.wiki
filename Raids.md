@@ -31,9 +31,10 @@ You are free to play with the classes you feel confident (as long as they are me
 | ------------- |:-------------:| -----:|
 | <sub><b>DPS Power</b></sub>      | [<sub>Sharpening Stone</sub>](https://wiki.guildwars2.com/wiki/Potent_Superior_Sharpening_Stone) | [<sub>Squash Soup</sub>](https://wiki.guildwars2.com/wiki/Bowl_of_Sweet_and_Spicy_Butternut_Squash_Soup) |
 | <sub><b>DPS Condi</b></sub>      | [<sub>Focusing Cristal</sub>](https://wiki.guildwars2.com/wiki/Toxic_Focusing_Crystal)      |   [<sub>Veggie Pizza</sub>](https://wiki.guildwars2.com/index.php?title=Rare_Veggie_Pizza) |
-| <sub><b>Berserker</b></sub> | [<sub>Focusing Cristal</sub>](https://wiki.guildwars2.com/wiki/Toxic_Focusing_Crystal)      |    [<sub>Veggie Pizza</sub>](https://wiki.guildwars2.com/index.php?title=Rare_Veggie_Pizza) |
 | <sub><b>Chrono DPS</b></sub> | [<sub>T Maintenance Oil</sub>](https://wiki.guildwars2.com/wiki/Toxic_Maintenance_Oil)      |    [<sub>Squash Soup</sub>](https://wiki.guildwars2.com/wiki/Bowl_of_Sweet_and_Spicy_Butternut_Squash_Soup) |
 | <sub><b>Heal Druid</b></sub> | [<sub>B Maintenance Oil</sub>](https://wiki.guildwars2.com/index.php?title=Bountiful_Maintenance_Oil)      |    [<sub>Rice Balls</sub>](https://wiki.guildwars2.com/index.php?title=Delicious_Rice_Ball) |
+
+More indepth food check your build
 
 #### How long does a training last?
 - Usually 2 hours long
