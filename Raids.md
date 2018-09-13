@@ -29,7 +29,7 @@ You are free to play with the classes you feel confident (as long as they are me
 
 | Build         | Nourishment   | Food  |
 | ------------- |:-------------:| -----:|
-| <sub><b>DPS Power</b></sub>      | [<sub>Fruitcake</sub>](https://wiki.guildwars2.com/index.php?title=Tin_of_Fruitcake) | [<sub>Squash Soup</sub>](https://wiki.guildwars2.com/wiki/Bowl_of_Sweet_and_Spicy_Butternut_Squash_Soup) |
+| <sub><b>DPS Power</b></sub>      | [<sub>Sharpening Stone</sub>](https://wiki.guildwars2.com/wiki/Potent_Superior_Sharpening_Stone) | [<sub>Squash Soup</sub>](https://wiki.guildwars2.com/wiki/Bowl_of_Sweet_and_Spicy_Butternut_Squash_Soup) |
 | <sub><b>DPS Condi</b></sub>      | [<sub>Focusing Cristal</sub>](https://wiki.guildwars2.com/wiki/Toxic_Focusing_Crystal)      |   [<sub>Veggie Pizza</sub>](https://wiki.guildwars2.com/index.php?title=Rare_Veggie_Pizza) |
 | <sub><b>Berserker</b></sub> | [<sub>Focusing Cristal</sub>](https://wiki.guildwars2.com/wiki/Toxic_Focusing_Crystal)      |    [<sub>Veggie Pizza</sub>](https://wiki.guildwars2.com/index.php?title=Rare_Veggie_Pizza) |
 | <sub><b>Chrono DPS</b></sub> | [<sub>T Maintenance Oil</sub>](https://wiki.guildwars2.com/wiki/Toxic_Maintenance_Oil)      |    [<sub>Squash Soup</sub>](https://wiki.guildwars2.com/wiki/Bowl_of_Sweet_and_Spicy_Butternut_Squash_Soup) |
