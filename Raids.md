@@ -1,6 +1,6 @@
 Short link to this page: [goo.gl/mUBnKj](https://goo.gl/mUBnKj)
 
-Short link to raid sign-up form: [goo.gl/1qvN9C](https://goo.gl/1qvN9C)  
+Short link to raid sign-up form: [goo.gl/med4r6](https://goo.gl/med4r6)  
 Short link to raid squad sheet:  [goo.gl/ZEmvjD](https://goo.gl/ZEmvjD)
 
 Time: Saturday 18:30-20:30 GMT (20:30-22:30 CEST)
@@ -40,7 +40,7 @@ More indepth food check your build
 - Usually 2 hours long
 
 #### How do I sign up for the training raid?
-- You can fill up the following form [goo.gl/1qvN9C](https://goo.gl/1qvN9C) 
+- You can fill up the following form [goo.gl/med4r6](https://goo.gl/med4r6) 
 - You can also request changes or cancel your sign up through *Discord #raids* chat
 
 #### Sign ups are weekly. 
