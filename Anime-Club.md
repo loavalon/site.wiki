@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 19 Sep 2018: Due to the patch and several people forgetting, we will hold Anime Club tomorrow/20.09.2018
+- 19 Sep 2018: [Kekkou Kamen](https://myanimelist.net/anime/2525/Kekkou_Kamen)
 - 12 Sep 2018: [Ousama Game The Animation](https://myanimelist.net/anime/36027/Ousama_Game_The_Animation), [YuYu Hakusho](https://myanimelist.net/anime/392/Yuu%E2%98%86Yuu%E2%98%86Hakusho), [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
 - 05 Sep 2018: [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV), [Fist of the North Star](https://myanimelist.net/anime/967/Hokuto_no_Ken), [Space☆Dandy](https://myanimelist.net/anime/20057/Space%E2%98%86Dandy)
 - 29 Aug 2018: [Koi wa Ameagari no You](https://myanimelist.net/anime/34984/Koi_wa_Ameagari_no_You_ni), [Black Cat](https://myanimelist.net/anime/68/Black_Cat), [The Sacred Blacksmith](https://myanimelist.net/anime/5940/Seiken_no_Blacksmith)
