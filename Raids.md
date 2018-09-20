@@ -1,6 +1,6 @@
 Short link to this page: [goo.gl/mUBnKj](https://goo.gl/mUBnKj)
 
-Short link to raid sign-up form: [goo.gl/med4r6](https://goo.gl/med4r6)  
+Short link to raid sign-up form: [goo.gl/L51jo9](https://goo.gl/L51jo9)  
 Short link to raid squad sheet:  [goo.gl/ZEmvjD](https://goo.gl/ZEmvjD)
 
 Time: Saturday 18:30-20:30 GMT (20:30-22:30 CEST)
@@ -8,7 +8,8 @@ Time: Saturday 18:30-20:30 GMT (20:30-22:30 CEST)
 #### What are the requirements to raid?
 - All gear should be minimum exotic quality
 - All stats and sigils/runes however should be from meta builds
-- Some Heart of Thorn masteries such as Updraft and Bouncing Mushrooms
+- Heart of Thorn Gliding masteries such as Updraft, Bouncing Mushrooms and Ley Line Gliding
+- Some Path of Fire masteries from mounts such as Raptor and Jackal
 - Team Speak 3
 - Willingness to learn
 
@@ -40,7 +41,7 @@ More indepth food check your build
 - Usually 2 hours long
 
 #### How do I sign up for the training raid?
-- You can fill up the following form [goo.gl/med4r6](https://goo.gl/med4r6) 
+- You can fill up the following form [goo.gl/L51jo9](https://goo.gl/L51jo9) 
 - You can also request changes or cancel your sign up through *Discord #raids* chat
 
 #### Sign ups are weekly. 
