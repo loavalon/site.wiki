@@ -6,11 +6,11 @@ _For as much as many have taken in hand to set forth in order a declaration of t
 
 #### Raids
 
-- Time: Thursday 19:30 GMT
+- Time: Saturday 19:30-21:30 GMT (20:30-22:30 CEST)
 
 More info: [goo.gl/mUBnKj](https://goo.gl/mUBnKj)
 
-Sign up here! -> [goo.gl/votvLy](https://goo.gl/votvLy)
+Sign up here! -> [goo.gl/L51jo9](https://goo.gl/L51jo9)
 
 #### Fractals
 
