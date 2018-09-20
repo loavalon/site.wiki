@@ -45,7 +45,7 @@ More indepth food check your build
 - You can also request changes or cancel your sign up through *Discord #raids* chat
 
 #### Sign ups are weekly. 
-- Sign up starts Sunday and ends Wednesday
+- Sign up starts Tuesday and ends Friday
 
 #### How do I know if I made it into the training squad?
 - You can check the google sheet with the list [goo.gl/ptXujj](https://goo.gl/ptXujj)
