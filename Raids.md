@@ -20,7 +20,7 @@ You are free to play with the classes you feel confident (as long as they are me
 - Holosmith : offers a mix of high damage and a good amount of CC and vulnerability. Overall very good DPS and utility.
 - Berserker : you can choose to play either as a dps role or providing the group with strong unique damage buffs, Banner of Strength, Banner of Discipline and Empower Allies. Either one of them have excellent defiance bar damage.
 - Sword Weaver : While not providing meaningful CC it compensates in the simplicity and the DPS it provides having a low learning curve, being one of the builds that revolves around the auto attack chains. Because of that, proper counting is needed to be properly executed.
-- Power Daredevil : is a good single target and melee cleave power DPS build providing support via Stolen Skills and great CC with Impact Strike and Basilisk Venom having a very simple rotation. NOTE: playable everywhere except Cairn and Matthias due to the nature of its auto attack reflcts.
+- Power Daredevil : is a good single target and melee cleave power DPS build providing support via Stolen Skills and great CC with Impact Strike and Basilisk Venom having a very simple rotation. NOTE: playable everywhere except Cairn and Matthias due to the nature of its auto attack reflects.
 
 #### You can check meta builds at:
 - [snowcrows.com](https://snowcrows.com/builds/)
@@ -35,7 +35,7 @@ You are free to play with the classes you feel confident (as long as they are me
 | <sub><b>Chrono</b></sub> | [<sub>M Maintenance Oil</sub>](https://wiki.guildwars2.com/wiki/Magnanimous_Maintenance_Oil)      |    [<sub>Fried Golden Dumpling</sub>](https://wiki.guildwars2.com/wiki/Fried_Golden_Dumpling) |
 | <sub><b>Heal Druid</b></sub> | [<sub>B Maintenance Oil</sub>](https://wiki.guildwars2.com/index.php?title=Bountiful_Maintenance_Oil)      |    [<sub>Rice Balls</sub>](https://wiki.guildwars2.com/index.php?title=Delicious_Rice_Ball) |
 
-More indepth food check your build
+More indepth food, please check your build
 
 #### How long does a training last?
 - Usually 2 hours long
