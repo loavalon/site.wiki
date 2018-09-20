@@ -8,7 +8,7 @@ Time: Saturday 18:30-20:30 GMT (20:30-22:30 CEST)
 #### What are the requirements to raid?
 - All gear should be minimum exotic quality
 - All stats and sigils/runes however should be from meta builds
-- Heart of Thorn Gliding masteries such as Updraft, Bouncing Mushrooms and Ley Line Gliding
+- All Heart of Thorn Gliding masteries including Ley Line Gliding
 - Some Path of Fire masteries from mounts such as Raptor and Jackal
 - Team Speak 3
 - Willingness to learn
