@@ -1,7 +1,7 @@
 Short link to this page: [goo.gl/mUBnKj](https://goo.gl/mUBnKj)
 
 Short link to raid sign-up form: [goo.gl/L51jo9](https://goo.gl/L51jo9)  
-Short link to raid squad sheet:  [goo.gl/ZEmvjD](https://goo.gl/ZEmvjD)
+Short link to raid squad sheet:  [goo.gl/ptXujj](https://goo.gl/ptXujj)
 
 Time: Saturday 18:30-20:30 GMT (20:30-22:30 CEST)
 
@@ -48,7 +48,7 @@ More indepth food check your build
 - Sign up starts Sunday and ends Wednesday
 
 #### How do I know if I made it into the training squad?
-- You can check the google sheet with the list [goo.gl/ZEmvjD](https://goo.gl/ZEmvjD)
+- You can check the google sheet with the list [goo.gl/ptXujj](https://goo.gl/ptXujj)
 - First signed up are first served. Other sign ups automatically are considered reservees.
 
 #### What if I didnt make it to the training raid?
