@@ -3,7 +3,7 @@ Short link to this page: [goo.gl/mUBnKj](https://goo.gl/mUBnKj)
 Short link to raid sign-up form: [goo.gl/L51jo9](https://goo.gl/L51jo9)  
 Short link to raid squad sheet:  [goo.gl/ptXujj](https://goo.gl/ptXujj)
 
-Time: Saturday 18:30-20:30 GMT (20:30-22:30 CEST)
+Time: Saturday 19:30-21:30 GMT (20:30-22:30 CEST)
 
 #### What are the requirements to raid?
 - All gear should be minimum exotic quality
