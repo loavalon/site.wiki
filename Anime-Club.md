@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 26 Sep 2018: [Darling in the FranXX](https://myanimelist.net/anime/35849/Darling_in_the_FranXX), - [Hajime no Ippo](https://myanimelist.net/anime/263/Hajime_no_Ippo), [Panty & Stocking with Garterbelt](https://myanimelist.net/anime/8795/Panty___Stocking_with_Garterbelt)  
 - 19 Sep 2018: [Kekkou Kamen](https://myanimelist.net/anime/2525/Kekkou_Kamen)
 - 12 Sep 2018: [Ousama Game The Animation](https://myanimelist.net/anime/36027/Ousama_Game_The_Animation), [YuYu Hakusho](https://myanimelist.net/anime/392/Yuu%E2%98%86Yuu%E2%98%86Hakusho), [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
 - 05 Sep 2018: [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV), [Fist of the North Star](https://myanimelist.net/anime/967/Hokuto_no_Ken), [Space☆Dandy](https://myanimelist.net/anime/20057/Space%E2%98%86Dandy)
@@ -76,7 +77,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 - [Seto no Hanayome](https://myanimelist.net/anime/2104/Seto_no_Hanayome)  
 - [Imouto sae Ireba Ii.](https://myanimelist.net/anime/35413/Imouto_sae_Ireba_Ii)  
-- [Panty & Stocking with Garterbelt](https://myanimelist.net/anime/8795/Panty___Stocking_with_Garterbelt)  
 - [Trigun](https://myanimelist.net/anime/6/Trigun)  
 - [Baki](https://myanimelist.net/anime/34443/Baki)  
 
@@ -88,8 +88,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
 - [Chobits](https://myanimelist.net/anime/59/Chobits)
 - [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)
-- [Darling in the FranXX](https://myanimelist.net/anime/35849/Darling_in_the_FranXX)
-- [Hajime no Ippo](https://myanimelist.net/anime/263/Hajime_no_Ippo)
 - [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen)
 - [Killing Bites](https://myanimelist.net/anime/34964/Killing_Bites)
 - [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya) 
