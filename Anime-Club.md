@@ -74,8 +74,11 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Seto no Hanayome](https://myanimelist.net/anime/2104/Seto_no_Hanayome)
-- [Imouto sae Ireba Ii.](https://myanimelist.net/anime/35413/Imouto_sae_Ireba_Ii)
+- [Seto no Hanayome](https://myanimelist.net/anime/2104/Seto_no_Hanayome)  
+- [Imouto sae Ireba Ii.](https://myanimelist.net/anime/35413/Imouto_sae_Ireba_Ii)  
+- [Panty & Stocking with Garterbelt](https://myanimelist.net/anime/8795/Panty___Stocking_with_Garterbelt)  
+- [Trigun](https://myanimelist.net/anime/6/Trigun)  
+- [Baki](https://myanimelist.net/anime/34443/Baki)  
 
 ### Backlog
  <details>
