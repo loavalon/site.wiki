@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 26 Sep 2018: [Darling in the FranXX](https://myanimelist.net/anime/35849/Darling_in_the_FranXX), - [Hajime no Ippo](https://myanimelist.net/anime/263/Hajime_no_Ippo), [Panty & Stocking with Garterbelt](https://myanimelist.net/anime/8795/Panty___Stocking_with_Garterbelt)  
+- 26 Sep 2018: [Darling in the FranXX](https://myanimelist.net/anime/35849/Darling_in_the_FranXX), [Hajime no Ippo](https://myanimelist.net/anime/263/Hajime_no_Ippo), [Panty & Stocking with Garterbelt](https://myanimelist.net/anime/8795/Panty___Stocking_with_Garterbelt)  
 - 19 Sep 2018: [Kekkou Kamen](https://myanimelist.net/anime/2525/Kekkou_Kamen)
 - 12 Sep 2018: [Ousama Game The Animation](https://myanimelist.net/anime/36027/Ousama_Game_The_Animation), [YuYu Hakusho](https://myanimelist.net/anime/392/Yuu%E2%98%86Yuu%E2%98%86Hakusho), [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
 - 05 Sep 2018: [JoJo's Bizarre Adventure](https://myanimelist.net/anime/14719/JoJo_no_Kimyou_na_Bouken_TV), [Fist of the North Star](https://myanimelist.net/anime/967/Hokuto_no_Ken), [Space☆Dandy](https://myanimelist.net/anime/20057/Space%E2%98%86Dandy)
