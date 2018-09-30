@@ -140,7 +140,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - []() 
 
 </details>
-<br>
 </details>
 <details>
  <summary>Set series suggestions</summary>
