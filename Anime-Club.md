@@ -130,14 +130,14 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 <details>
  <summary>Set series suggestions Fall 2018</summary>
 
-- []() 
-- []() 
-- []() 
-- []() 
-- []() 
-- []() 
-- []() 
-- []() 
+- [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) 
+- [Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai](https://myanimelist.net/anime/37450/Seishun_Buta_Yarou_wa_Bunny_Girl_Senpai_no_Yume_wo_Minai) 
+- [Irozuku Sekai no Ashita kara](https://myanimelist.net/anime/37497/Irozuku_Sekai_no_Ashita_kara) 
+- [Tensei shitara Slime Datta Ken](https://myanimelist.net/anime/37430/Tensei_shitara_Slime_Datta_Ken) 
+- [Kishuku Gakkou no Juliet](https://myanimelist.net/anime/37475/Kishuku_Gakkou_no_Juliet) 
+- [Radiant](https://myanimelist.net/anime/37202/Radiant) 
+- [Hinomaruzumou](https://myanimelist.net/anime/37007/Hinomaruzumou) 
+- [Okoshiyasu, Chitose-chan](https://myanimelist.net/anime/38089/Okoshiyasu_Chitose-chan) 
 
 </details>
 </details>
