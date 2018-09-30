@@ -130,8 +130,20 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 <details>
  <summary>Set series suggestions Fall 2018</summary>
 
-- []()
+- []() 
+- []() 
+- []() 
+- []() 
+- []() 
+- []() 
+- []() 
+- []() 
 
+</details>
+<br>
+
+</details>
+<details>
  <summary>Set series suggestions</summary>
 
 - [Boku no Hero Academia](https://myanimelist.net/anime/31964/Boku_no_Hero_Academia) 
