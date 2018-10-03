@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 03 Oct 2018: [Chobits](https://myanimelist.net/anime/59/Chobits), [Trigun](https://myanimelist.net/anime/6/Trigun)
+- 03 Oct 2018: [Chobits](https://myanimelist.net/anime/59/Chobits), [Trigun](https://myanimelist.net/anime/6/Trigun), [Sekirei](https://myanimelist.net/anime/4063/Sekirei)     
 - 26 Sep 2018: [Darling in the FranXX](https://myanimelist.net/anime/35849/Darling_in_the_FranXX), [Hajime no Ippo](https://myanimelist.net/anime/263/Hajime_no_Ippo), [Panty & Stocking with Garterbelt](https://myanimelist.net/anime/8795/Panty___Stocking_with_Garterbelt)  
 - 19 Sep 2018: [Kekkou Kamen](https://myanimelist.net/anime/2525/Kekkou_Kamen)
 - 12 Sep 2018: [Ousama Game The Animation](https://myanimelist.net/anime/36027/Ousama_Game_The_Animation), [YuYu Hakusho](https://myanimelist.net/anime/392/Yuu%E2%98%86Yuu%E2%98%86Hakusho), [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
@@ -94,7 +94,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Killing Bites](https://myanimelist.net/anime/34964/Killing_Bites)
 - [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya) 
 - [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)  
-- [Sekirei](https://myanimelist.net/anime/4063/Sekirei)   
 - [Tokyo Ghoul](https://myanimelist.net/anime/22319/Tokyo_Ghoul)  
 - [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog) 
 - [Urusei Yatsura](https://myanimelist.net/anime/1293/Urusei_Yatsura) 
