@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 03 Oct 2018: [Chobits](https://myanimelist.net/anime/59/Chobits), [Trigun](https://myanimelist.net/anime/6/Trigun)
 - 26 Sep 2018: [Darling in the FranXX](https://myanimelist.net/anime/35849/Darling_in_the_FranXX), [Hajime no Ippo](https://myanimelist.net/anime/263/Hajime_no_Ippo), [Panty & Stocking with Garterbelt](https://myanimelist.net/anime/8795/Panty___Stocking_with_Garterbelt)  
 - 19 Sep 2018: [Kekkou Kamen](https://myanimelist.net/anime/2525/Kekkou_Kamen)
 - 12 Sep 2018: [Ousama Game The Animation](https://myanimelist.net/anime/36027/Ousama_Game_The_Animation), [YuYu Hakusho](https://myanimelist.net/anime/392/Yuu%E2%98%86Yuu%E2%98%86Hakusho), [Hagure Yuusha no Aesthetica](https://myanimelist.net/anime/13161/Hagure_Yuusha_no_Aesthetica) 
@@ -76,9 +77,11 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 ### Weekly Suggestions
 
 - [Seto no Hanayome](https://myanimelist.net/anime/2104/Seto_no_Hanayome)  
-- [Imouto sae Ireba Ii.](https://myanimelist.net/anime/35413/Imouto_sae_Ireba_Ii)  
-- [Trigun](https://myanimelist.net/anime/6/Trigun)  
+- [Imouto sae Ireba Ii.](https://myanimelist.net/anime/35413/Imouto_sae_Ireba_Ii)    
 - [Baki](https://myanimelist.net/anime/34443/Baki)  
+- [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star)
+- [Chio-chan no Tsuugakuro](https://myanimelist.net/anime/35821/Chio-chan_no_Tsuugakuro)
+- [Kidou Senkan Nadesico - Martian Successor Nadesico](https://myanimelist.net/anime/218/Kidou_Senkan_Nadesico)  
 
 ### Backlog
  <details>
@@ -86,7 +89,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 - [Akira](https://myanimelist.net/anime/47/Akira) 
 - [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
-- [Chobits](https://myanimelist.net/anime/59/Chobits)
 - [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)
 - [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen)
 - [Killing Bites](https://myanimelist.net/anime/34964/Killing_Bites)
@@ -130,6 +132,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 <details>
  <summary>Set series suggestions Fall 2018</summary>
 
+- [POLL & results](https://www.strawpoll.me/16560382/r)
 - [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) 
 - [Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai](https://myanimelist.net/anime/37450/Seishun_Buta_Yarou_wa_Bunny_Girl_Senpai_no_Yume_wo_Minai) 
 - [Irozuku Sekai no Ashita kara](https://myanimelist.net/anime/37497/Irozuku_Sekai_no_Ashita_kara) 
@@ -167,7 +170,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Popularity
 
-[Latest poll result](https://www.strawpoll.me/16533214/r).
+[Latest poll result](https://www.strawpoll.me/16576196/r).
 
 ### Frequently used sites
 
