@@ -131,8 +131,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 <details>
  <summary>Set series suggestions Fall 2018</summary>
 
-- [POLL & results](https://www.strawpoll.me/16560382/r)
-- [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) 
+- [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) **WINNER** [results](https://www.strawpoll.me/16560382/r) 
 - [Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai](https://myanimelist.net/anime/37450/Seishun_Buta_Yarou_wa_Bunny_Girl_Senpai_no_Yume_wo_Minai) 
 - [Irozuku Sekai no Ashita kara](https://myanimelist.net/anime/37497/Irozuku_Sekai_no_Ashita_kara) 
 - [Tensei shitara Slime Datta Ken](https://myanimelist.net/anime/37430/Tensei_shitara_Slime_Datta_Ken) 
