@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 10 Oct 2018: [Kidou Senkan Nadesico - Martian Successor Nadesico](https://myanimelist.net/anime/218/Kidou_Senkan_Nadesico), 
+- 10 Oct 2018: [Kidou Senkan Nadesico - Martian Successor Nadesico](https://myanimelist.net/anime/218/Kidou_Senkan_Nadesico), [Chio-chan no Tsuugakuro](https://myanimelist.net/anime/35821/Chio-chan_no_Tsuugakuro)  
 - 03 Oct 2018: [Chobits](https://myanimelist.net/anime/59/Chobits), [Trigun](https://myanimelist.net/anime/6/Trigun), [Sekirei](https://myanimelist.net/anime/4063/Sekirei)     
 - 26 Sep 2018: [Darling in the FranXX](https://myanimelist.net/anime/35849/Darling_in_the_FranXX), [Hajime no Ippo](https://myanimelist.net/anime/263/Hajime_no_Ippo), [Panty & Stocking with Garterbelt](https://myanimelist.net/anime/8795/Panty___Stocking_with_Garterbelt)  
 - 19 Sep 2018: [Kekkou Kamen](https://myanimelist.net/anime/2525/Kekkou_Kamen)
@@ -80,8 +80,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Simoun](https://myanimelist.net/anime/879/Simoun)  
 - [Tanoshii Muumin Ikka](https://myanimelist.net/anime/2150/Tanoshii_Muumin_Ikka)  
 - [Baki](https://myanimelist.net/anime/34443/Baki)  
-- [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star)
-- [Chio-chan no Tsuugakuro](https://myanimelist.net/anime/35821/Chio-chan_no_Tsuugakuro) 
+- [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star) 
 
 ### Backlog
  <details>
