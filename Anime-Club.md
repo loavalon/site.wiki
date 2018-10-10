@@ -76,8 +76,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Seto no Hanayome](https://myanimelist.net/anime/2104/Seto_no_Hanayome)  
-- [Imouto sae Ireba Ii.](https://myanimelist.net/anime/35413/Imouto_sae_Ireba_Ii)    
 - [Baki](https://myanimelist.net/anime/34443/Baki)  
 - [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star)
 - [Chio-chan no Tsuugakuro](https://myanimelist.net/anime/35821/Chio-chan_no_Tsuugakuro)
@@ -90,10 +88,12 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Akira](https://myanimelist.net/anime/47/Akira) 
 - [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
 - [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)
+- [Imouto sae Ireba Ii.](https://myanimelist.net/anime/35413/Imouto_sae_Ireba_Ii)   
 - [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen)
 - [Killing Bites](https://myanimelist.net/anime/34964/Killing_Bites)
 - [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya) 
-- [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)  
+- [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi) 
+- [Seto no Hanayome](https://myanimelist.net/anime/2104/Seto_no_Hanayome)    
 - [Tokyo Ghoul](https://myanimelist.net/anime/22319/Tokyo_Ghoul)  
 - [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog) 
 - [Urusei Yatsura](https://myanimelist.net/anime/1293/Urusei_Yatsura) 
