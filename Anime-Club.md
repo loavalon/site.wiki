@@ -77,6 +77,8 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
+- [Simoun](https://myanimelist.net/anime/879/Simoun)  
+- [Tanoshii Muumin Ikka](https://myanimelist.net/anime/2150/Tanoshii_Muumin_Ikka)  
 - [Baki](https://myanimelist.net/anime/34443/Baki)  
 - [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star)
 - [Chio-chan no Tsuugakuro](https://myanimelist.net/anime/35821/Chio-chan_no_Tsuugakuro) 
@@ -85,7 +87,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
  <details>
  <summary>In a run</summary>
 
-- [Akira](https://myanimelist.net/anime/47/Akira) 
 - [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
 - [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)
 - [Imouto sae Ireba Ii.](https://myanimelist.net/anime/35413/Imouto_sae_Ireba_Ii)   
@@ -103,6 +104,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 <details>
  <summary>Dropped</summary>
 
+- [Akira](https://myanimelist.net/anime/47/Akira) 
 - [Amaama to Inazuma](https://myanimelist.net/anime/32828/Amaama_to_Inazuma)  
 - [Dragon Ball](https://myanimelist.net/anime/223/Dragon_Ball)  
 - [D.Gray-man](https://myanimelist.net/anime/1482/DGray-man) 
@@ -168,7 +170,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Popularity
 
-[Latest poll result](https://www.strawpoll.me/16576196/r).
+[Latest poll result](https://www.strawpoll.me/16622332/r).
 
 ### Frequently used sites
 
