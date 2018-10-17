@@ -79,7 +79,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 - [Simoun](https://myanimelist.net/anime/879/Simoun)  
 - [Tanoshii Muumin Ikka](https://myanimelist.net/anime/2150/Tanoshii_Muumin_Ikka)  
-- [Baki](https://myanimelist.net/anime/34443/Baki)  
 - [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star) 
 
 ### Backlog
@@ -87,6 +86,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
  <summary>In a run</summary>
 
 - [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
+- [Baki](https://myanimelist.net/anime/34443/Baki) 
 - [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)
 - [Imouto sae Ireba Ii.](https://myanimelist.net/anime/35413/Imouto_sae_Ireba_Ii)   
 - [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen)
