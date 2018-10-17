@@ -88,7 +88,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
 - [Baki](https://myanimelist.net/anime/34443/Baki) 
 - [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)
-- [Imouto sae Ireba Ii.](https://myanimelist.net/anime/35413/Imouto_sae_Ireba_Ii)   
 - [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen)
 - [Killing Bites](https://myanimelist.net/anime/34964/Killing_Bites)
 - [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya) 
