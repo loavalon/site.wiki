@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 17 Oct 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 1, [B-gata H-kei](https://myanimelist.net/manga/19007/B-gata_H-kei)  
+- 17 Oct 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 1 and 2, [B-gata H-kei](https://myanimelist.net/manga/19007/B-gata_H-kei)  
 - 10 Oct 2018: [Kidou Senkan Nadesico - Martian Successor Nadesico](https://myanimelist.net/anime/218/Kidou_Senkan_Nadesico), [Chio-chan no Tsuugakuro](https://myanimelist.net/anime/35821/Chio-chan_no_Tsuugakuro), [Imouto sae Ireba Ii.](https://myanimelist.net/anime/35413/Imouto_sae_Ireba_Ii)    
 - 03 Oct 2018: [Chobits](https://myanimelist.net/anime/59/Chobits), [Trigun](https://myanimelist.net/anime/6/Trigun), [Sekirei](https://myanimelist.net/anime/4063/Sekirei)     
 - 26 Sep 2018: [Darling in the FranXX](https://myanimelist.net/anime/35849/Darling_in_the_FranXX), [Hajime no Ippo](https://myanimelist.net/anime/263/Hajime_no_Ippo), [Panty & Stocking with Garterbelt](https://myanimelist.net/anime/8795/Panty___Stocking_with_Garterbelt)  
