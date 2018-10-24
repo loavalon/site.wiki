@@ -58,7 +58,8 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - 03 Jan 2018: [Fairy Tail](https://myanimelist.net/anime/6702/Fairy_Tail), [D.Gray-man](https://myanimelist.net/anime/1482/DGray-man)
 </details>
 <details>
- <summary>2017</summary>
+ <summary>2017</summary>  
+
 - 27 Dec 2017: [Overlord](https://myanimelist.net/anime/29803/Overlord), [xxxHolic](https://myanimelist.net/anime/861/xxxHOLiC), [Claymore](https://myanimelist.net/anime/1818/Claymore), [One Piece](https://myanimelist.net/anime/21/One_Piece) episode 4
 - 20 Dec 2017: [Yosuga no Sora](https://myanimelist.net/anime/8861/Yosuga_no_Sora__In_Solitude_Where_We_Are_Least_Alone), [Karas](https://myanimelist.net/anime/389/Karas), [New Game!](https://myanimelist.net/anime/31953/New_Game), [Aria the Animation](https://myanimelist.net/anime/477/Aria_The_Animation)
 - 13 Dec 2017: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 9 and 10, [Shimoneta](https://myanimelist.net/anime/29786/Shimoneta_to_Iu_Gainen_ga_Sonzai_Shinai_Taikutsu_na_Sekai)
