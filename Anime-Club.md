@@ -82,6 +82,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Simoun](https://myanimelist.net/anime/879/Simoun)  
 - [Tanoshii Muumin Ikka](https://myanimelist.net/anime/2150/Tanoshii_Muumin_Ikka)  
 - [Grand Blue](https://myanimelist.net/anime/37105/Grand_Blue)  
+- [Kämpfer](https://myanimelist.net/anime/6205/K%C3%A4mpfer#_=_)  
 
 ### Backlog
  <details>
