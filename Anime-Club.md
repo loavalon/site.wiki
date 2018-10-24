@@ -80,7 +80,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 
 - [Simoun](https://myanimelist.net/anime/879/Simoun)  
 - [Tanoshii Muumin Ikka](https://myanimelist.net/anime/2150/Tanoshii_Muumin_Ikka)  
-- [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star) 
+- [Grand Blue](https://myanimelist.net/anime/37105/Grand_Blue)  
 
 ### Backlog
  <details>
@@ -92,7 +92,8 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA teamspeak. The 
 - [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen)
 - [Killing Bites](https://myanimelist.net/anime/34964/Killing_Bites)
 - [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya) 
-- [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi) 
+- [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)
+- [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star)  
 - [Seto no Hanayome](https://myanimelist.net/anime/2104/Seto_no_Hanayome)    
 - [Tokyo Ghoul](https://myanimelist.net/anime/22319/Tokyo_Ghoul)  
 - [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog) 
