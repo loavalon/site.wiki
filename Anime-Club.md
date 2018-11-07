@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 20:00 GMT (21:00 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 07 Now 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 5, [Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai](https://myanimelist.net/anime/37450/Seishun_Buta_Yarou_wa_Bunny_Girl_Senpai_no_Yume_wo_Minai)  episode 4  
+- 07 Now 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 5, [Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai](https://myanimelist.net/anime/37450/Seishun_Buta_Yarou_wa_Bunny_Girl_Senpai_no_Yume_wo_Minai)  episode 4, 5 and 6  
 - 31 Oct 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 4, [Kakurenbo](https://myanimelist.net/anime/1192/Kakurenbo), [Pupa](https://myanimelist.net/anime/19315/Pupa), [Grand Blue](https://myanimelist.net/anime/37105/Grand_Blue) episode 2, [Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai](https://myanimelist.net/anime/37450/Seishun_Buta_Yarou_wa_Bunny_Girl_Senpai_no_Yume_wo_Minai)  
 - 24 Oct 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 3, [Grand Blue](https://myanimelist.net/anime/37105/Grand_Blue), [Killing Bites](https://myanimelist.net/anime/34964/Killing_Bites)  
 - 17 Oct 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 1 and 2, [B-gata H-kei](https://myanimelist.net/manga/19007/B-gata_H-kei)  
