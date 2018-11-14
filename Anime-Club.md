@@ -81,8 +81,7 @@ Anime Night happens every Wednesday 20:00 GMT (21:00 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Kämpfer](https://myanimelist.net/anime/6205/K%C3%A4mpfer#_=_)  
-- [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou)  
+- [Hinamatsuri](https://myanimelist.net/anime/36296/Hinamatsuri) 
 
 ### Backlog
  <details>
@@ -91,7 +90,9 @@ Anime Night happens every Wednesday 20:00 GMT (21:00 CET) on LoA teamspeak. The 
 - [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
 - [Baki](https://myanimelist.net/anime/34443/Baki) 
 - [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)
+- [Kämpfer](https://myanimelist.net/anime/6205/K%C3%A4mpfer#_=_)  
 - [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen)
+- [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou) 
 - [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya) 
 - [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)
 - [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star)  
