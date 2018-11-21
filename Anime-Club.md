@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:00 GMT (21:00 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 21 Nov 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 7, [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen) , [SSSS Gridman](https://myanimelist.net/anime/35847/SSSSGridman)
 - 14 Nov 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 6, [Hinamatsuri](https://myanimelist.net/anime/36296/Hinamatsuri) , [Kämpfer](https://myanimelist.net/anime/6205/K%C3%A4mpfer#_=_)
 - 07 Nov 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 5, [Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai](https://myanimelist.net/anime/37450/Seishun_Buta_Yarou_wa_Bunny_Girl_Senpai_no_Yume_wo_Minai)  episode 4, 5 and 6  
 - 31 Oct 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 4, [Kakurenbo](https://myanimelist.net/anime/1192/Kakurenbo), [Pupa](https://myanimelist.net/anime/19315/Pupa), [Grand Blue](https://myanimelist.net/anime/37105/Grand_Blue) episode 2, [Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai](https://myanimelist.net/anime/37450/Seishun_Buta_Yarou_wa_Bunny_Girl_Senpai_no_Yume_wo_Minai)  
@@ -91,7 +92,6 @@ Anime Night happens every Wednesday 20:00 GMT (21:00 CET) on LoA teamspeak. The 
 - [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
 - [Baki](https://myanimelist.net/anime/34443/Baki) 
 - [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)
-- [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen)
 - [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou) 
 - [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya) 
 - [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)
