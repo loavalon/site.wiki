@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 28 Nov 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 8, [Bakemonogatari](https://myanimelist.net/anime/5081/Bakemonogatari), [Baki](https://myanimelist.net/anime/34443/Baki)  
+- 28 Nov 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 8, [Bakemonogatari](https://myanimelist.net/anime/5081/Bakemonogatari), [Baki](https://myanimelist.net/anime/34443/Baki), [Okusama ga Seitokaichou!: Seitokaichou to Ofuro Asobi](https://myanimelist.net/anime/31980/Okusama_ga_Seitokaichou__Seitokaichou_to_Ofuro_Asobi)  
 - 21 Nov 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 7, [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen) , [SSSS Gridman](https://myanimelist.net/anime/35847/SSSSGridman)
 - 14 Nov 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 6, [Hinamatsuri](https://myanimelist.net/anime/36296/Hinamatsuri) , [Kämpfer](https://myanimelist.net/anime/6205/K%C3%A4mpfer#_=_)
 - 07 Nov 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 5, [Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai](https://myanimelist.net/anime/37450/Seishun_Buta_Yarou_wa_Bunny_Girl_Senpai_no_Yume_wo_Minai)  episode 4, 5 and 6  
@@ -85,8 +85,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 ### Weekly Suggestions
 
 - [Captain Tsubasa](https://myanimelist.net/anime/2116/Captain_Tsubasa)  
-- [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru)  
-- [Okusama ga Seitokaichou!: Seitokaichou to Ofuro Asobi](https://myanimelist.net/anime/31980/Okusama_ga_Seitokaichou__Seitokaichou_to_Ofuro_Asobi)  
+- [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru)    
 
 ### Backlog
  <details>
