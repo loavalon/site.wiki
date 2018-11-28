@@ -83,7 +83,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Hinamatsuri](https://myanimelist.net/anime/36296/Hinamatsuri) 
+- [Captain Tsubasa](https://myanimelist.net/anime/2116/Captain_Tsubasa)   
 
 ### Backlog
  <details>
