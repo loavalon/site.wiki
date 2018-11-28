@@ -90,6 +90,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
  <summary>In a run</summary>
 
 - [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
+- [Bakemonogatari](https://myanimelist.net/anime/5081/Bakemonogatari)  
 - [Baki](https://myanimelist.net/anime/34443/Baki) 
 - [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)
 - [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou) 
