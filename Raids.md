@@ -132,7 +132,6 @@ More indepth food, please check your build
  <br>
  <a href="https://youtu.be/wXddTCozEIk"target="_blank">Guide Hand kiting</a>
 </details>
-</details>
 <details>
  <summary>Soulless Horror</summary>
  <a href="https://goo.gl/3nnm6f"target="_blank">Encounter guide by Tekkit</a>
@@ -150,6 +149,7 @@ More indepth food, please check your build
 <br>
  <a href="https://goo.gl/p7tYsj" target="_blank">Green Small Guide</a>
 <br>
+</details>
 </details>
 
 <details>
