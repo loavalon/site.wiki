@@ -160,7 +160,6 @@ More indepth food, please check your build
  <a href="https://goo.gl/wXvXFq"target="_blank">Encounter guide by Aeroica Gaming</a>
 </details>
 <details>
-<details>
  <summary>Qadim</summary>
   <a href="https://goo.gl/eFh98q"target="_blank">Full written guide</a>
 <br>
@@ -169,6 +168,7 @@ More indepth food, please check your build
 <a href="https://goo.gl/yLCJ21"target="_blank">Lamp Routes</a>
 <br>
 <a href="Solo Kite"target="_blank">Easy Solo Kite</a>
+</details>
 </details>
 </details>
 
