@@ -149,7 +149,6 @@ More indepth food, please check your build
  <a href="https://goo.gl/eGkmPi" target="_blank">Written encounter guide by Dulfy</a>
 <br>
  <a href="https://goo.gl/p7tYsj" target="_blank">Green Small Guide</a>
-</details>
 <br>
 </details>
 
