@@ -151,7 +151,7 @@ More indepth food, please check your build
  <a href="https://goo.gl/p7tYsj" target="_blank">Green Small Guide</a>
 </details>
 <br>
-
+</details>
 
 <details>
  <summary><b>Expand to check logs from previous kills</b></summary>
