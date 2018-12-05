@@ -107,6 +107,10 @@ More indepth food, please check your build
  <a href="https://www.youtube.com/watch?v=_hnwSDCpjYw"target="_blank">Encounter guide by Tim Keute</a>
 </details>
 <details>
+ <summary>Twisted Castle</summary>
+ <a href="https://goo.gl/VLWAeE"target="_blank">Encounter guide by Mr Meri</a>
+</details>
+<details>
  <summary>Xera</summary>
   <a href="https://www.youtube.com/watch?v=_yW0fAMquXw"target="_blank">Encounter guide by Nike</a>
 </details>
@@ -130,6 +134,7 @@ More indepth food, please check your build
 </details>
 </details>
 <br>
+
 
 <details>
  <summary><b>Expand to check logs from previous kills</b></summary>
