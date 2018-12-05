@@ -149,6 +149,8 @@ More indepth food, please check your build
 <br>
  <a href="https://goo.gl/p7tYsj" target="_blank">Green Small Guide</a>
 <br>
+ <a href="https://goo.gl/jLDHKC" target="_blank">Guide Chrono Tank</a>
+<br>
 </details>
 
 <details>
