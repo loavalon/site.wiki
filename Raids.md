@@ -133,6 +133,23 @@ More indepth food, please check your build
  <a href="https://youtu.be/wXddTCozEIk"target="_blank">Guide Hand kiting</a>
 </details>
 </details>
+<details>
+ <summary>Soulless Horror</summary>
+ <a href="https://goo.gl/3nnm6f"target="_blank">Encounter guide by Tekkit</a>
+<br>
+ <a href="https://goo.gl/psTwDS"target="_blank">Druid Pusher POV</a>
+<br>
+</details>
+<details>
+ <summary>River of Souls e Statues of Grenth</summary>
+ <a href="https://goo.gl/M58FdE"target="_blank">Encounter guide by Tekkit</a>
+</details>
+<details>
+ <summary>Voice in the Void</summary>
+ <a href="https://goo.gl/eGkmPi" target="_blank">Written encounter guide by Dulfy</a>
+<br>
+ <a href="https://goo.gl/p7tYsj" target="_blank">Green Small Guide</a>
+</details>
 <br>
 
 
