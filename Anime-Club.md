@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 12 Nov 2018:
 - 05 Nov 2018: [Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai](https://myanimelist.net/anime/37450/Seishun_Buta_Yarou_wa_Bunny_Girl_Senpai_no_Yume_wo_Minai)  episode 7 and 8, [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya) 
 - 28 Nov 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 8, [Bakemonogatari](https://myanimelist.net/anime/5081/Bakemonogatari), [Baki](https://myanimelist.net/anime/34443/Baki), [Okusama ga Seitokaichou!](https://myanimelist.net/anime/28819/Okusama_ga_Seitokaichou/reviews)  
 - 21 Nov 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 7, [Kekkai Sensen -Blood Blockade Battlefront](https://myanimelist.net/anime/24439/Kekkai_Sensen) , [SSSS Gridman](https://myanimelist.net/anime/35847/SSSSGridman)
