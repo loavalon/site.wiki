@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 09 Jan 2019: [Selector Infected WIXOSS](https://myanimelist.net/anime/22273/Selector_Infected_WIXOSS), [Sin: Nanatsu no Taizai](https://myanimelist.net/anime/33834/Sin__Nanatsu_no_Taizai)
+- 09 Jan 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 1, [Selector Infected WIXOSS](https://myanimelist.net/anime/22273/Selector_Infected_WIXOSS), [Sin: Nanatsu no Taizai](https://myanimelist.net/anime/33834/Sin__Nanatsu_no_Taizai)
 - 02 Jan 2019: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 11 and 12, [Animegataris](https://myanimelist.net/anime/35427/Animegataris)  
 - 19 Dec 2018: [Shingeki no Kyojin: Lost Girls](https://myanimelist.net/anime/36106/Shingeki_no_Kyojin__Lost_Girls?q=attac), [Tensei shitara Slime Datta Ken](https://myanimelist.net/anime/37430/Tensei_shitara_Slime_Datta_Ken), [Tenshi no 3P!](https://myanimelist.net/anime/34177/Tenshi_no_3P)
 - 12 Dec 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 9 and 10
