@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 09 Jan 2019: [Selector Infected WIXOSS](https://myanimelist.net/anime/22273/Selector_Infected_WIXOSS)
 - 02 Jan 2019: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 11 and 12, [Animegataris](https://myanimelist.net/anime/35427/Animegataris)  
 - 19 Dec 2018: [Shingeki no Kyojin: Lost Girls](https://myanimelist.net/anime/36106/Shingeki_no_Kyojin__Lost_Girls?q=attac), [Tensei shitara Slime Datta Ken](https://myanimelist.net/anime/37430/Tensei_shitara_Slime_Datta_Ken), [Tenshi no 3P!](https://myanimelist.net/anime/34177/Tenshi_no_3P)
 - 12 Dec 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 9 and 10
@@ -95,6 +96,8 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
+- [Mob Psycho 100](https://myanimelist.net/anime/32182/Mob_Psycho_100) 
+- [Sin: Nanatsu no Taizai](https://myanimelist.net/anime/33834/Sin__Nanatsu_no_Taizai)
 - [Captain Tsubasa](https://myanimelist.net/anime/2116/Captain_Tsubasa)  
 - [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru)    
 
@@ -132,7 +135,6 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Katekyo Hitman Reborn!](https://myanimelist.net/anime/1604/Katekyo_Hitman_Reborn) 
 - [Kemonozume](https://myanimelist.net/anime/1454/Kemonozume) 
 - [Kujira no Kora wa Sajou ni Utau](https://myanimelist.net/anime/34712/Kujira_no_Kora_wa_Sajou_ni_Utau) 
-- [Mob Psycho 100](https://myanimelist.net/anime/32182/Mob_Psycho_100) 
 - [Nurarihyon no Mago](https://myanimelist.net/anime/7592/Nurarihyon_no_Mago)  
 - [Prince of Tennis](https://myanimelist.net/anime/22/Prince_of_Tennis)  
 - [Shokugeki no Souma](https://myanimelist.net/anime/28171/Shokugeki_no_Souma) 
