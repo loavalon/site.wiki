@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
+- 16 Jan 2019: [3D Kanojo: Real Girl](https://myanimelist.net/anime/36793/3D_Kanojo__Real_Girl)
 - 09 Jan 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 1, [Selector Infected WIXOSS](https://myanimelist.net/anime/22273/Selector_Infected_WIXOSS), [Sin: Nanatsu no Taizai](https://myanimelist.net/anime/33834/Sin__Nanatsu_no_Taizai)
 - 02 Jan 2019: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 11 and 12, [Animegataris](https://myanimelist.net/anime/35427/Animegataris)  
 - 19 Dec 2018: [Shingeki no Kyojin: Lost Girls](https://myanimelist.net/anime/36106/Shingeki_no_Kyojin__Lost_Girls?q=attac), [Tensei shitara Slime Datta Ken](https://myanimelist.net/anime/37430/Tensei_shitara_Slime_Datta_Ken), [Tenshi no 3P!](https://myanimelist.net/anime/34177/Tenshi_no_3P)
@@ -96,16 +97,23 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Weekly Suggestions
 
-- [Mob Psycho 100](https://myanimelist.net/anime/32182/Mob_Psycho_100) 
-- [Captain Tsubasa](https://myanimelist.net/anime/2116/Captain_Tsubasa)  
-- [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru)    
-
+- [Watashi ni Tenshi ga Maiorita!](https://myanimelist.net/anime/37993/Watashi_ni_Tenshi_ga_Maiorita)   
+- [Houseki no Kuni](https://myanimelist.net/anime/35557/Houseki_no_Kuni)   
+- [Yakitate!! Japan](https://myanimelist.net/anime/28/Yakitate_Japan)   
+- [Ingress the Animation](https://myanimelist.net/anime/37438/Ingress_the_Animation)   
+- [Demi-chan wa Kataritai](https://myanimelist.net/anime/33988/Demi-chan_wa_Kataritai)    
+- [Domestic na Kanojo](https://myanimelist.net/anime/37982/Domestic_na_Kanojo)    
+- []() 
+   
 ### Backlog
  <details>
  <summary>In a run</summary>
 
 - [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
-- [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)
+- [Captain Tsubasa](https://myanimelist.net/anime/2116/Captain_Tsubasa)  
+- [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru) 
+- [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)  
+- [Mob Psycho 100](https://myanimelist.net/anime/32182/Mob_Psycho_100) 
 - [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou) 
 - [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)
 - [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star)  
