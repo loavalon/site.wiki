@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 16 Jan 2019: [Domestic na Kanojo](https://myanimelist.net/anime/37982/Domestic_na_Kanojo)
+- 16 Jan 2019: [Domestic na Kanojo](https://myanimelist.net/anime/37982/Domestic_na_Kanojo), [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero), [Seto no Hanayome](https://myanimelist.net/anime/2104/Seto_no_Hanayome) 
 - 09 Jan 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 1, [Selector Infected WIXOSS](https://myanimelist.net/anime/22273/Selector_Infected_WIXOSS), [Sin: Nanatsu no Taizai](https://myanimelist.net/anime/33834/Sin__Nanatsu_no_Taizai)
 - 02 Jan 2019: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 11 and 12, [Animegataris](https://myanimelist.net/anime/35427/Animegataris)  
 - 19 Dec 2018: [Shingeki no Kyojin: Lost Girls](https://myanimelist.net/anime/36106/Shingeki_no_Kyojin__Lost_Girls?q=attac), [Tensei shitara Slime Datta Ken](https://myanimelist.net/anime/37430/Tensei_shitara_Slime_Datta_Ken), [Tenshi no 3P!](https://myanimelist.net/anime/34177/Tenshi_no_3P)
@@ -109,7 +109,6 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
  <details>
  <summary>In a run</summary>
 
-- [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero)
 - [Captain Tsubasa](https://myanimelist.net/anime/2116/Captain_Tsubasa)  
 - [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru) 
 - [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)  
@@ -117,7 +116,6 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou) 
 - [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)
 - [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star)  
-- [Seto no Hanayome](https://myanimelist.net/anime/2104/Seto_no_Hanayome) 
 - [Tanoshii Muumin Ikka](https://myanimelist.net/anime/2150/Tanoshii_Muumin_Ikka) 
 - [Simoun](https://myanimelist.net/anime/879/Simoun)    
 - [Tokyo Ghoul](https://myanimelist.net/anime/22319/Tokyo_Ghoul)  
