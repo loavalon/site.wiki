@@ -104,6 +104,9 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Ingress the Animation](https://myanimelist.net/anime/37438/Ingress_the_Animation)   
 - [Demi-chan wa Kataritai](https://myanimelist.net/anime/33988/Demi-chan_wa_Kataritai)        
 - [Tate no Yuusha no Nariagari](https://myanimelist.net/anime/35790/Tate_no_Yuusha_no_Nariagari) 
+- [Boku no Kanojo ga Majimesugiru Sho-bitch na Ken](https://myanimelist.net/anime/35712/Boku_no_Kanojo_ga_Majimesugiru_Sho-bitch_na_Ken) 
+- [Houseki no Kuni](https://myanimelist.net/manga/44489/Houseki_no_Kuni) 
+- []() 
    
 ### Backlog
  <details>
