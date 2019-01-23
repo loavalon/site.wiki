@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 23 Jan 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 1, [3D Kanojo: Real Girl](https://myanimelist.net/anime/36793/3D_Kanojo__Real_Girl), [Captain Tsubasa](https://myanimelist.net/anime/2116/Captain_Tsubasa)  
+- 23 Jan 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 2, [3D Kanojo: Real Girl](https://myanimelist.net/anime/36793/3D_Kanojo__Real_Girl), [Captain Tsubasa](https://myanimelist.net/anime/2116/Captain_Tsubasa)  
 - 16 Jan 2019: [Domestic na Kanojo](https://myanimelist.net/anime/37982/Domestic_na_Kanojo), [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero), [Seto no Hanayome](https://myanimelist.net/anime/2104/Seto_no_Hanayome) 
 - 09 Jan 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 1, [Selector Infected WIXOSS](https://myanimelist.net/anime/22273/Selector_Infected_WIXOSS), [Sin: Nanatsu no Taizai](https://myanimelist.net/anime/33834/Sin__Nanatsu_no_Taizai)
 - 02 Jan 2019: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 11 and 12, [Animegataris](https://myanimelist.net/anime/35427/Animegataris)  
