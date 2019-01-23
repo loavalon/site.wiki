@@ -188,7 +188,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Popularity
 
-[Latest poll result](https://www.strawpoll.me/17244994/r).
+[Latest poll result](https://www.strawpoll.me/17290069/r).
 
 ### Frequently used sites
 
