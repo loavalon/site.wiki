@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 
 ### Previous meetings
 
-- 30 Jan 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 3, [Tate no Yuusha no Nariagari](https://myanimelist.net/anime/35790/Tate_no_Yuusha_no_Nariagari) 
+- 30 Jan 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 3, [Tate no Yuusha no Nariagari](https://myanimelist.net/anime/35790/Tate_no_Yuusha_no_Nariagari), [Boku no Kanojo ga Majimesugiru Sho-bitch na Ken](https://myanimelist.net/anime/35712/Boku_no_Kanojo_ga_Majimesugiru_Sho-bitch_na_Ken)  
 - 23 Jan 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 2, [3D Kanojo: Real Girl](https://myanimelist.net/anime/36793/3D_Kanojo__Real_Girl), [Captain Tsubasa](https://myanimelist.net/anime/2116/Captain_Tsubasa)  
 - 16 Jan 2019: [Domestic na Kanojo](https://myanimelist.net/anime/37982/Domestic_na_Kanojo), [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero), [Seto no Hanayome](https://myanimelist.net/anime/2104/Seto_no_Hanayome) 
 - 09 Jan 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 1, [Selector Infected WIXOSS](https://myanimelist.net/anime/22273/Selector_Infected_WIXOSS), [Sin: Nanatsu no Taizai](https://myanimelist.net/anime/33834/Sin__Nanatsu_no_Taizai)
@@ -104,8 +104,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Yakitate!! Japan](https://myanimelist.net/anime/28/Yakitate_Japan)   
 - [Ingress the Animation](https://myanimelist.net/anime/37438/Ingress_the_Animation)   
 - [Demi-chan wa Kataritai](https://myanimelist.net/anime/33988/Demi-chan_wa_Kataritai)        
-- [Boku no Kanojo ga Majimesugiru Sho-bitch na Ken](https://myanimelist.net/anime/35712/Boku_no_Kanojo_ga_Majimesugiru_Sho-bitch_na_Ken) 
-   
+
 ### Backlog
  <details>
  <summary>In a run</summary>
