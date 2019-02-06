@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
+- 06 Feb 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 4, [Houseki no Kuni](https://myanimelist.net/anime/35557/Houseki_no_Kuni), [Demi-chan wa Kataritai](https://myanimelist.net/anime/33988/Demi-chan_wa_Kataritai)     
 - 30 Jan 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 3, [Tate no Yuusha no Nariagari](https://myanimelist.net/anime/35790/Tate_no_Yuusha_no_Nariagari), [Boku no Kanojo ga Majimesugiru Sho-bitch na Ken](https://myanimelist.net/anime/35712/Boku_no_Kanojo_ga_Majimesugiru_Sho-bitch_na_Ken)  
 - 23 Jan 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 2, [3D Kanojo: Real Girl](https://myanimelist.net/anime/36793/3D_Kanojo__Real_Girl), [Captain Tsubasa](https://myanimelist.net/anime/2116/Captain_Tsubasa)  
 - 16 Jan 2019: [Domestic na Kanojo](https://myanimelist.net/anime/37982/Domestic_na_Kanojo), [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero), [Seto no Hanayome](https://myanimelist.net/anime/2104/Seto_no_Hanayome) 
@@ -99,14 +100,15 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Weekly Suggestions      
 
+- [Gotoubun no Hanayome](https://myanimelist.net/anime/38101/Gotoubun_no_Hanayome) 
+- [Bakuman](https://myanimelist.net/anime/7674/Bakuman) 
+
 ### Backlog
  <details>
  <summary>In a run</summary>
   
 - [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru) 
-- [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808) 
-- [Demi-chan wa Kataritai](https://myanimelist.net/anime/33988/Demi-chan_wa_Kataritai)       
-- [Houseki no Kuni](https://myanimelist.net/anime/35557/Houseki_no_Kuni)  
+- [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)   
 - [Ingress the Animation](https://myanimelist.net/anime/37438/Ingress_the_Animation)      
 - [Mob Psycho 100](https://myanimelist.net/anime/32182/Mob_Psycho_100) 
 - [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou) 
