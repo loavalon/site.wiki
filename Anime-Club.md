@@ -97,20 +97,17 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 <br>
 
 
-### Weekly Suggestions
-
-- [Watashi ni Tenshi ga Maiorita!](https://myanimelist.net/anime/37993/Watashi_ni_Tenshi_ga_Maiorita)   
-- [Houseki no Kuni](https://myanimelist.net/anime/35557/Houseki_no_Kuni)   
-- [Yakitate!! Japan](https://myanimelist.net/anime/28/Yakitate_Japan)   
-- [Ingress the Animation](https://myanimelist.net/anime/37438/Ingress_the_Animation)   
-- [Demi-chan wa Kataritai](https://myanimelist.net/anime/33988/Demi-chan_wa_Kataritai)        
+### Weekly Suggestions      
 
 ### Backlog
  <details>
  <summary>In a run</summary>
   
 - [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru) 
-- [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808)  
+- [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808) 
+- [Demi-chan wa Kataritai](https://myanimelist.net/anime/33988/Demi-chan_wa_Kataritai)       
+- [Houseki no Kuni](https://myanimelist.net/anime/35557/Houseki_no_Kuni)  
+- [Ingress the Animation](https://myanimelist.net/anime/37438/Ingress_the_Animation)      
 - [Mob Psycho 100](https://myanimelist.net/anime/32182/Mob_Psycho_100) 
 - [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou) 
 - [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)
@@ -120,6 +117,8 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA teamspeak. The 
 - [Tokyo Ghoul](https://myanimelist.net/anime/22319/Tokyo_Ghoul)  
 - [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog) 
 - [Urusei Yatsura](https://myanimelist.net/anime/1293/Urusei_Yatsura) 
+- [Watashi ni Tenshi ga Maiorita!](https://myanimelist.net/anime/37993/Watashi_ni_Tenshi_ga_Maiorita) 
+- [Yakitate!! Japan](https://myanimelist.net/anime/28/Yakitate_Japan)   
 - []() 
 
 </details>
