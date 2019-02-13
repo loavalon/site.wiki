@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
+- 13 Feb 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 5, [Monster Musume no Iru Nichijou](https://myanimelist.net/anime/30307/Monster_Musume_no_Iru_Nichijou), 
 - 06 Feb 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 4, [Houseki no Kuni](https://myanimelist.net/anime/35557/Houseki_no_Kuni), [Demi-chan wa Kataritai](https://myanimelist.net/anime/33988/Demi-chan_wa_Kataritai)     
 - 30 Jan 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 3, [Tate no Yuusha no Nariagari](https://myanimelist.net/anime/35790/Tate_no_Yuusha_no_Nariagari), [Boku no Kanojo ga Majimesugiru Sho-bitch na Ken](https://myanimelist.net/anime/35712/Boku_no_Kanojo_ga_Majimesugiru_Sho-bitch_na_Ken)  
 - 23 Jan 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 2, [3D Kanojo: Real Girl](https://myanimelist.net/anime/36793/3D_Kanojo__Real_Girl), [Captain Tsubasa](https://myanimelist.net/anime/2116/Captain_Tsubasa)  
@@ -100,6 +101,8 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Weekly Suggestions      
 
+- [Gunnm](https://myanimelist.net/anime/1016/Gunnm) 
+- [Konjiki no Gash Bell!!](https://www.strawpoll.me/17425226) 
 - [Gotoubun no Hanayome](https://myanimelist.net/anime/38101/Gotoubun_no_Hanayome) 
 - [Bakuman](https://myanimelist.net/anime/7674/Bakuman) 
 
@@ -187,7 +190,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Popularity
 
-[Latest poll result]https://www.strawpoll.me/17380617/r).
+[Latest poll result](https://www.strawpoll.me/17425226/r).
 
 ### Frequently used sites
 
