@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
-- 20 Feb 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 6,
+- 20 Feb 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 6, [Konjiki no Gash Bell!!](https://myanimelist.net/anime/250/Konjiki_no_Gash_Bell), [Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei The Animation](https://myanimelist.net/anime/16592/Danganronpa__Kibou_no_Gakuen_to_Zetsubou_no_Koukousei_The_Animation)
 - 13 Feb 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 5, [Monster Musume no Iru Nichijou](https://myanimelist.net/anime/30307/Monster_Musume_no_Iru_Nichijou), [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808) 
 - 06 Feb 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 4, [Houseki no Kuni](https://myanimelist.net/anime/35557/Houseki_no_Kuni), [Demi-chan wa Kataritai](https://myanimelist.net/anime/33988/Demi-chan_wa_Kataritai)     
 - 30 Jan 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 3, [Tate no Yuusha no Nariagari](https://myanimelist.net/anime/35790/Tate_no_Yuusha_no_Nariagari), [Boku no Kanojo ga Majimesugiru Sho-bitch na Ken](https://myanimelist.net/anime/35712/Boku_no_Kanojo_ga_Majimesugiru_Sho-bitch_na_Ken)  
@@ -102,8 +102,9 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Weekly Suggestions      
 
+- [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis)  
+- [Dragon Ball](https://myanimelist.net/anime/223/Dragon_Ball?q=drag)  
 - [Gunnm](https://myanimelist.net/anime/1016/Gunnm) 
-- [Konjiki no Gash Bell!!](https://myanimelist.net/anime/250/Konjiki_no_Gash_Bell) 
 - [Bakuman](https://myanimelist.net/anime/7674/Bakuman) 
 
 ### Backlog
