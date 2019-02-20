@@ -21,6 +21,10 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 - 16 Jan 2019: [Domestic na Kanojo](https://myanimelist.net/anime/37982/Domestic_na_Kanojo), [Aldnoah.Zero](https://myanimelist.net/anime/22729/AldnoahZero), [Seto no Hanayome](https://myanimelist.net/anime/2104/Seto_no_Hanayome) 
 - 09 Jan 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 1, [Selector Infected WIXOSS](https://myanimelist.net/anime/22273/Selector_Infected_WIXOSS), [Sin: Nanatsu no Taizai](https://myanimelist.net/anime/33834/Sin__Nanatsu_no_Taizai)
 - 02 Jan 2019: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 11 and 12, [Animegataris](https://myanimelist.net/anime/35427/Animegataris)  
+
+ <details>  
+<summary><b>2018</b></summary>
+
 - 19 Dec 2018: [Shingeki no Kyojin: Lost Girls](https://myanimelist.net/anime/36106/Shingeki_no_Kyojin__Lost_Girls?q=attac), [Tensei shitara Slime Datta Ken](https://myanimelist.net/anime/37430/Tensei_shitara_Slime_Datta_Ken), [Tenshi no 3P!](https://myanimelist.net/anime/34177/Tenshi_no_3P)
 - 12 Dec 2018: [Goblin Slayer](https://myanimelist.net/anime/37349/Goblin_Slayer) episode 9 and 10
 - 05 Dec 2018: [Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai](https://myanimelist.net/anime/37450/Seishun_Buta_Yarou_wa_Bunny_Girl_Senpai_no_Yume_wo_Minai)  episode 7 and 8, [Saint Seiya](https://myanimelist.net/anime/1254/Saint_Seiya) 
@@ -73,6 +77,8 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 - 17 Jan 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 13 and 14, [Made in Abyss](https://myanimelist.net/anime/34599/Made_in_Abyss)
 - 10 Jan 2018: [Re:Zero](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu) episode 11 and 12, [Ga-Rei: Zero](https://myanimelist.net/anime/4725/Ga-Rei__Zero)
 - 03 Jan 2018: [Fairy Tail](https://myanimelist.net/anime/6702/Fairy_Tail), [D.Gray-man](https://myanimelist.net/anime/1482/DGray-man)
+</details>
+<br>
 
  <details>  
 <summary><b>2017</b></summary>
