@@ -79,7 +79,6 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 - 03 Jan 2018: [Fairy Tail](https://myanimelist.net/anime/6702/Fairy_Tail), [D.Gray-man](https://myanimelist.net/anime/1482/DGray-man)
 </details>
 <br>
-
  <details>  
 <summary><b>2017</b></summary>
 
