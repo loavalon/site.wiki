@@ -103,7 +103,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 ### Weekly Suggestions      
 
 - [Gunnm](https://myanimelist.net/anime/1016/Gunnm) 
-- [Konjiki no Gash Bell!!](https://www.strawpoll.me/17425226) 
+- [Konjiki no Gash Bell!!](https://myanimelist.net/anime/250/Konjiki_no_Gash_Bell) 
 - [Bakuman](https://myanimelist.net/anime/7674/Bakuman) 
 
 ### Backlog
