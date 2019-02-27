@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
+- 27 Feb 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 7, [Mob Psycho 100](https://myanimelist.net/anime/32182/Mob_Psycho_100), [Bakuman](https://myanimelist.net/anime/7674/Bakuman)   
 - 20 Feb 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 6, [Konjiki no Gash Bell!!](https://myanimelist.net/anime/250/Konjiki_no_Gash_Bell), [Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei The Animation](https://myanimelist.net/anime/16592/Danganronpa__Kibou_no_Gakuen_to_Zetsubou_no_Koukousei_The_Animation)
 - 13 Feb 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 5, [Monster Musume no Iru Nichijou](https://myanimelist.net/anime/30307/Monster_Musume_no_Iru_Nichijou), [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808) 
 - 06 Feb 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 4, [Houseki no Kuni](https://myanimelist.net/anime/35557/Houseki_no_Kuni), [Demi-chan wa Kataritai](https://myanimelist.net/anime/33988/Demi-chan_wa_Kataritai)     
@@ -107,6 +108,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Weekly Suggestions      
 
+- [Doukyonin wa Hiza, Tokidoki, Atama no Ue.](https://myanimelist.net/anime/38145/Doukyonin_wa_Hiza_Tokidoki_Atama_no_Ue)
 - [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis)  
 - [Dragon Ball](https://myanimelist.net/anime/223/Dragon_Ball?q=drag)   
 
@@ -114,12 +116,10 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
  <details>
  <summary>In a run</summary>
   
-- [Bakuman](https://myanimelist.net/anime/7674/Bakuman) 
 - [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru)   
 - [Ingress the Animation](https://myanimelist.net/anime/37438/Ingress_the_Animation) 
 - [Gunnm](https://myanimelist.net/anime/1016/Gunnm)
-- [Gotoubun no Hanayome](https://myanimelist.net/anime/38101/Gotoubun_no_Hanayome)      
-- [Mob Psycho 100](https://myanimelist.net/anime/32182/Mob_Psycho_100) 
+- [Gotoubun no Hanayome](https://myanimelist.net/anime/38101/Gotoubun_no_Hanayome)       
 - [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou) 
 - [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)
 - [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star)  
@@ -196,7 +196,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Popularity
 
-[Latest poll result](https://www.strawpoll.me/17470023/r).
+[Latest poll result](https://www.strawpoll.me/17515320/r).
 
 ### Frequently used sites
 
