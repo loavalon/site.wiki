@@ -108,16 +108,16 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 ### Weekly Suggestions      
 
 - [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis)  
-- [Dragon Ball](https://myanimelist.net/anime/223/Dragon_Ball?q=drag)  
-- [Gunnm](https://myanimelist.net/anime/1016/Gunnm) 
-- [Bakuman](https://myanimelist.net/anime/7674/Bakuman) 
+- [Dragon Ball](https://myanimelist.net/anime/223/Dragon_Ball?q=drag)   
 
 ### Backlog
  <details>
  <summary>In a run</summary>
   
+- [Bakuman](https://myanimelist.net/anime/7674/Bakuman) 
 - [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru)   
 - [Ingress the Animation](https://myanimelist.net/anime/37438/Ingress_the_Animation) 
+- [Gunnm](https://myanimelist.net/anime/1016/Gunnm)
 - [Gotoubun no Hanayome](https://myanimelist.net/anime/38101/Gotoubun_no_Hanayome)      
 - [Mob Psycho 100](https://myanimelist.net/anime/32182/Mob_Psycho_100) 
 - [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou) 
