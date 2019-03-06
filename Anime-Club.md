@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
+- 06 Mar 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 8, [Tokyo Ghoul](https://myanimelist.net/anime/22319/Tokyo_Ghoul), [Dragon Ball](https://myanimelist.net/anime/223/Dragon_Ball?q=drag)   
 - 27 Feb 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 7, [Mob Psycho 100](https://myanimelist.net/anime/32182/Mob_Psycho_100), [Bakuman](https://myanimelist.net/anime/7674/Bakuman)   
 - 20 Feb 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 6, [Konjiki no Gash Bell!!](https://myanimelist.net/anime/250/Konjiki_no_Gash_Bell), [Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei The Animation](https://myanimelist.net/anime/16592/Danganronpa__Kibou_no_Gakuen_to_Zetsubou_no_Koukousei_The_Animation)
 - 13 Feb 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 5, [Monster Musume no Iru Nichijou](https://myanimelist.net/anime/30307/Monster_Musume_no_Iru_Nichijou), [Cyber City Oedo 808](https://myanimelist.net/anime/1352/Cyber_City_Oedo_808) 
@@ -108,9 +109,9 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Weekly Suggestions      
 
+- [Saiki Kusuo no Ψ-nan](https://myanimelist.net/anime/33255/Saiki_Kusuo_no_%CE%A8-nan)
 - [Doukyonin wa Hiza, Tokidoki, Atama no Ue.](https://myanimelist.net/anime/38145/Doukyonin_wa_Hiza_Tokidoki_Atama_no_Ue)
 - [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis)  
-- [Dragon Ball](https://myanimelist.net/anime/223/Dragon_Ball?q=drag)   
 
 ### Backlog
  <details>
@@ -125,7 +126,6 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 - [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star)  
 - [Tanoshii Muumin Ikka](https://myanimelist.net/anime/2150/Tanoshii_Muumin_Ikka) 
 - [Simoun](https://myanimelist.net/anime/879/Simoun)    
-- [Tokyo Ghoul](https://myanimelist.net/anime/22319/Tokyo_Ghoul)  
 - [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog) 
 - [Urusei Yatsura](https://myanimelist.net/anime/1293/Urusei_Yatsura) 
 - [Watashi ni Tenshi ga Maiorita!](https://myanimelist.net/anime/37993/Watashi_ni_Tenshi_ga_Maiorita) 
@@ -196,7 +196,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Popularity
 
-[Latest poll result](https://www.strawpoll.me/17515320/r).
+[Latest poll result](https://www.strawpoll.me/17559543/r).
 
 ### Frequently used sites
 
