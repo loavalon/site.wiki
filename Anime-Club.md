@@ -140,8 +140,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
  <summary>Dropped</summary>
 
 - [Akira](https://myanimelist.net/anime/47/Akira) 
-- [Amaama to Inazuma](https://myanimelist.net/anime/32828/Amaama_to_Inazuma)  
-- [Dragon Ball](https://myanimelist.net/anime/223/Dragon_Ball)   
+- [Amaama to Inazuma](https://myanimelist.net/anime/32828/Amaama_to_Inazuma)    
 - [Guilty Crown](https://myanimelist.net/anime/10793/Guilty_Crown)   
 - [Hokuto no Ken](https://myanimelist.net/anime/967/Hokuto_no_Ken) 
 - [InuYasha](https://myanimelist.net/anime/249/InuYasha)
