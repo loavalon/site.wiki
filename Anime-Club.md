@@ -112,23 +112,23 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 - [Nurarihyon no Mago](https://myanimelist.net/anime/7592/Nurarihyon_no_Mago) 
 - [Ikkitousen](https://myanimelist.net/anime/257/Ikkitousen)  
-- [Saiki Kusuo no Ψ-nan](https://myanimelist.net/anime/33255/Saiki_Kusuo_no_%CE%A8-nan)
-- [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis)  
+- [Saiki Kusuo no Ψ-nan](https://myanimelist.net/anime/33255/Saiki_Kusuo_no_%CE%A8-nan) 
 
 ### Backlog
  <details>
  <summary>In a run</summary>
   
 - [Doukyonin wa Hiza, Tokidoki, Atama no Ue.](https://myanimelist.net/anime/38145/Doukyonin_wa_Hiza_Tokidoki_Atama_no_Ue)
-- [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru)   
-- [Ingress the Animation](https://myanimelist.net/anime/37438/Ingress_the_Animation) 
 - [Gunnm](https://myanimelist.net/anime/1016/Gunnm)
-- [Gotoubun no Hanayome](https://myanimelist.net/anime/38101/Gotoubun_no_Hanayome)       
+- [Gotoubun no Hanayome](https://myanimelist.net/anime/38101/Gotoubun_no_Hanayome) 
+- [Ingress the Animation](https://myanimelist.net/anime/37438/Ingress_the_Animation) 
+- [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru)   
+- [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis)       
 - [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou) 
 - [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)
-- [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star)  
+- [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star) 
+- [Simoun](https://myanimelist.net/anime/879/Simoun)     
 - [Tanoshii Muumin Ikka](https://myanimelist.net/anime/2150/Tanoshii_Muumin_Ikka) 
-- [Simoun](https://myanimelist.net/anime/879/Simoun)    
 - [Urusei Yatsura](https://myanimelist.net/anime/1293/Urusei_Yatsura) 
 - [Watashi ni Tenshi ga Maiorita!](https://myanimelist.net/anime/37993/Watashi_ni_Tenshi_ga_Maiorita) 
 - [Yakitate!! Japan](https://myanimelist.net/anime/28/Yakitate_Japan)   
