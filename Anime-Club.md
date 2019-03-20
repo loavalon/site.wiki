@@ -198,7 +198,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Popularity
 
-[Latest poll result](https://www.strawpoll.me/17603675/r).
+[Latest poll result](https://www.strawpoll.me/17647481/r).
 
 ### Frequently used sites
 
