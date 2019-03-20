@@ -110,6 +110,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Weekly Suggestions      
 
+- [Ansatsu Kyoushitsu](https://myanimelist.net/anime/24833/Ansatsu_Kyoushitsu?q=ass)
 - [Nurarihyon no Mago](https://myanimelist.net/anime/7592/Nurarihyon_no_Mago) 
 - [Ikkitousen](https://myanimelist.net/anime/257/Ikkitousen)  
 - [Saiki Kusuo no Ψ-nan](https://myanimelist.net/anime/33255/Saiki_Kusuo_no_%CE%A8-nan) 
