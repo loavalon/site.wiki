@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
+- 27 Mar 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 11, [Seirei no Moribito](https://myanimelist.net/anime/1827/Seirei_no_Moribito), [Great Teacher Onizuka](https://myanimelist.net/anime/245/Great_Teacher_Onizuka)  
 - 20 Mar 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 10, [Air Gear](https://myanimelist.net/anime/857/Air_Gear), [Ingress the Animation](https://myanimelist.net/anime/37438/Ingress_the_Animation)  
 - 13 Mar 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 9, [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog), [Tenjou Tenge](https://myanimelist.net/anime/174/Tenjou_Tenge)
 - 06 Mar 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 8, [Tokyo Ghoul](https://myanimelist.net/anime/22319/Tokyo_Ghoul), [Dragon Ball](https://myanimelist.net/anime/223/Dragon_Ball?q=drag)   
@@ -111,9 +112,11 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Weekly Suggestions      
 
+- [Tasogare Otome x Amnesia](https://myanimelist.net/anime/12445/Tasogare_Otome_x_Amnesia) 
 - [Ansatsu Kyoushitsu](https://myanimelist.net/anime/24833/Ansatsu_Kyoushitsu?q=ass)
 - [Nurarihyon no Mago](https://myanimelist.net/anime/7592/Nurarihyon_no_Mago) 
 - [Ikkitousen](https://myanimelist.net/anime/257/Ikkitousen)  
+- []() 
 
 ### Backlog
  <details>
@@ -198,7 +201,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Popularity
 
-[Latest poll result](https://www.strawpoll.me/17647481/r).
+[Latest poll result](https://www.strawpoll.me/17691063/r).
 
 ### Frequently used sites
 
