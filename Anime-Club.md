@@ -113,9 +113,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 ### Weekly Suggestions      
 
 - [Tasogare Otome x Amnesia](https://myanimelist.net/anime/12445/Tasogare_Otome_x_Amnesia) 
-- [Ansatsu Kyoushitsu](https://myanimelist.net/anime/24833/Ansatsu_Kyoushitsu?q=ass)
-- [Nurarihyon no Mago](https://myanimelist.net/anime/7592/Nurarihyon_no_Mago) 
-- [Ikkitousen](https://myanimelist.net/anime/257/Ikkitousen)  
+- [Ansatsu Kyoushitsu](https://myanimelist.net/anime/24833/Ansatsu_Kyoushitsu?q=ass) 
 - []() 
 
 ### Backlog
@@ -125,9 +123,11 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 - [Doukyonin wa Hiza, Tokidoki, Atama no Ue.](https://myanimelist.net/anime/38145/Doukyonin_wa_Hiza_Tokidoki_Atama_no_Ue)
 - [Gunnm](https://myanimelist.net/anime/1016/Gunnm)
 - [Gotoubun no Hanayome](https://myanimelist.net/anime/38101/Gotoubun_no_Hanayome) 
-- [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru)   
+- [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru)
+- [Ikkitousen](https://myanimelist.net/anime/257/Ikkitousen)    
 - [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis)       
-- [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou) 
+- [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou)
+- [Nurarihyon no Mago](https://myanimelist.net/anime/7592/Nurarihyon_no_Mago)  
 - [Saiki Kusuo no Ψ-nan](https://myanimelist.net/anime/33255/Saiki_Kusuo_no_%CE%A8-nan)
 - [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)
 - [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star) 
