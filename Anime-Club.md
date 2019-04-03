@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
-- 03 Apr 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 12, 
+- 03 Apr 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 12, [Shaman King](https://myanimelist.net/anime/154/Shaman_King), [FLCL](https://myanimelist.net/anime/227/FLCL)  
 - 27 Mar 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 11, [Seirei no Moribito](https://myanimelist.net/anime/1827/Seirei_no_Moribito), [Great Teacher Onizuka](https://myanimelist.net/anime/245/Great_Teacher_Onizuka)  
 - 20 Mar 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 10, [Air Gear](https://myanimelist.net/anime/857/Air_Gear), [Ingress the Animation](https://myanimelist.net/anime/37438/Ingress_the_Animation)  
 - 13 Mar 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 9, [Under the Dog](https://myanimelist.net/anime/27387/Under_the_Dog), [Tenjou Tenge](https://myanimelist.net/anime/174/Tenjou_Tenge)
