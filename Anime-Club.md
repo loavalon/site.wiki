@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
-- 10 Apr 2019: [Saiki Kusuo no Ψ-nan](https://myanimelist.net/anime/33255/Saiki_Kusuo_no_%CE%A8-nan), [Nichijou](https://myanimelist.net/anime/10165/Nichijou), [Neon Genesis Evangelion](https://myanimelist.net/anime/30/Neon_Genesis_Evangelion)  
+- 10 Apr 2019: [Saiki Kusuo no Ψ-nan](https://myanimelist.net/anime/33255/Saiki_Kusuo_no_%CE%A8-nan), [Nichijou](https://myanimelist.net/anime/10165/Nichijou), [Neon Genesis Evangelion](https://myanimelist.net/anime/30/Neon_Genesis_Evangelion), [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star)  
 - 03 Apr 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 12, [Shaman King](https://myanimelist.net/anime/154/Shaman_King), [FLCL](https://myanimelist.net/anime/227/FLCL)  
 - 27 Mar 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 11, [Seirei no Moribito](https://myanimelist.net/anime/1827/Seirei_no_Moribito), [Great Teacher Onizuka](https://myanimelist.net/anime/245/Great_Teacher_Onizuka)  
 - 20 Mar 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 10, [Air Gear](https://myanimelist.net/anime/857/Air_Gear), [Ingress the Animation](https://myanimelist.net/anime/37438/Ingress_the_Animation)  
@@ -132,7 +132,6 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 - [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou)
 - [Nurarihyon no Mago](https://myanimelist.net/anime/7592/Nurarihyon_no_Mago)  
 - [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)
-- [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star) 
 - [Simoun](https://myanimelist.net/anime/879/Simoun)     
 - [Tanoshii Muumin Ikka](https://myanimelist.net/anime/2150/Tanoshii_Muumin_Ikka) 
 - [Urusei Yatsura](https://myanimelist.net/anime/1293/Urusei_Yatsura) 
