@@ -217,6 +217,4 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 - [animefreak.tv](http://www.animefreak.tv/)
 - [animejolt.me](http://animejolt.me/)
 - [animeshow.tv](http://animeshow.tv/)
-- [gogoanime.io](https://ww3.gogoanime.io/)
 - [kissanime.ru](http://kissanime.ru/); [Essentials for KissAnime](https://chrome.google.com/webstore/detail/essentials-for-kissanime/jaicfjhjlblbkhejmkfimkafjchdnafm)
-- [masterani.me](https://www.masterani.me/)
