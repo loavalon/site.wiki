@@ -114,15 +114,16 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Weekly Suggestions      
 
-- [Tasogare Otome x Amnesia](https://myanimelist.net/anime/12445/Tasogare_Otome_x_Amnesia) 
-- [Ansatsu Kyoushitsu](https://myanimelist.net/anime/24833/Ansatsu_Kyoushitsu?q=ass) 
+- [Tasogare Otome x Amnesia](https://myanimelist.net/anime/12445/Tasogare_Otome_x_Amnesia)  
 - [Yu☆Gi☆Oh!](https://myanimelist.net/anime/550/Yu%E2%98%86Gi%E2%98%86Oh) 
 - [Yokohama Kaidashi Kikou](https://myanimelist.net/manga/4/Yokohama_Kaidashi_Kikou) 
+- [Allison to Lillia](https://myanimelist.net/anime/3549/Allison_to_Lillia)  
 
 ### Backlog
  <details>
  <summary>In a run</summary>
   
+- [Ansatsu Kyoushitsu](https://myanimelist.net/anime/24833/Ansatsu_Kyoushitsu?q=ass)
 - [Doukyonin wa Hiza, Tokidoki, Atama no Ue.](https://myanimelist.net/anime/38145/Doukyonin_wa_Hiza_Tokidoki_Atama_no_Ue)
 - [Gunnm](https://myanimelist.net/anime/1016/Gunnm)
 - [Gotoubun no Hanayome](https://myanimelist.net/anime/38101/Gotoubun_no_Hanayome) 
