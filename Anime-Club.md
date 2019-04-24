@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
-- 24 Apr 2019: [Castlevania ](https://www.imdb.com/title/tt6517102/), [Watashi ni Tenshi ga Maiorita!](https://myanimelist.net/anime/37993/Watashi_ni_Tenshi_ga_Maiorita), [Kakegurui](https://myanimelist.net/anime/34933/Kakegurui), 
+- 24 Apr 2019: [Castlevania ](https://www.imdb.com/title/tt6517102/), [Watashi ni Tenshi ga Maiorita!](https://myanimelist.net/anime/37993/Watashi_ni_Tenshi_ga_Maiorita), [Kakegurui](https://myanimelist.net/anime/34933/Kakegurui), [Urusei Yatsura](https://myanimelist.net/anime/1293/Urusei_Yatsura) 
 - 17 Apr 2019: [One Punch Man](https://myanimelist.net/anime/30276/One_Punch_Man), [Toaru Hikuushi e no Koiuta](https://myanimelist.net/anime/19117/Toaru_Hikuushi_e_no_Koiuta), [Battle B-Daman](https://en.wikipedia.org/wiki/Battle_B-Daman), [Freezing](https://myanimelist.net/anime/9367/Freezing)  
 - 10 Apr 2019: [Saiki Kusuo no Ψ-nan](https://myanimelist.net/anime/33255/Saiki_Kusuo_no_%CE%A8-nan), [Nichijou](https://myanimelist.net/anime/10165/Nichijou), [Neon Genesis Evangelion](https://myanimelist.net/anime/30/Neon_Genesis_Evangelion), [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star)  
 - 03 Apr 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 12, [Shaman King](https://myanimelist.net/anime/154/Shaman_King), [FLCL](https://myanimelist.net/anime/227/FLCL)  
@@ -139,7 +139,6 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 - [Simoun](https://myanimelist.net/anime/879/Simoun)     
 - [Tanoshii Muumin Ikka](https://myanimelist.net/anime/2150/Tanoshii_Muumin_Ikka) 
 - [Tasogare Otome x Amnesia](https://myanimelist.net/anime/12445/Tasogare_Otome_x_Amnesia)  
-- [Urusei Yatsura](https://myanimelist.net/anime/1293/Urusei_Yatsura) 
 - [Yakitate!! Japan](https://myanimelist.net/anime/28/Yakitate_Japan)   
 - []() 
 
