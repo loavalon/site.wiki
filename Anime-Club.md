@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
-- 24 Apr 2019: [Castlevania ](https://www.imdb.com/title/tt6517102/), [Watashi ni Tenshi ga Maiorita!](https://myanimelist.net/anime/37993/Watashi_ni_Tenshi_ga_Maiorita), 
+- 24 Apr 2019: [Castlevania ](https://www.imdb.com/title/tt6517102/), [Watashi ni Tenshi ga Maiorita!](https://myanimelist.net/anime/37993/Watashi_ni_Tenshi_ga_Maiorita), [Kakegurui](https://myanimelist.net/anime/34933/Kakegurui), 
 - 17 Apr 2019: [One Punch Man](https://myanimelist.net/anime/30276/One_Punch_Man), [Toaru Hikuushi e no Koiuta](https://myanimelist.net/anime/19117/Toaru_Hikuushi_e_no_Koiuta), [Battle B-Daman](https://en.wikipedia.org/wiki/Battle_B-Daman), [Freezing](https://myanimelist.net/anime/9367/Freezing)  
 - 10 Apr 2019: [Saiki Kusuo no Ψ-nan](https://myanimelist.net/anime/33255/Saiki_Kusuo_no_%CE%A8-nan), [Nichijou](https://myanimelist.net/anime/10165/Nichijou), [Neon Genesis Evangelion](https://myanimelist.net/anime/30/Neon_Genesis_Evangelion), [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star)  
 - 03 Apr 2019: [Yakusoku no Neverland](https://myanimelist.net/anime/37779/Yakusoku_no_Neverland) episode 12, [Shaman King](https://myanimelist.net/anime/154/Shaman_King), [FLCL](https://myanimelist.net/anime/227/FLCL)  
@@ -151,8 +151,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 - [Amaama to Inazuma](https://myanimelist.net/anime/32828/Amaama_to_Inazuma)    
 - [Guilty Crown](https://myanimelist.net/anime/10793/Guilty_Crown)   
 - [Hokuto no Ken](https://myanimelist.net/anime/967/Hokuto_no_Ken) 
-- [InuYasha](https://myanimelist.net/anime/249/InuYasha)
-- [Kakegurui](https://myanimelist.net/anime/34933/Kakegurui) 
+- [InuYasha](https://myanimelist.net/anime/249/InuYasha) 
 - [Kemonozume](https://myanimelist.net/anime/1454/Kemonozume) 
 - [Kujira no Kora wa Sajou ni Utau](https://myanimelist.net/anime/34712/Kujira_no_Kora_wa_Sajou_ni_Utau) 
 - [Nurarihyon no Mago](https://myanimelist.net/anime/7592/Nurarihyon_no_Mago)  
