@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
+- 01 May 2019: [
 - 24 Apr 2019: [Castlevania ](https://www.imdb.com/title/tt6517102/), [Watashi ni Tenshi ga Maiorita!](https://myanimelist.net/anime/37993/Watashi_ni_Tenshi_ga_Maiorita), [Kakegurui](https://myanimelist.net/anime/34933/Kakegurui), [Urusei Yatsura](https://myanimelist.net/anime/1293/Urusei_Yatsura) 
 - 17 Apr 2019: [One Punch Man](https://myanimelist.net/anime/30276/One_Punch_Man), [Toaru Hikuushi e no Koiuta](https://myanimelist.net/anime/19117/Toaru_Hikuushi_e_no_Koiuta), [Battle B-Daman](https://en.wikipedia.org/wiki/Battle_B-Daman), [Freezing](https://myanimelist.net/anime/9367/Freezing)  
 - 10 Apr 2019: [Saiki Kusuo no Ψ-nan](https://myanimelist.net/anime/33255/Saiki_Kusuo_no_%CE%A8-nan), [Nichijou](https://myanimelist.net/anime/10165/Nichijou), [Neon Genesis Evangelion](https://myanimelist.net/anime/30/Neon_Genesis_Evangelion), [Seihou Bukyou Outlaw Star-Outlaw Star](https://myanimelist.net/anime/400/Seihou_Bukyou_Outlaw_Star)  
