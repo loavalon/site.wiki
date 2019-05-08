@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
-- 08 May 2019: [Hellsing](https://myanimelist.net/anime/270/Hellsing), 
+- 08 May 2019: [Hellsing](https://myanimelist.net/anime/270/Hellsing), - [Gotoubun no Hanayome](https://myanimelist.net/anime/38101/Gotoubun_no_Hanayome) 
 - 01 May 2019: [Flying Witch](https://myanimelist.net/anime/31376/Flying_Witch), [Mobile Suit Gundam Wing](https://myanimelist.net/anime/90/Mobile_Suit_Gundam_Wing)  
 - 24 Apr 2019: [Castlevania ](https://www.imdb.com/title/tt6517102/), [Watashi ni Tenshi ga Maiorita!](https://myanimelist.net/anime/37993/Watashi_ni_Tenshi_ga_Maiorita), [Kakegurui](https://myanimelist.net/anime/34933/Kakegurui), [Urusei Yatsura](https://myanimelist.net/anime/1293/Urusei_Yatsura) 
 - 17 Apr 2019: [One Punch Man](https://myanimelist.net/anime/30276/One_Punch_Man), [Toaru Hikuushi e no Koiuta](https://myanimelist.net/anime/19117/Toaru_Hikuushi_e_no_Koiuta), [Battle B-Daman](https://en.wikipedia.org/wiki/Battle_B-Daman), [Freezing](https://myanimelist.net/anime/9367/Freezing)  
@@ -131,7 +131,6 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 - [Ansatsu Kyoushitsu](https://myanimelist.net/anime/24833/Ansatsu_Kyoushitsu?q=ass)
 - [Doukyonin wa Hiza, Tokidoki, Atama no Ue.](https://myanimelist.net/anime/38145/Doukyonin_wa_Hiza_Tokidoki_Atama_no_Ue)
 - [Gunnm](https://myanimelist.net/anime/1016/Gunnm)
-- [Gotoubun no Hanayome](https://myanimelist.net/anime/38101/Gotoubun_no_Hanayome) 
 - [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru)
 - [Ikkitousen](https://myanimelist.net/anime/257/Ikkitousen)    
 - [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis)       
