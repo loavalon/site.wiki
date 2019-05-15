@@ -119,8 +119,6 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Weekly Suggestions      
 
-- [Yu☆Gi☆Oh!](https://myanimelist.net/anime/550/Yu%E2%98%86Gi%E2%98%86Oh) 
-- [Yokohama Kaidashi Kikou](https://myanimelist.net/manga/4/Yokohama_Kaidashi_Kikou) 
 - [Allison to Lillia](https://myanimelist.net/anime/3549/Allison_to_Lillia)  
 - [Sewayaki Kitsune no Senko-san](https://myanimelist.net/anime/38759/Sewayaki_Kitsune_no_Senko-san) 
 
@@ -141,7 +139,9 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 - [Simoun](https://myanimelist.net/anime/879/Simoun)     
 - [Tanoshii Muumin Ikka](https://myanimelist.net/anime/2150/Tanoshii_Muumin_Ikka) 
 - [Tasogare Otome x Amnesia](https://myanimelist.net/anime/12445/Tasogare_Otome_x_Amnesia)  
-- [Yakitate!! Japan](https://myanimelist.net/anime/28/Yakitate_Japan)   
+- [Yakitate!! Japan](https://myanimelist.net/anime/28/Yakitate_Japan)  
+- [Yokohama Kaidashi Kikou](https://myanimelist.net/manga/4/Yokohama_Kaidashi_Kikou) 
+- [Yu☆Gi☆Oh!](https://myanimelist.net/anime/550/Yu%E2%98%86Gi%E2%98%86Oh)  
 - []() 
 
 </details>
