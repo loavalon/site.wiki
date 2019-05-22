@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
-- 16 May 2019: [Yu☆Gi☆Oh!](https://myanimelist.net/anime/550/Yu%E2%98%86Gi%E2%98%86Oh), [Bakuten Shoot Beyblade](https://myanimelist.net/anime/1668/Bakuten_Shoot_Beyblade_G_Revolution)
+- 16 May 2019: [Yu☆Gi☆Oh!](https://myanimelist.net/anime/550/Yu%E2%98%86Gi%E2%98%86Oh), [Bakuten Shoot Beyblade](https://myanimelist.net/anime/1668/Bakuten_Shoot_Beyblade_G_Revolution), [Kyattou Ninden Teyandee](https://myanimelist.net/anime/1261/Kyattou_Ninden_Teyandee), 
 - 15 May 2019: [Fairy Gone](https://myanimelist.net/anime/39063/Fairy_Gone) episode 2, [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 2, [Nejimaki Seirei Senki: Tenkyou no Alderamin](https://myanimelist.net/anime/31764/Nejimaki_Seirei_Senki__Tenkyou_no_Alderamin), [Yakitate!! Japan](https://myanimelist.net/anime/28/Yakitate_Japan)  
 - 08 May 2019: [Fairy Gone](https://myanimelist.net/anime/39063/Fairy_Gone) episode 1, [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 1,[Hellsing](https://myanimelist.net/anime/270/Hellsing), [Gotoubun no Hanayome](https://myanimelist.net/anime/38101/Gotoubun_no_Hanayome), [Shuumatsu Nani Shitemasu ka? Isogashii Desu ka? Sukutte Moratte Ii Desu ka?](https://myanimelist.net/anime/33502/Shuumatsu_Nani_Shitemasu_ka_Isogashii_Desu_ka_Sukutte_Moratte_Ii_Desu_ka)
 - 01 May 2019: [Flying Witch](https://myanimelist.net/anime/31376/Flying_Witch), [Mobile Suit Gundam Wing](https://myanimelist.net/anime/90/Mobile_Suit_Gundam_Wing)  
