@@ -121,12 +121,13 @@ Anime Night happens every Wednesday 20:30 GMT (21:30 CET) on LoA Discord. The ch
 
 ### Weekly Suggestions      
 
-- [Allison to Lillia](https://myanimelist.net/anime/3549/Allison_to_Lillia)  
+
 
 ### Backlog
  <details>
  <summary>In a run</summary>
   
+- [Allison to Lillia](https://myanimelist.net/anime/3549/Allison_to_Lillia)  
 - [Ansatsu Kyoushitsu](https://myanimelist.net/anime/24833/Ansatsu_Kyoushitsu?q=ass)
 - [Doukyonin wa Hiza, Tokidoki, Atama no Ue.](https://myanimelist.net/anime/38145/Doukyonin_wa_Hiza_Tokidoki_Atama_no_Ue)
 - [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru)
