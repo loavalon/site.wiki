@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
+- 12 Jun 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 6 and 7,
 - 05 Jun 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 3, 4 and 5, [Simoun](https://myanimelist.net/anime/879/Simoun)   
 - 29 May 2019: [Sewayaki Kitsune no Senko-san](https://myanimelist.net/anime/38759/Sewayaki_Kitsune_no_Senko-san), [Gunnm](https://myanimelist.net/anime/1016/Gunnm), [Mobile Suit Gundam 0080: War in the Pocket](https://myanimelist.net/anime/82/Mobile_Suit_Gundam_0080__War_in_the_Pocket)  
 - 22 May 2019: [Yu☆Gi☆Oh!](https://myanimelist.net/anime/550/Yu%E2%98%86Gi%E2%98%86Oh), [Bakuten Shoot Beyblade](https://myanimelist.net/anime/1668/Bakuten_Shoot_Beyblade_G_Revolution), [Kyattou Ninden Teyandee](https://myanimelist.net/anime/1261/Kyattou_Ninden_Teyandee), [Ping-Pong Club](https://en.wikipedia.org/wiki/Ping-Pong_Club)
