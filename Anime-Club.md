@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
+- 19 Jun 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 8, 9 and 10, [Ansatsu Kyoushitsu](https://myanimelist.net/anime/24833/Ansatsu_Kyoushitsu?q=ass)
 - 12 Jun 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 6 and 7, [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru)
 - 05 Jun 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 3, 4 and 5, [Simoun](https://myanimelist.net/anime/879/Simoun)   
 - 29 May 2019: [Sewayaki Kitsune no Senko-san](https://myanimelist.net/anime/38759/Sewayaki_Kitsune_no_Senko-san), [Gunnm](https://myanimelist.net/anime/1016/Gunnm), [Mobile Suit Gundam 0080: War in the Pocket](https://myanimelist.net/anime/82/Mobile_Suit_Gundam_0080__War_in_the_Pocket)  
@@ -130,7 +131,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA Discord. The ch
  <summary>In a run</summary>
   
 - [Allison to Lillia](https://myanimelist.net/anime/3549/Allison_to_Lillia)  
-- [Ansatsu Kyoushitsu](https://myanimelist.net/anime/24833/Ansatsu_Kyoushitsu?q=ass)
 - [Doukyonin wa Hiza, Tokidoki, Atama no Ue.](https://myanimelist.net/anime/38145/Doukyonin_wa_Hiza_Tokidoki_Atama_no_Ue)
 - [Ikkitousen](https://myanimelist.net/anime/257/Ikkitousen)    
 - [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis)       
@@ -203,7 +203,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA Discord. The ch
 
 ### Popularity
 
-[Latest poll result](https://www.strawpoll.me/18156306/r).
+[Latest poll result](https://www.strawpoll.me/18195291/r).
 
 ### Frequently used sites
 
