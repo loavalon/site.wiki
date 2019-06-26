@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
-- 26 Jun 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 11 and 12, 
+- 26 Jun 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 11 and 12, [3-gatsu no Lion](https://myanimelist.net/anime/31646/3-gatsu_no_Lion)
 - 19 Jun 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 8, 9 and 10, [Ansatsu Kyoushitsu](https://myanimelist.net/anime/24833/Ansatsu_Kyoushitsu?q=ass)
 - 12 Jun 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 6 and 7, [Kaze ga Tsuyoku Fuiteiru](https://myanimelist.net/anime/37965/Kaze_ga_Tsuyoku_Fuiteiru)
 - 05 Jun 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 3, 4 and 5, [Simoun](https://myanimelist.net/anime/879/Simoun)   
@@ -125,7 +125,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA Discord. The ch
 
 ### Weekly Suggestions      
 
-- [3-gatsu no Lion](https://myanimelist.net/anime/31646/3-gatsu_no_Lion)
 - [Mezzo DSA](https://myanimelist.net/anime/222/Mezzo_DSA)
 - [Hikaru no Go](https://myanimelist.net/anime/135/Hikaru_no_Go)
 
