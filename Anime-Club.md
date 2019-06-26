@@ -125,7 +125,9 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA Discord. The ch
 
 ### Weekly Suggestions      
 
-
+- [3-gatsu no Lion](https://myanimelist.net/anime/31646/3-gatsu_no_Lion)
+- [Mezzo DSA](https://myanimelist.net/anime/222/Mezzo_DSA)
+- [Hikaru no Go](https://myanimelist.net/anime/135/Hikaru_no_Go)
 
 ### Backlog
  <details>
