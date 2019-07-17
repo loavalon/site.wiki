@@ -13,7 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
-- 17 Jul 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 13, 14 and 15
+- 17 Jul 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 13, 14 and 15, [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)
 - 10 Jul 2019: [Vinland Saga](https://myanimelist.net/manga/642/Vinland_Saga), [Mezzo DSA](https://myanimelist.net/anime/222/Mezzo_DSA), [Enen no Shouboutai](https://myanimelist.net/anime/38671/Enen_no_Shouboutai)
 - 03 Jul 2019: [Kanata no Astra](https://myanimelist.net/anime/39198/Kanata_no_Astra), [Dumbbell Nan Kile Moteru?](https://myanimelist.net/anime/39026/Dumbbell_Nan_Kilo_Moteru)
 - 26 Jun 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 11 and 12, [3-gatsu no Lion](https://myanimelist.net/anime/31646/3-gatsu_no_Lion)
@@ -139,8 +139,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA Discord. The ch
 - [Ikkitousen](https://myanimelist.net/anime/257/Ikkitousen)    
 - [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis)       
 - [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou)
-- [Nurarihyon no Mago](https://myanimelist.net/anime/7592/Nurarihyon_no_Mago)  
-- [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)  
+- [Nurarihyon no Mago](https://myanimelist.net/anime/7592/Nurarihyon_no_Mago)    
 - [Tanoshii Muumin Ikka](https://myanimelist.net/anime/2150/Tanoshii_Muumin_Ikka) 
 - [Tasogare Otome x Amnesia](https://myanimelist.net/anime/12445/Tasogare_Otome_x_Amnesia)  
 - [Yokohama Kaidashi Kikou](https://myanimelist.net/manga/4/Yokohama_Kaidashi_Kikou) 
