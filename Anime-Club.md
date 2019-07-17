@@ -127,7 +127,6 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA Discord. The ch
 
 ### Weekly Suggestions      
 
-- [Mezzo DSA](https://myanimelist.net/anime/222/Mezzo_DSA)
 - [Hikaru no Go](https://myanimelist.net/anime/135/Hikaru_no_Go)
 
 ### Backlog
