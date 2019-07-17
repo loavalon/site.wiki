@@ -13,7 +13,8 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
-- 16 Jul 2019: [Vinland Saga](https://myanimelist.net/manga/642/Vinland_Saga), [Mezzo DSA](https://myanimelist.net/anime/222/Mezzo_DSA), [Enen no Shouboutai](https://myanimelist.net/anime/38671/Enen_no_Shouboutai)
+- 17 Jul 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 13, 14 and 15
+- 10 Jul 2019: [Vinland Saga](https://myanimelist.net/manga/642/Vinland_Saga), [Mezzo DSA](https://myanimelist.net/anime/222/Mezzo_DSA), [Enen no Shouboutai](https://myanimelist.net/anime/38671/Enen_no_Shouboutai)
 - 03 Jul 2019: [Kanata no Astra](https://myanimelist.net/anime/39198/Kanata_no_Astra), [Dumbbell Nan Kile Moteru?](https://myanimelist.net/anime/39026/Dumbbell_Nan_Kilo_Moteru)
 - 26 Jun 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 11 and 12, [3-gatsu no Lion](https://myanimelist.net/anime/31646/3-gatsu_no_Lion)
 - 19 Jun 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 8, 9 and 10, [Ansatsu Kyoushitsu](https://myanimelist.net/anime/24833/Ansatsu_Kyoushitsu?q=ass)
