@@ -13,6 +13,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA Discord. The ch
 
 ### Previous meetings
 
+- 31 Jul 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 17, [Ikkitousen](https://myanimelist.net/anime/257/Ikkitousen)    
 - 25 Jul 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 16, [Nurarihyon no Mago](https://myanimelist.net/anime/7592/Nurarihyon_no_Mago), [Diamond no Ace](https://myanimelist.net/anime/18689/Diamond_no_Ace?q=diamon)  
 - 17 Jul 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 13, 14 and 15, [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)
 - 10 Jul 2019: [Vinland Saga](https://myanimelist.net/manga/642/Vinland_Saga), [Mezzo DSA](https://myanimelist.net/anime/222/Mezzo_DSA), [Enen no Shouboutai](https://myanimelist.net/anime/38671/Enen_no_Shouboutai)
@@ -129,15 +130,16 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA Discord. The ch
 
 ### Weekly Suggestions      
 
-- [Hikaru no Go](https://myanimelist.net/anime/135/Hikaru_no_Go)
+- [R.O.D: Read or Die](https://myanimelist.net/anime/208/ROD__Read_or_Die) 
+- [Arifureta Shokugyou de Sekai Saikyou](https://myanimelist.net/anime/36882/Arifureta_Shokugyou_de_Sekai_Saikyou) 
 
 ### Backlog
  <details>
  <summary>In a run</summary>
   
 - [Allison to Lillia](https://myanimelist.net/anime/3549/Allison_to_Lillia)  
+- [Hikaru no Go](https://myanimelist.net/anime/135/Hikaru_no_Go)
 - [Doukyonin wa Hiza, Tokidoki, Atama no Ue.](https://myanimelist.net/anime/38145/Doukyonin_wa_Hiza_Tokidoki_Atama_no_Ue)
-- [Ikkitousen](https://myanimelist.net/anime/257/Ikkitousen)    
 - [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis)       
 - [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou)  
 - [Tanoshii Muumin Ikka](https://myanimelist.net/anime/2150/Tanoshii_Muumin_Ikka) 
@@ -206,7 +208,7 @@ Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA Discord. The ch
 
 ### Popularity
 
-[Latest poll result](https://www.strawpoll.me/18370808/r).
+[Latest poll result](https://www.strawpoll.me/18405691/r).
 
 ### Frequently used sites
 
