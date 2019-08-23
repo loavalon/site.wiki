@@ -10,7 +10,7 @@ Time:
 - All stats and sigils/runes however should be from meta builds
 - All Heart of Thorn Gliding masteries including Ley Line Gliding
 - Some Path of Fire masteries from mounts such as Raptor and Jackal
-- Team Speak 3
+- Discord
 - Willingness to learn
 
 #### I'm new to raiding now what?
