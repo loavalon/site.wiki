@@ -1,6 +1,5 @@
 ![Banner](https://media.discordapp.net/attachments/356453517021413377/376019726037680128/AnimeClub.jpg?width=963&height=542)
 
-[GW2Community Banner Page](https://gw2community.com/topic/9501-anime-club-every-wednesday/)
 
 Short link to this page: [goo.gl/M1Hppc](https://goo.gl/M1Hppc)
 
@@ -8,7 +7,7 @@ Short link to this page: [goo.gl/M1Hppc](https://goo.gl/M1Hppc)
 
 Anime Night is a weekly guild event where we talk about anime news, watch 2 or 3 episodes together one of which is set series, and do some light discussion.
 
-Anime Night happens every Wednesday 19:30 GMT (20:30 CET) on LoA Discord. The channel is "Merlin's Tavern" or "Mists of Avalon".
+Anime Night happens every Wednesday 20:30 GMT on LoA Discord. The channel is "Merlin's Tavern" or "Mists of Avalon".
 
 
 ### Previous meetings
