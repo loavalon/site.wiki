@@ -6,7 +6,7 @@ _For as much as many have taken in hand to set forth in order a declaration of t
 
 #### Raids
 
-- Time: Saturday 19:30-21:30 GMT (20:30-22:30 CEST)
+- Time: 
 
 More info: [goo.gl/mUBnKj](https://goo.gl/mUBnKj)
 
@@ -14,8 +14,7 @@ Sign up here! -> [goo.gl/L51jo9](https://goo.gl/L51jo9)
 
 #### Fractals
 
-- Time: Monday 21:00 GMT
-- TS: Merlin's Tavern
+- Time: Monday 19:00 GMT (summer time) or 20:00 GMT (winter time)
 
 An experienced officer guides you through the daily Fractals of the Mists. Reached 80 and yet to do any end-game content? This is the perfect place to start. Everything is explained, everyone is chill and focused. One learns way faster than in a pick-up group.
 
@@ -24,8 +23,7 @@ On occasions there are enough high-end players to form a second party and do tie
 
 #### Guild Missions
 
-- Time: Sunday 20:00 GMT, Tuesday 15:00 GMT
-- TS: Merlin's Tavern
+- Time: Sunday 19:00 GMT (summer time) or 20:00 GMT (winter time)
 
 We do silly stuff for guild commendations. Silly stuff being race, bounty, trek, challenge, puzzle.
 
@@ -42,8 +40,7 @@ We do silly stuff for guild commendations. Silly stuff being race, bounty, trek,
 
 #### Anime Club
 
-- Time: Wednesday 20:30 GMT
-- TS: Anime Club
+- Time: Wednesday 19:30 GMT (summer time) or 20:30 (winter time)
 
 The most unique aspect of the Legends of Avalon. Watch animes with guildies. Talk about animes as you won't be able to in real life.
 
