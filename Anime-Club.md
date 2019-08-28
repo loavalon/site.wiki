@@ -130,18 +130,19 @@ Anime Night happens every Wednesday 20:30 GMT on LoA Discord. The channel is "Me
 
 ### Weekly Suggestions      
 
-- [R.O.D: Read or Die](https://myanimelist.net/anime/208/ROD__Read_or_Die) 
-- [Arifureta Shokugyou de Sekai Saikyou](https://myanimelist.net/anime/36882/Arifureta_Shokugyou_de_Sekai_Saikyou) 
+
 
 ### Backlog
  <details>
  <summary>In a run</summary>
   
-- [Allison to Lillia](https://myanimelist.net/anime/3549/Allison_to_Lillia)  
+- [Allison to Lillia](https://myanimelist.net/anime/3549/Allison_to_Lillia) 
+- [Arifureta Shokugyou de Sekai Saikyou](https://myanimelist.net/anime/36882/Arifureta_Shokugyou_de_Sekai_Saikyou)  
 - [Hikaru no Go](https://myanimelist.net/anime/135/Hikaru_no_Go)
 - [Doukyonin wa Hiza, Tokidoki, Atama no Ue.](https://myanimelist.net/anime/38145/Doukyonin_wa_Hiza_Tokidoki_Atama_no_Ue)
 - [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis)       
 - [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou)  
+- [R.O.D: Read or Die](https://myanimelist.net/anime/208/ROD__Read_or_Die) 
 - [Tanoshii Muumin Ikka](https://myanimelist.net/anime/2150/Tanoshii_Muumin_Ikka) 
 - [Yokohama Kaidashi Kikou](https://myanimelist.net/manga/4/Yokohama_Kaidashi_Kikou) 
 - []() 
