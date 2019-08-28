@@ -12,7 +12,7 @@ Anime Night happens every Wednesday 20:30 GMT on LoA Discord. The channel is "Me
 
 ### Previous meetings
 
-- 28 Aug 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 21, [R.O.D: Read or Die](https://myanimelist.net/anime/208/ROD__Read_or_Die), [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis)  
+- 28 Aug 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 21, [R.O.D: Read or Die](https://myanimelist.net/anime/208/ROD__Read_or_Die), [Tejina-senpai (Magical Sempai)](https://myanimelist.net/manga/97292/Tejina-senpai), [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis)  
 - 21 Aug 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 18, 19 and 20
 - 31 Jul 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 17, [Ikkitousen](https://myanimelist.net/anime/257/Ikkitousen), [Tasogare Otome x Amnesia](https://myanimelist.net/anime/12445/Tasogare_Otome_x_Amnesia)  
 - 25 Jul 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 16, [Nurarihyon no Mago](https://myanimelist.net/anime/7592/Nurarihyon_no_Mago), [Diamond no Ace](https://myanimelist.net/anime/18689/Diamond_no_Ace?q=diamon)  
