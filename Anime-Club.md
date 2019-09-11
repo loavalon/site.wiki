@@ -12,6 +12,7 @@ Anime Night happens every Wednesday 20:30 GMT on LoA Discord. The channel is "Me
 
 ### Previous meetings
 
+- 11 Sep 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 23, [Allison to Lillia](https://myanimelist.net/anime/3549/Allison_to_Lillia) 
 - 04 Sep 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 22, [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis), [Dr. Stone](https://myanimelist.net/anime/38691/Dr_Stone), [GetBackers](https://myanimelist.net/anime/132/GetBackers)
 - 28 Aug 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 21, [R.O.D: Read or Die](https://myanimelist.net/anime/208/ROD__Read_or_Die), [Tejina-senpai (Magical Sempai)](https://myanimelist.net/manga/97292/Tejina-senpai)
 - 21 Aug 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 18, 19 and 20
@@ -138,7 +139,6 @@ Anime Night happens every Wednesday 20:30 GMT on LoA Discord. The channel is "Me
  <details>
  <summary>In a run</summary>
   
-- [Allison to Lillia](https://myanimelist.net/anime/3549/Allison_to_Lillia) 
 - [Arifureta Shokugyou de Sekai Saikyou](https://myanimelist.net/anime/36882/Arifureta_Shokugyou_de_Sekai_Saikyou)  
 - [Hikaru no Go](https://myanimelist.net/anime/135/Hikaru_no_Go)
 - [Doukyonin wa Hiza, Tokidoki, Atama no Ue.](https://myanimelist.net/anime/38145/Doukyonin_wa_Hiza_Tokidoki_Atama_no_Ue)     
