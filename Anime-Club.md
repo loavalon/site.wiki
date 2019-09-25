@@ -12,7 +12,7 @@ Anime Night happens every Wednesday 20:30 GMT on LoA Discord. The channel is "Me
 
 ### Previous meetings
 
-- 25 Sep 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 25, [Kyoushoku Soukou Guyver (2005)](https://myanimelist.net/anime/1374/Kyoushoku_Soukou_Guyver_2005), [B: The Beginning](https://myanimelist.net/anime/32827/B__The_Beginning?q=B%3A%20the)  
+- 25 Sep 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 25, [Kyoushoku Soukou Guyver (2005)](https://myanimelist.net/anime/1374/Kyoushoku_Soukou_Guyver_2005), [B: The Beginning](https://myanimelist.net/anime/32827/B__The_Beginning?q=B%3A%20the), [Fuuka](https://myanimelist.net/anime/33743/Fuuka)  
 - 18 Sep 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 24, [Naruto](https://myanimelist.net/anime/20/Naruto), [Hikaru no Go](https://myanimelist.net/anime/135/Hikaru_no_Go)
 - 11 Sep 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 23, [Allison to Lillia](https://myanimelist.net/anime/3549/Allison_to_Lillia) 
 - 04 Sep 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 22, [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis), [Dr. Stone](https://myanimelist.net/anime/38691/Dr_Stone), [GetBackers](https://myanimelist.net/anime/132/GetBackers)
