@@ -12,6 +12,7 @@ Anime Night happens every Wednesday 20:30 GMT on LoA Discord. The channel is "Me
 
 ### Previous meetings
 
+- 09 Oct 2019: [Lupin III (2015)](https://myanimelist.net/anime/27947/Lupin_III_2015), [Full Metal Panic!](https://myanimelist.net/anime/71/Full_Metal_Panic)
 - 02 Oct 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 25 and 26, [Cosplay Complex](https://myanimelist.net/anime/982/Cosplay_Complex)
 - 25 Sep 2019: [Kyoushoku Soukou Guyver (2005)](https://myanimelist.net/anime/1374/Kyoushoku_Soukou_Guyver_2005), [B: The Beginning](https://myanimelist.net/anime/32827/B__The_Beginning?q=B%3A%20the), [Fuuka](https://myanimelist.net/anime/33743/Fuuka)  
 - 18 Sep 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 24, [Naruto](https://myanimelist.net/anime/20/Naruto), [Hikaru no Go](https://myanimelist.net/anime/135/Hikaru_no_Go)
