@@ -12,7 +12,7 @@ Anime Night happens every Wednesday 20:30 GMT on LoA Discord. The channel is "Me
 
 ### Previous meetings
 
-- 16 Oct 2019: [Golden Kamuy](https://myanimelist.net/anime/36028/Golden_Kamuy), [Negima!?](https://myanimelist.net/anime/1546/Negima), 
+- 16 Oct 2019: [Golden Kamuy](https://myanimelist.net/anime/36028/Golden_Kamuy), [Negima!?](https://myanimelist.net/anime/1546/Negima), [Doukyonin wa Hiza, Tokidoki, Atama no Ue.](https://myanimelist.net/anime/38145/Doukyonin_wa_Hiza_Tokidoki_Atama_no_Ue)
 - 09 Oct 2019: [Lupin III (2015)](https://myanimelist.net/anime/27947/Lupin_III_2015), [Full Metal Panic!](https://myanimelist.net/anime/71/Full_Metal_Panic), [Ore wo Suki nano wa Omae dake ka yo](https://myanimelist.net/anime/38483/Ore_wo_Suki_nano_wa_Omae_dake_ka_yo)
 - 02 Oct 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 25 and 26, [Cosplay Complex](https://myanimelist.net/anime/982/Cosplay_Complex)
 - 25 Sep 2019: [Kyoushoku Soukou Guyver (2005)](https://myanimelist.net/anime/1374/Kyoushoku_Soukou_Guyver_2005), [B: The Beginning](https://myanimelist.net/anime/32827/B__The_Beginning?q=B%3A%20the), [Fuuka](https://myanimelist.net/anime/33743/Fuuka)  
@@ -144,8 +144,7 @@ Anime Night happens every Wednesday 20:30 GMT on LoA Discord. The channel is "Me
  <details>
  <summary>In a run</summary>
   
-- [Arifureta Shokugyou de Sekai Saikyou](https://myanimelist.net/anime/36882/Arifureta_Shokugyou_de_Sekai_Saikyou)  
-- [Doukyonin wa Hiza, Tokidoki, Atama no Ue.](https://myanimelist.net/anime/38145/Doukyonin_wa_Hiza_Tokidoki_Atama_no_Ue)     
+- [Arifureta Shokugyou de Sekai Saikyou](https://myanimelist.net/anime/36882/Arifureta_Shokugyou_de_Sekai_Saikyou)       
 - [Nintama Rantarou](https://myanimelist.net/anime/1199/Nintama_Rantarou)  
 - [Tanoshii Muumin Ikka](https://myanimelist.net/anime/2150/Tanoshii_Muumin_Ikka) 
 - [Yokohama Kaidashi Kikou](https://myanimelist.net/manga/4/Yokohama_Kaidashi_Kikou) 
