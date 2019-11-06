@@ -12,7 +12,7 @@ Anime Night happens every Wednesday 20:30 GMT on LoA Discord. The channel is "Me
 
 ### Previous meetings
 
-- 06 Nov 2019: [Ore wo Suki nano wa Omae dake ka yo](https://myanimelist.net/anime/38483/Ore_wo_Suki_nano_wa_Omae_dake_ka_yo) episode 2
+- 06 Nov 2019: [Ore wo Suki nano wa Omae dake ka yo](https://myanimelist.net/anime/38483/Ore_wo_Suki_nano_wa_Omae_dake_ka_yo) episode 2 and 3 
 - 30 Oct 2019: [Shinchou Yuusha: Kono Yuusha ga Ore Tueee Kuse ni Shinchou Sugiru](https://myanimelist.net/anime/38659/Shinchou_Yuusha__Kono_Yuusha_ga_Ore_Tueee_Kuse_ni_Shinchou_Sugiru), [Amaama to Inazuma](https://myanimelist.net/anime/32828/Amaama_to_Inazuma), [Guilty Crown](https://myanimelist.net/anime/10793/Guilty_Crown)  
 - 23 Oct 2019: [Yokohama Kaidashi Kikou](https://myanimelist.net/manga/4/Yokohama_Kaidashi_Kikou), [Medabots](https://www.imdb.com/title/tt0293731/), [Bouken Ou Beet](https://myanimelist.net/anime/8/Bouken_Ou_Beet)
 - 16 Oct 2019: [Golden Kamuy](https://myanimelist.net/anime/36028/Golden_Kamuy), [Negima!?](https://myanimelist.net/anime/1546/Negima), [Doukyonin wa Hiza, Tokidoki, Atama no Ue.](https://myanimelist.net/anime/38145/Doukyonin_wa_Hiza_Tokidoki_Atama_no_Ue)
