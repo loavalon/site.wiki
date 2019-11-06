@@ -12,19 +12,20 @@ Anime Night happens every Wednesday 20:30 GMT on LoA Discord. The channel is "Me
 
 ### Previous meetings
 
+- 06 Nov 2019: [Ore wo Suki nano wa Omae dake ka yo](https://myanimelist.net/anime/38483/Ore_wo_Suki_nano_wa_Omae_dake_ka_yo) episode 2
 - 30 Oct 2019: [Shinchou Yuusha: Kono Yuusha ga Ore Tueee Kuse ni Shinchou Sugiru](https://myanimelist.net/anime/38659/Shinchou_Yuusha__Kono_Yuusha_ga_Ore_Tueee_Kuse_ni_Shinchou_Sugiru), [Amaama to Inazuma](https://myanimelist.net/anime/32828/Amaama_to_Inazuma), [Guilty Crown](https://myanimelist.net/anime/10793/Guilty_Crown)  
 - 23 Oct 2019: [Yokohama Kaidashi Kikou](https://myanimelist.net/manga/4/Yokohama_Kaidashi_Kikou), [Medabots](https://www.imdb.com/title/tt0293731/), [Bouken Ou Beet](https://myanimelist.net/anime/8/Bouken_Ou_Beet)
 - 16 Oct 2019: [Golden Kamuy](https://myanimelist.net/anime/36028/Golden_Kamuy), [Negima!?](https://myanimelist.net/anime/1546/Negima), [Doukyonin wa Hiza, Tokidoki, Atama no Ue.](https://myanimelist.net/anime/38145/Doukyonin_wa_Hiza_Tokidoki_Atama_no_Ue)
 - 09 Oct 2019: [Lupin III (2015)](https://myanimelist.net/anime/27947/Lupin_III_2015), [Full Metal Panic!](https://myanimelist.net/anime/71/Full_Metal_Panic), [Ore wo Suki nano wa Omae dake ka yo](https://myanimelist.net/anime/38483/Ore_wo_Suki_nano_wa_Omae_dake_ka_yo)
 - 02 Oct 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 25 and 26, [Cosplay Complex](https://myanimelist.net/anime/982/Cosplay_Complex)
 - 25 Sep 2019: [Kyoushoku Soukou Guyver (2005)](https://myanimelist.net/anime/1374/Kyoushoku_Soukou_Guyver_2005), [B: The Beginning](https://myanimelist.net/anime/32827/B__The_Beginning?q=B%3A%20the), [Fuuka](https://myanimelist.net/anime/33743/Fuuka)  
-- 18 Sep 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 24, [Naruto](https://myanimelist.net/anime/20/Naruto), [Hikaru no Go](https://myanimelist.net/anime/135/Hikaru_no_Go)
-- 11 Sep 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 23, [Allison to Lillia](https://myanimelist.net/anime/3549/Allison_to_Lillia) 
-- 04 Sep 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 22, [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis), [Dr. Stone](https://myanimelist.net/anime/38691/Dr_Stone), [GetBackers](https://myanimelist.net/anime/132/GetBackers)
-- 28 Aug 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 21, [R.O.D: Read or Die](https://myanimelist.net/anime/208/ROD__Read_or_Die), [Tejina-senpai (Magical Sempai)](https://myanimelist.net/manga/97292/Tejina-senpai)
-- 21 Aug 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 18, 19 and 20
-- 31 Jul 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 17, [Ikkitousen](https://myanimelist.net/anime/257/Ikkitousen), [Tasogare Otome x Amnesia](https://myanimelist.net/anime/12445/Tasogare_Otome_x_Amnesia)  
-- 25 Jul 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) 16, [Nurarihyon no Mago](https://myanimelist.net/anime/7592/Nurarihyon_no_Mago), [Diamond no Ace](https://myanimelist.net/anime/18689/Diamond_no_Ace?q=diamon)  
+- 18 Sep 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 24, [Naruto](https://myanimelist.net/anime/20/Naruto), [Hikaru no Go](https://myanimelist.net/anime/135/Hikaru_no_Go)
+- 11 Sep 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 23, [Allison to Lillia](https://myanimelist.net/anime/3549/Allison_to_Lillia) 
+- 04 Sep 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 22, [Madan no Ou to Vanadis](https://myanimelist.net/anime/24455/Madan_no_Ou_to_Vanadis), [Dr. Stone](https://myanimelist.net/anime/38691/Dr_Stone), [GetBackers](https://myanimelist.net/anime/132/GetBackers)
+- 28 Aug 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 21, [R.O.D: Read or Die](https://myanimelist.net/anime/208/ROD__Read_or_Die), [Tejina-senpai (Magical Sempai)](https://myanimelist.net/manga/97292/Tejina-senpai)
+- 21 Aug 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 18, 19 and 20
+- 31 Jul 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 17, [Ikkitousen](https://myanimelist.net/anime/257/Ikkitousen), [Tasogare Otome x Amnesia](https://myanimelist.net/anime/12445/Tasogare_Otome_x_Amnesia)  
+- 25 Jul 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 16, [Nurarihyon no Mago](https://myanimelist.net/anime/7592/Nurarihyon_no_Mago), [Diamond no Ace](https://myanimelist.net/anime/18689/Diamond_no_Ace?q=diamon)  
 - 17 Jul 2019: [Kimetsu no Yaiba](https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba) episode 13, 14 and 15, [Satsuriku no Tenshi](https://myanimelist.net/anime/35994/Satsuriku_no_Tenshi)
 - 10 Jul 2019: [Vinland Saga](https://myanimelist.net/manga/642/Vinland_Saga), [Mezzo DSA](https://myanimelist.net/anime/222/Mezzo_DSA), [Enen no Shouboutai](https://myanimelist.net/anime/38671/Enen_no_Shouboutai)
 - 03 Jul 2019: [Kanata no Astra](https://myanimelist.net/anime/39198/Kanata_no_Astra), [Dumbbell Nan Kile Moteru?](https://myanimelist.net/anime/39026/Dumbbell_Nan_Kilo_Moteru)
