@@ -12,6 +12,7 @@ Anime Night happens every Wednesday 20:30 GMT on LoA Discord. The channel is "Me
 
 ### Previous meetings
 
+- 20 Nov 2019: [Initial D](https://myanimelist.net/anime/185/Initial_D_First_Stage),[Hataage! Kemono Michi](https://myanimelist.net/anime/39030/Hataage_Kemono_Michi)
 - 13 Nov 2019: [Ore wo Suki nano wa Omae dake ka yo](https://myanimelist.net/anime/38483/Ore_wo_Suki_nano_wa_Omae_dake_ka_yo) episode 4, 5 and 6
 - 06 Nov 2019: [Ore wo Suki nano wa Omae dake ka yo](https://myanimelist.net/anime/38483/Ore_wo_Suki_nano_wa_Omae_dake_ka_yo) episode 2 and 3, [Jungle de Ikou!](https://myanimelist.net/anime/2524/Jungle_de_Ikou)  
 - 30 Oct 2019: [Shinchou Yuusha: Kono Yuusha ga Ore Tueee Kuse ni Shinchou Sugiru](https://myanimelist.net/anime/38659/Shinchou_Yuusha__Kono_Yuusha_ga_Ore_Tueee_Kuse_ni_Shinchou_Sugiru), [Amaama to Inazuma](https://myanimelist.net/anime/32828/Amaama_to_Inazuma), [Guilty Crown](https://myanimelist.net/anime/10793/Guilty_Crown)  
