@@ -12,7 +12,7 @@ Anime Night happens every Wednesday 20:30 GMT on LoA Discord. The channel is "Me
 
 ### Previous meetings
 
-- 04 Dec 2019: [UQ Holder!](https://myanimelist.net/manga/57765/UQ_Holder), [Pumpkin Scissors](https://myanimelist.net/anime/1538/Pumpkin_Scissors)
+- 04 Dec 2019: [UQ Holder!](https://myanimelist.net/manga/57765/UQ_Holder), [Pumpkin Scissors](https://myanimelist.net/anime/1538/Pumpkin_Scissors), [InuYasha](https://myanimelist.net/anime/249/InuYasha)  
 - 27 Nov 2019: [Ore wo Suki nano wa Omae dake ka yo](https://myanimelist.net/anime/38483/Ore_wo_Suki_nano_wa_Omae_dake_ka_yo) episode 7, 8 and 9
 - 20 Nov 2019: [Initial D](https://myanimelist.net/anime/185/Initial_D_First_Stage), [Hataage! Kemono Michi](https://myanimelist.net/anime/39030/Hataage_Kemono_Michi)
 - 13 Nov 2019: [Ore wo Suki nano wa Omae dake ka yo](https://myanimelist.net/anime/38483/Ore_wo_Suki_nano_wa_Omae_dake_ka_yo) episode 4, 5 and 6
@@ -161,8 +161,6 @@ Anime Night happens every Wednesday 20:30 GMT on LoA Discord. The channel is "Me
  <summary>Dropped</summary>
 
 - [Akira](https://myanimelist.net/anime/47/Akira)  
-- [Hokuto no Ken](https://myanimelist.net/anime/967/Hokuto_no_Ken) 
-- [InuYasha](https://myanimelist.net/anime/249/InuYasha) 
 - [Kemonozume](https://myanimelist.net/anime/1454/Kemonozume) 
 - [Kujira no Kora wa Sajou ni Utau](https://myanimelist.net/anime/34712/Kujira_no_Kora_wa_Sajou_ni_Utau)   
 - [Prince of Tennis](https://myanimelist.net/anime/22/Prince_of_Tennis)  
