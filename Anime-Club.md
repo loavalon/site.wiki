@@ -12,6 +12,7 @@ Anime Night happens every Wednesday 20:30 GMT on LoA Discord. The channel is "Me
 
 ### Previous meetings
 
+- 11 Dec 2019: [Ore wo Suki nano wa Omae dake ka yo](https://myanimelist.net/anime/38483/Ore_wo_Suki_nano_wa_Omae_dake_ka_yo) episode 10  
 - 04 Dec 2019: [UQ Holder!](https://myanimelist.net/manga/57765/UQ_Holder), [Pumpkin Scissors](https://myanimelist.net/anime/1538/Pumpkin_Scissors), [InuYasha](https://myanimelist.net/anime/249/InuYasha)  
 - 27 Nov 2019: [Ore wo Suki nano wa Omae dake ka yo](https://myanimelist.net/anime/38483/Ore_wo_Suki_nano_wa_Omae_dake_ka_yo) episode 7, 8 and 9
 - 20 Nov 2019: [Initial D](https://myanimelist.net/anime/185/Initial_D_First_Stage), [Hataage! Kemono Michi](https://myanimelist.net/anime/39030/Hataage_Kemono_Michi)
